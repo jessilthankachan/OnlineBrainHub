@@ -1,0 +1,377 @@
+{
+  "class": 6,
+  "board": "SCERT Kerala",
+  "subject": "Social Science",
+  "textbook_part": "Part 1 (2025 Edition)",
+  "chapter_no": "4",
+  "chapter_slug": "from-the-globe-to-the-map",
+  "chapter_title": "From the Globe to the Map",
+  "schema_version": "2.2-scert-class6",
+  "batch_info": {
+    "current_batch": 1,
+    "total_batches": 1,
+    "included_subtopics": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4"
+    ],
+    "remaining_subtopics": []
+  },
+  "subtopics": [
+    {
+      "subtopic_no": "4.1",
+      "subtopic_title": "Shape of the Earth, Globe and Lines of Latitude",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "Directly tested in the 2025 First Term (Onam) Summative Assessment (Q4a & Q4b)! Memorize the exact features of the **Equator ($0^\\circ$)** (it is the largest circle of latitude and divides Earth into two hemispheres, but it does **NOT** connect the poles!) and practice drawing & labelling all five major parallels of latitude on a globe.",
+      "overview": "Earth is the only known celestial body in the universe that sustains life, thanks to its atmosphere, water, and favourable climate. To study its surface and locate places accurately, geographers use a true miniature model called a **globe**, marked with imaginary horizontal circles known as **lines of latitude**.",
+      "key_concepts": [
+        {
+          "title": "Geoid Shape of the Earth & The Globe",
+          "content": "- **Geoid:** Earth is not a perfect sphere. Space images show that Earth has a unique shape—**slightly flattened at the poles and slightly bulged in the middle (equator)**. This unique shape is called a **Geoid**.\n- **The Globe:** The globe is the **true model of the Earth**. It helps us understand geographical features on Earth's surface and accurately determine the location of places."
+        },
+        {
+          "title": "Lines of Latitude (Parallels of Latitude)",
+          "content": "- **Definition:** Imaginary lines that connect points at the **same angular distance** on both sides of the Equator with reference to the Earth's centre. They are complete **circles** drawn parallel to the Equator on the Earth's surface.\n- **Equator ($0^\\circ$):** The **$0^\\circ$ circle of latitude** is the **largest circle of latitude**. Based on the Equator, Earth is divided into two equal halves:\n  - **Northern Hemisphere:** The half lying to the **north** of the Equator (contains **Northern Latitudes**).\n  - **Southern Hemisphere:** The half lying to the **south** of the Equator (contains **Southern Latitudes**).\n- **Size Variation & Poles:** As we move from the Equator towards the poles, the circles of latitude **gradually decrease in size** and finally end as points at **$90^\\circ\\text{N}$ (North Pole)** and **$90^\\circ\\text{S}$ (South Pole)**."
+        },
+        {
+          "title": "Earth's Axis & Its Inclination",
+          "content": "- **Earth's Axis:** An imaginary straight line passing through the centre of the Earth connecting the **North Pole** and the **South Pole**. The Earth rotates on this imaginary axis.\n- **Tilt / Inclination:** Earth's axis is inclined at an angle of **$23\\frac{1}{2}^\\circ$** from the perpendicular to the orbital plane (which means it makes an angle of **$66\\frac{1}{2}^\\circ$** with the orbital plane itself)."
+        },
+        {
+          "title": "Important Lines of Latitude & Continents in Hemispheres",
+          "content": "- **Major Parallels of Latitude (from North to South):**\n  1. **North Pole:** $90^\\circ\\text{N}$\n  2. **Arctic Circle:** $66\\frac{1}{2}^\\circ\\text{N}$\n  3. **Tropic of Cancer:** $23\\frac{1}{2}^\\circ\\text{N}$\n  4. **Equator:** $0^\\circ$\n  5. **Tropic of Capricorn:** $23\\frac{1}{2}^\\circ\\text{S}$\n  6. **Antarctic Circle:** $66\\frac{1}{2}^\\circ\\text{S}$\n  7. **South Pole:** $90^\\circ\\text{S}$\n- **Continents by Hemisphere (Textbook Globe Activity):**\n  - **Northern Hemisphere only:** North America, Europe *(and mainland Asia)*\n  - **Southern Hemisphere only:** Australia, Antarctica\n  - **Spread across both Hemispheres:** Africa, South America *(and Asia if including southeastern islands like Indonesia)*"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Geoid",
+          "definition": "The unique shape of the Earth—slightly flattened at the poles and slightly bulged at the middle."
+        },
+        {
+          "term": "Parallels of Latitude",
+          "definition": "Imaginary circular lines drawn parallel to the Equator connecting points at equal angular distance from the Earth's centre."
+        },
+        {
+          "term": "Equator",
+          "definition": "The 0° circle of latitude; the largest parallel that divides Earth into the Northern and Southern Hemispheres."
+        },
+        {
+          "term": "Earth's Axis",
+          "definition": "Imaginary line through Earth's centre joining the North and South Poles, tilted 23.5° from the vertical to the orbital plane."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_4_1_important_latitudes_axis",
+          "title": "Important Lines of Latitude & Earth's Tilted Axis (23½°)",
+          "type": "svg",
+          "caption": "Left: The seven key latitude landmarks from 90°N to 90°S with Equator (0°) as the largest circle. Right: Earth's axis tilts 23½° from the perpendicular to the orbital plane (66½° to the orbital plane).",
+          "alt_text": "Two-panel diagram showing a globe labelled with North Pole 90°N, Arctic Circle 66.5°N, Tropic of Cancer 23.5°N, Equator 0°, Tropic of Capricorn 23.5°S, Antarctic Circle 66.5°S, and South Pole 90°S on the left, and Earth's 23.5° axial tilt relative to the orbital plane on the right.",
+          "data": "<svg viewBox='0 0 680 265' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='265' rx='12' fill='#f8fafc'/><text x='185' y='24' font-family='Arial, sans-serif' font-size='14.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>Important Lines of Latitude</text><circle cx='185' cy='140' r='92' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2.4'/><line x1='185' y1='40' x2='185' y2='240' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='4,3'/><ellipse cx='185' cy='140' rx='92' ry='14' fill='none' stroke='#dc2626' stroke-width='2.8'/><path d='M 98 108 Q 185 120 272 108' fill='none' stroke='#d97706' stroke-width='2.2'/><path d='M 98 172 Q 185 184 272 172' fill='none' stroke='#d97706' stroke-width='2.2'/><path d='M 122 72 Q 185 82 248 72' fill='none' stroke='#16a34a' stroke-width='2.2'/><path d='M 122 208 Q 185 218 248 208' fill='none' stroke='#16a34a' stroke-width='2.2'/><circle cx='185' cy='48' r='4' fill='#0f172a'/><circle cx='185' cy='232' r='4' fill='#0f172a'/><text x='185' y='40' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>North Pole (90&#176;N)</text><text x='185' y='252' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>South Pole (90&#176;S)</text><text x='116' y='72' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='end'>Arctic Circle</text><text x='254' y='72' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>66&#189;&#176;N</text><text x='92' y='108' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309' text-anchor='end'>Tropic of Cancer</text><text x='278' y='108' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309'>23&#189;&#176;N</text><text x='86' y='144' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='end'>Equator</text><text x='284' y='144' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#dc2626'>0&#176;</text><text x='92' y='176' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309' text-anchor='end'>Tropic of Capricorn</text><text x='278' y='176' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309'>23&#189;&#176;S</text><text x='116' y='212' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='end'>Antarctic Circle</text><text x='254' y='212' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>66&#189;&#176;S</text><line x1='352' y1='18' x2='352' y2='252' stroke='#cbd5e1' stroke-width='1.5' stroke-dasharray='5,5'/><text x='516' y='24' font-family='Arial, sans-serif' font-size='14.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>Inclination of Earth's Axis</text><polygon points='384,154 648,154 624,182 366,182' fill='#e9d5ff' opacity='0.75' stroke='#7c3aed' stroke-width='1.6'/><circle cx='508' cy='146' r='54' fill='#bbf7d0' stroke='#15803d' stroke-width='2.2'/><line x1='508' y1='48' x2='508' y2='226' stroke='#475569' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='544' y1='64' x2='472' y2='228' stroke='#dc2626' stroke-width='3'/><line x1='508' y1='146' x2='632' y2='146' stroke='#7c3aed' stroke-width='1.8'/><path d='M 508 82 A 64 64 0 0 1 533 88' fill='none' stroke='#dc2626' stroke-width='2'/><text x='524' y='74' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c'>23&#189;&#176;</text><path d='M 538 112 A 46 46 0 0 1 554 146' fill='none' stroke='#7c3aed' stroke-width='2'/><text x='566' y='130' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#6d28d9'>66&#189;&#176;</text><text x='498' y='58' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#475569' text-anchor='end'>Perpendicular</text><text x='552' y='68' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#dc2626'>Axis</text><text x='634' y='174' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#6d28d9' text-anchor='end'>Orbital Plane</text><rect x='376' y='214' width='276' height='36' rx='6' fill='#eff6ff' stroke='#3b82f6'/><text x='514' y='230' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>23&#189;&#176; from vertical  |  66&#189;&#176; to orbital plane</text><text x='514' y='244' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Shape: Geoid (flat at poles, bulged at middle)</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — First Term (Onam) Exam 2025, Q4(a)",
+          "problem": "Which of the following is **NOT** a feature of the Equator?\nA) The greatest circle of latitude.\nB) Based on the equator, the earth can be imagined as two hemispheres.\nC) The $0^\\circ$ line of latitude.\nD) Connects the poles.",
+          "solution_steps": [
+            "Check each option against textbook facts: The Equator is the $0^\\circ$ line of latitude (C), the largest circle of latitude (A), and divides Earth into Northern and Southern Hemispheres (B).",
+            "Lines that **connect the North Pole and South Pole** are **Lines of Longitude (Meridians)**, NOT the Equator!"
+          ],
+          "final_answer": "**D) Connects the poles**"
+        },
+        {
+          "source_tag": "PYQ — First Term (Onam) Exam 2025, Q4(b) & Textbook p. 51",
+          "problem": "Complete the table of important lines of latitude with their exact degree measures and mark them in order from North to South on a model of the globe.",
+          "solution_steps": [
+            "Start from the top (North) and move down to the bottom (South) symmetrically around the $0^\\circ$ Equator:",
+            "1. North Pole = $90^\\circ\\text{N}$",
+            "2. Arctic Circle = $66\\frac{1}{2}^\\circ\\text{N}$",
+            "3. Tropic of Cancer = $23\\frac{1}{2}^\\circ\\text{N}$",
+            "4. Equator = $0^\\circ$",
+            "5. Tropic of Capricorn = $23\\frac{1}{2}^\\circ\\text{S}$",
+            "6. Antarctic Circle = $66\\frac{1}{2}^\\circ\\text{S}$",
+            "7. South Pole = $90^\\circ\\text{S}$"
+          ],
+          "final_answer": "Equator ($0^\\circ$), Tropic of Cancer ($23\\frac{1}{2}^\\circ\\text{N}$), Tropic of Capricorn ($23\\frac{1}{2}^\\circ\\text{S}$), Arctic Circle ($66\\frac{1}{2}^\\circ\\text{N}$), Antarctic Circle ($66\\frac{1}{2}^\\circ\\text{S}$)"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Writing that all circles of latitude are equal in size, or forgetting to add **North (N) / South (S)** after the degree value.",
+          "correction": "Latitudes **shrink** from the Equator ($0^\\circ$) to a single point at each pole ($90^\\circ$). Except for the Equator ($0^\\circ$), always write **North** or **South** (e.g., Tropic of Cancer is $23\\frac{1}{2}^\\circ\\text{N}$, Tropic of Capricorn is $23\\frac{1}{2}^\\circ\\text{S}$)."
+        },
+        {
+          "mistake": "Swapping **Tropic of Cancer** and **Tropic of Capricorn**, or swapping **Arctic** and **Antarctic**.",
+          "correction": "Think alphabetically from top to bottom or remember: **Arctic** & **Cancer** are in the **North**; **Capricorn** & **Antarctic** are in the **South**!"
+        }
+      ],
+      "quick_summary": [
+        "Earth's shape is a **Geoid** (flattened at poles, bulged at middle), and the **globe** is its true model.",
+        "**Latitudes** are parallel full circles that shrink towards the poles; the **$0^\\circ$ Equator** is the largest latitude and divides Earth into Northern and Southern Hemispheres.",
+        "Earth's axis is tilted **$23\\frac{1}{2}^\\circ$** from the perpendicular to the orbital plane."
+      ]
+    },
+    {
+      "subtopic_no": "4.2",
+      "subtopic_title": "Lines of Longitude, Hemispheres and the Graticule",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "Know the exact differences between **Latitudes** (full parallel circles of decreasing size) and **Longitudes** (equal-sized semicircles connecting the poles; 360 lines at $1^\\circ$ interval; used to determine **time**). Memorize **$0^\\circ$ Prime/Greenwich Meridian**, **$180^\\circ$ International Date Line** (and why it is NOT straight), **Graticule**, and **India's location**!",
+      "overview": "Lines of latitude alone tell us how far north or south a place is, but not how far east or west it lies. Vertical semicircles called **lines of longitude** complete the Earth's address grid (**graticule**) and also let us determine time and dates across the world.",
+      "key_concepts": [
+        {
+          "title": "Lines of Longitude (Meridians of Longitude)",
+          "content": "- **Definition:** Imaginary lines drawn on the Earth's surface **connecting the North Pole and the South Pole** with reference to the Earth's centre.\n- **Shape & Number:** Unlike latitudes, all lines of longitude are **semicircles of the exact same size**. If drawn at $1^\\circ$ intervals, there are **360 lines of longitude** in total.\n- **Importance for Time:** **Time on the Earth** is determined based on the lines of longitude."
+        },
+        {
+          "title": "Prime Meridian ($0^\\circ$), International Date Line ($180^\\circ$) & East–West Hemispheres",
+          "content": "- **Prime Meridian ($0^\\circ$ Longitude):** Also called the **Greenwich Meridian** because it passes through **Greenwich near London**. Based on the Prime Meridian, Earth is divided into:\n  - **Eastern Hemisphere:** To the east of the Prime Meridian (**Eastern longitudes**).\n  - **Western Hemisphere:** To the west of the Prime Meridian (**Western longitudes**).\n- **$180^\\circ$ Longitude & International Date Line (IDL):** Drawn directly opposite to the $0^\\circ$ Prime Meridian. The **International Date Line** is drawn based on $180^\\circ$ longitude.\n  - **Why is the International Date Line NOT a straight line?** Because if it ran straight through land or island countries, people living on opposite sides of the line inside the same country would have **two different days/dates** at the same moment! Therefore, it bends/zigzags over the Pacific Ocean to avoid landmasses."
+        },
+        {
+          "title": "The Graticule & Location of India",
+          "content": "- **Graticule:** The complete **network (grid) of intersecting lines of latitude and longitude** drawn on a globe, map, or atlas.\n- **Uses of the Graticule:**\n  1. Helps determine the **exact location** of any place, region, or object on the Earth.\n  2. Provides the scientific **framework for map making (Cartography)**.\n- **Location of India (Textbook p. 54 Map & Activity):**\n  - **Latitude:** From **$8^\\circ\\text{N}$ to $38^\\circ\\text{N}$** *(exact mainland: $8^\\circ 4'\\text{N}$ to $37^\\circ 6'\\text{N}$)*\n  - **Longitude:** From **$68^\\circ\\text{E}$ to $98^\\circ\\text{E}$** *(exact: $68^\\circ 7'\\text{E}$ to $97^\\circ 25'\\text{E}$)*\n  - **Hemispheres:** India lies completely in the **Northern Hemisphere** and the **Eastern Hemisphere**."
+        },
+        {
+          "title": "Comparison: Lines of Latitude vs Lines of Longitude",
+          "content": "- **Direction:** Latitudes run East–West (horizontal); Longitudes run North–South (vertical, pole to pole).\n- **Shape & Size:** Latitudes are **complete circles** that shrink toward the poles; Longitudes are **semicircles of equal size**.\n- **Base Line ($0^\\circ$):** Equator ($0^\\circ$ latitude) divides North & South Hemispheres; Prime Meridian ($0^\\circ$ longitude) divides East & West Hemispheres.\n- **Primary Role:** Latitudes help locate north–south position and climate zones; Longitudes help locate east–west position and determine **time**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Meridians of Longitude",
+          "definition": "Imaginary semicircles of equal size connecting the North Pole and South Pole; 360 lines at 1° intervals."
+        },
+        {
+          "term": "Prime Meridian (Greenwich Meridian)",
+          "definition": "The 0° longitude passing through Greenwich near London, dividing Earth into Eastern and Western Hemispheres."
+        },
+        {
+          "term": "International Date Line",
+          "definition": "A zigzagging line based on 180° longitude where the calendar date changes; bent to avoid splitting landmasses."
+        },
+        {
+          "term": "Graticule",
+          "definition": "The intersecting network of lines of latitude and longitude on a globe or map used to pinpoint exact locations."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_4_2_longitudes_graticule",
+          "title": "Prime Meridian (0°), International Date Line (180°) & The Graticule",
+          "type": "svg",
+          "caption": "Left: Prime Meridian (0°) divides Earth into Western and Eastern Hemispheres. Middle: 180° International Date Line bends around land. Right: Intersecting latitudes and longitudes form the Graticule.",
+          "alt_text": "Three-panel globe diagram displaying the 0° Prime Meridian dividing Western and Eastern Hemispheres on the left, the zigzagging 180° International Date Line in the middle, and the intersecting latitude-longitude Graticule network on the right.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Lines of Longitude, International Date Line &amp; Graticule</text><circle cx='115' cy='124' r='68' fill='#dbeafe' stroke='#2563eb' stroke-width='2.2'/><path d='M 115 56 L 115 192' stroke='#dc2626' stroke-width='3'/><path d='M 115 56 Q 72 124 115 192' fill='none' stroke='#60a5fa' stroke-width='1.5'/><path d='M 115 56 Q 158 124 115 192' fill='none' stroke='#60a5fa' stroke-width='1.5'/><text x='80' y='128' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>West</text><text x='150' y='128' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>East</text><text x='115' y='48' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>N</text><text x='115' y='206' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>S</text><text x='115' y='224' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Prime Meridian (0&#176;)</text><text x='115' y='238' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Greenwich (London)</text><circle cx='340' cy='124' r='68' fill='#e0f2fe' stroke='#0284c7' stroke-width='2.2'/><path d='M 340 56 Q 297 124 340 192' fill='none' stroke='#7dd3fc' stroke-width='1.5'/><path d='M 340 56 Q 383 124 340 192' fill='none' stroke='#7dd3fc' stroke-width='1.5'/><polyline points='340,56 340,78 354,88 332,102 340,114 340,154 352,168 340,180 340,192' fill='none' stroke='#dc2626' stroke-width='3'/><text x='340' y='48' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>N</text><text x='340' y='206' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>S</text><text x='340' y='224' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Intl. Date Line (180&#176;)</text><text x='340' y='238' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Zigzags to avoid land!</text><circle cx='565' cy='124' r='68' fill='#dcfce7' stroke='#16a34a' stroke-width='2.2'/><line x1='497' y1='124' x2='633' y2='124' stroke='#15803d' stroke-width='1.6'/><path d='M 505 94 Q 565 104 625 94' fill='none' stroke='#15803d' stroke-width='1.5'/><path d='M 505 154 Q 565 164 625 154' fill='none' stroke='#15803d' stroke-width='1.5'/><line x1='565' y1='56' x2='565' y2='192' stroke='#1d4ed8' stroke-width='1.6'/><path d='M 565 56 Q 524 124 565 192' fill='none' stroke='#1d4ed8' stroke-width='1.5'/><path d='M 565 56 Q 606 124 565 192' fill='none' stroke='#1d4ed8' stroke-width='1.5'/><text x='565' y='224' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#166534' text-anchor='middle'>The Graticule</text><text x='565' y='238' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Latitudes + Longitudes Grid</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 53 & p. 59 Activities",
+          "problem": "Identify the **Eastern/Western Hemisphere** for India, USA, Brazil, and Indonesia; and classify Brazil, Indonesia, Saudi Arabia, Norway, Canada, South Africa, Kenya, Argentina, and Angola into **Northern**, **Southern**, or **Both Hemispheres**.",
+          "solution_steps": [
+            "**Part 1 — East / West Hemispheres (relative to $0^\\circ$ Prime Meridian):**\n- **Eastern Hemisphere:** India, Indonesia\n- **Western Hemisphere:** United States of America, Brazil",
+            "**Part 2 — North / South Hemispheres (relative to $0^\\circ$ Equator):**\n- **Northern Hemisphere only:** Saudi Arabia, Norway, Canada\n- **Southern Hemisphere only:** South Africa, Argentina, Angola\n- **Spread across BOTH Hemispheres (Equator crosses them):** Brazil, Indonesia, Kenya"
+          ],
+          "final_answer": "East: India, Indonesia | West: USA, Brazil || North: Saudi Arabia, Norway, Canada | South: South Africa, Argentina, Angola | Both: Brazil, Indonesia, Kenya"
+        },
+        {
+          "source_tag": "Textbook p. 59 Worksheet Match",
+          "problem": "Complete the textbook matching worksheet:\n1. The largest circle of latitude $\\rightarrow$ ?\n2. The hemisphere situated to the north of the Equator $\\rightarrow$ ?\n3. The hemisphere situated to the south of the Equator $\\rightarrow$ ?\n4. Imaginary lines connecting the North and South Poles with Earth's centre as reference $\\rightarrow$ ?\n5. $0^\\circ$ longitudinal line $\\rightarrow$ ?\n6. $180^\\circ$ longitudinal line (basis of) $\\rightarrow$ ?",
+          "solution_steps": [
+            "Match each definition directly from Sections 4.1 and 4.2:",
+            "1. Largest circle of latitude = **Equator**",
+            "2. Hemisphere north of the Equator = **Northern Hemisphere**",
+            "3. Hemisphere south of the Equator = **Southern Hemisphere**",
+            "4. Imaginary lines connecting North and South Poles = **Lines of Longitude (Meridians)**",
+            "5. $0^\\circ$ longitudinal line = **Prime Meridian (Greenwich Meridian)**",
+            "6. Line drawn based on $180^\\circ$ longitude = **International Date Line**"
+          ],
+          "final_answer": "1. Equator; 2. Northern Hemisphere; 3. Southern Hemisphere; 4. Lines of Longitude; 5. Prime Meridian; 6. International Date Line"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Writing that there are 180 lines of longitude in total instead of 360.",
+          "correction": "At $1^\\circ$ intervals around the full $360^\\circ$ circle of Earth, there are **360 lines of longitude** ($0^\\circ$, $1^\\circ\\text{E}$–$179^\\circ\\text{E}$, $1^\\circ\\text{W}$–$179^\\circ\\text{W}$, and $180^\\circ$)."
+        },
+        {
+          "mistake": "Confusing the **Prime Meridian ($0^\\circ$)** with the **International Date Line ($180^\\circ$)**.",
+          "correction": "The **$0^\\circ$ Prime Meridian** passes straight through Greenwich (London) and sets standard time reference; the **$180^\\circ$ International Date Line** lies on the opposite side of Earth (Pacific Ocean) and zigzags to avoid land."
+        }
+      ],
+      "quick_summary": [
+        "**Lines of longitude** are 360 equal-sized semicircles joining the North and South Poles and are used to determine **time** on Earth.",
+        "The **$0^\\circ$ Prime (Greenwich) Meridian** splits Earth into Eastern and Western Hemispheres; the **$180^\\circ$ longitude** forms the basis of the zigzagging **International Date Line**.",
+        "The intersecting network of latitudes and longitudes is the **Graticule**; India lies between **$8^\\circ\\text{N}$–$38^\\circ\\text{N}$** and **$68^\\circ\\text{E}$–$98^\\circ\\text{E}$** (Northern & Eastern Hemispheres)."
+      ]
+    },
+    {
+      "subtopic_no": "4.3",
+      "subtopic_title": "Cartography and Map Projections",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "Very high probability for short notes, match-the-following, and concept-map completion (p. 57 textbook chart)! Memorize the exact pairing: **Cylindrical $\\rightarrow$ Equatorial regions**, **Zenithal (Flat surface) $\\rightarrow$ Polar regions**, and **Conical $\\rightarrow$ Mid-latitude regions**!",
+      "overview": "A globe shows Earth's true shape, yet it cannot easily fit in a pocket or show detailed features of a small town. Transferring Earth's curved spherical surface onto a flat paper map without cuts or wrinkles is the central challenge of **cartography**, solved scientifically using **map projections**.",
+      "key_concepts": [
+        {
+          "title": "Cartography & Why Flattening a Globe Fails",
+          "content": "- **Map:** A depiction of the features of the Earth's surface on a **flat surface**.\n- **Cartography:** The science and art of **map making**. The graticule (network of latitudes and longitudes) provides its basic framework.\n- **The Challenge of Flattening a Sphere:** If we simply peel and flatten a globe (like an orange peel) or wrap tracing paper directly around it, the polar regions and continents get **cut, distorted, wrinkled, or folded**. Therefore, a scientific transfer method called **Map Projection** is needed."
+        },
+        {
+          "title": "What is a Map Projection? (Traditional Light-Source Method)",
+          "content": "- **Definition:** **Map projection** is the method by which the **network of lines of latitude and longitude (Graticule)** is scientifically transferred from a curved globe onto any **flat surface**.\n- **Traditional Method:** A **light source** is placed inside a transparent globe marked with latitudes and longitudes. A **developable surface** (a shape that can be unrolled flat without tearing, such as a plane, cylinder, or cone) is placed around or on the globe. Shadows of the graticule fall onto the surface, are traced, labelled with degrees, and used to draw continents and countries.\n- Changing the **shape/position of the developable surface** and the **position of the light source** produces different types of map projections."
+        },
+        {
+          "title": "Three Types of Map Projections (Based on Developable Surface Shape)",
+          "content": "1. **Cylindrical Projection:**\n   - *Developable Surface:* A **cylinder-shaped surface** wrapped around the transparent globe.\n   - *Best Region Mapped:* Used for the **exact mapping of equatorial regions**.\n2. **Zenithal Projection:**\n   - *Developable Surface:* A **flat (plane) surface** placed on top of the transparent globe (with light at the centre).\n   - *Best Region Mapped:* Mostly used for mapping the **polar regions**.\n3. **Conical Projection:**\n   - *Developable Surface:* A **conical (cone-shaped) surface** placed over the transparent globe.\n   - *Best Region Mapped:* Used mostly to make maps of **mid-latitude regions**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Cartography",
+          "definition": "The science and art of making maps using the graticule as a framework."
+        },
+        {
+          "term": "Map Projection",
+          "definition": "The scientific method of transferring the graticule (lines of latitude and longitude) from a spherical globe onto a flat surface."
+        },
+        {
+          "term": "Developable Surface",
+          "definition": "A geometric surface (flat plane, cylinder, or cone) onto which the globe's graticule is projected and then unrolled flat."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_4_3_three_map_projections",
+          "title": "Three Types of Map Projections: Cylindrical, Zenithal & Conical",
+          "type": "svg",
+          "caption": "Each developable surface touches a different belt of the globe with minimum distortion: Cylinder -> Equator, Flat Plane (Zenithal) -> Poles, Cone -> Mid-latitudes.",
+          "alt_text": "Three-panel SVG diagram illustrating Cylindrical projection wrapping a globe for equatorial regions, Zenithal flat plane touching the top pole for polar regions, and Conical projection capping a globe for mid-latitude regions.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Three Types of Map Projections (Developable Surfaces)</text><rect x='22' y='40' width='202' height='196' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='123' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>1. Cylindrical Projection</text><ellipse cx='123' cy='80' rx='44' ry='10' fill='#eff6ff' stroke='#2563eb' stroke-width='1.8'/><rect x='79' y='80' width='88' height='84' fill='#eff6ff' opacity='0.45'/><line x1='79' y1='80' x2='79' y2='164' stroke='#2563eb' stroke-width='2'/><line x1='167' y1='80' x2='167' y2='164' stroke='#2563eb' stroke-width='2'/><ellipse cx='123' cy='164' rx='44' ry='10' fill='none' stroke='#2563eb' stroke-width='1.8'/><circle cx='123' cy='122' r='36' fill='#bbf7d0' stroke='#15803d' stroke-width='2'/><line x1='87' y1='122' x2='159' y2='122' stroke='#dc2626' stroke-width='2.2'/><circle cx='123' cy='122' r='6' fill='#facc15' stroke='#ca8a04' stroke-width='1.5'/><text x='123' y='194' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Surface: Cylinder</text><rect x='36' y='204' width='174' height='22' rx='4' fill='#eff6ff' stroke='#93c5fd'/><text x='123' y='219' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Best for: Equatorial Regions</text><rect x='239' y='40' width='202' height='196' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><text x='340' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#166534' text-anchor='middle'>2. Zenithal Projection</text><polygon points='282,92 398,92 418,74 302,74' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><circle cx='340' cy='128' r='36' fill='#bbf7d0' stroke='#15803d' stroke-width='2'/><circle cx='340' cy='92' r='4' fill='#dc2626'/><circle cx='340' cy='128' r='6' fill='#facc15' stroke='#ca8a04' stroke-width='1.5'/><text x='340' y='194' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#15803d' text-anchor='middle'>Surface: Flat Plane</text><rect x='253' y='204' width='174' height='22' rx='4' fill='#f0fdf4' stroke='#86efac'/><text x='340' y='219' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>Best for: Polar Regions</text><rect x='456' y='40' width='202' height='196' rx='8' fill='#ffffff' stroke='#d97706' stroke-width='1.6'/><text x='557' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#92400e' text-anchor='middle'>3. Conical Projection</text><polygon points='557,68 498,162 616,162' fill='#fef3c7' opacity='0.55' stroke='#d97706' stroke-width='2'/><circle cx='557' cy='132' r='36' fill='#bbf7d0' stroke='#15803d' stroke-width='2'/><path d='M 526 114 Q 557 122 588 114' fill='none' stroke='#dc2626' stroke-width='2'/><circle cx='557' cy='132' r='6' fill='#facc15' stroke='#ca8a04' stroke-width='1.5'/><text x='557' y='194' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b45309' text-anchor='middle'>Surface: Cone</text><rect x='470' y='204' width='174' height='22' rx='4' fill='#fef3c7' stroke='#fcd34d'/><text x='557' y='219' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Best for: Mid-Latitude Regions</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 57 Concept Map Completion",
+          "problem": "Complete the three-part concept map of Map Projections by naming the two missing projections and listing two key characteristics for each of the three projections.",
+          "solution_steps": [
+            "**Top Section (given clues: flat developable surface, Polar regions):** Name = **Zenithal Projection**.",
+            "**Bottom-Left Section (given name: Cylindrical Projection):** Characteristics:\n- Developable surface is **cylindrical** (wrapped around the globe).\n- Used for the exact mapping of **equatorial regions**.",
+            "**Bottom-Right Section (missing name):** Name = **Conical Projection**. Characteristics:\n- Developable surface is **conical** (cone-shaped).\n- Used mostly to make maps of **mid-latitude regions**."
+          ],
+          "final_answer": "1. Zenithal (flat surface, Polar regions); 2. Cylindrical (cylindrical surface, Equatorial regions); 3. Conical (conical surface, Mid-latitude regions)"
+        },
+        {
+          "source_tag": "Exam-Style Short Answer (Textbook p. 54–55)",
+          "problem": "Why can't we simply flatten a globe onto paper to make an accurate world map? How do cartographers solve this problem?",
+          "solution_steps": [
+            "Because Earth's surface is **curved (spherical/geoid)**, flattening a globe directly cuts the polar regions and continents, creating **distortions, wrinkles, and folds**.",
+            "Cartographers solve this through **Map Projections**—scientifically transferring the network of lines of latitude and longitude (**graticule**) from a globe onto a developable surface (cylinder, flat plane, or cone) using light/mathematical methods."
+          ],
+          "final_answer": "Direct flattening distorts, cuts, and wrinkles the curved surface; cartographers solve it scientifically using Map Projections (Cylindrical, Zenithal, Conical)."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Mixing up which projection maps which climate/latitude belt (e.g., matching Conical with Polar regions).",
+          "correction": "Picture where the surface **touches** the globe cleanly: a **Cylinder** hugs the **Equator**, a flat **Zenithal** sheet sits right on top of the **Pole**, and a party-hat **Cone** rests around the **Mid-latitudes**!"
+        }
+      ],
+      "quick_summary": [
+        "**Cartography** is map making; **Map Projection** scientifically transfers the graticule from a curved globe to a flat developable surface.",
+        "Three types of map projections: **Cylindrical** (equatorial regions), **Zenithal** (flat surface, polar regions), and **Conical** (mid-latitude regions)."
+      ]
+    },
+    {
+      "subtopic_no": "4.4",
+      "subtopic_title": "Modern Cartography and Geographic Information System (GIS)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "High-yield short-note topic! Know the exact expansion and definition of **GIS (Geographic Information System)**, how digital base maps use latitude/longitude, and list at least 4–6 **fields where GIS is used** (cartography, resource conservation, disaster management, tourism, transportation, communication).",
+      "overview": "Today, map making has moved far beyond placing light bulbs inside glass globes. Alongside mathematical formulas, computers and satellites power **Geographic Information Systems (GIS)**—turning geographic data into precise digital maps that guide navigation, urban planning, and disaster rescue.",
+      "key_concepts": [
+        {
+          "title": "Modern Cartography & Geographic Information System (GIS)",
+          "content": "- **Mathematical & Digital Cartography:** Beyond traditional light-shadow projections, modern cartographers use **mathematical techniques** and innovative computer technologies to transfer Earth's features onto flat surfaces with high precision and accuracy.\n- **Geographic Information System (GIS):** The computer-based method of **collecting, analysing, and storing geographic information** and presenting it in the form of **maps, graphs, and tables** whenever needed.\n- **How GIS Works:** Maps serve as a primary information source in GIS. Using computers, maps are converted into **digital forms** by fixing exact **latitudinal and longitudinal positions**. Data collected on top of this **digital base map** can then be analysed and updated rapidly for different needs."
+        },
+        {
+          "title": "Major Uses / Applications of GIS & Daily-Life Examples",
+          "content": "According to the SCERT textbook, GIS technology is widely used in six key fields:\n1. **Cartography:** Creating and updating accurate digital maps.\n2. **Resource Conservation:** Monitoring forests, water bodies, agricultural land, and mineral resources.\n3. **Disaster Management:** Tracking floods, landslides, and cyclones; planning evacuation routes and relief camps.\n4. **Tourism:** Locating tourist attractions, hotels, heritage sites, and travel routes.\n5. **Transportation:** Live navigation apps (GPS route maps), traffic monitoring, and public transit tracking.\n6. **Communication:** Planning mobile tower networks, fibre-optic cables, and delivery logistics."
+        },
+        {
+          "title": "Importance of Proper Map Reading",
+          "content": "Geographical analysis and proper map reading are essential in daily life to identify three key details of any natural or man-made feature (water resources, forests, farmlands, arid regions, villages, towns, transport routes):\n1. **Exact Location** (using latitude and longitude)\n2. **Direction**\n3. **Altitude from sea level**"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "GIS (Geographic Information System)",
+          "definition": "A computer-based system for collecting, analysing, storing, and presenting geographic data as maps, graphs, and tables."
+        },
+        {
+          "term": "Digital Base Map",
+          "definition": "A computerized map anchored by exact latitude and longitude coordinates on which geographic data is layered in GIS."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_4_4_gis_workflow_uses",
+          "title": "Geographic Information System (GIS): Workflow & Key Applications",
+          "type": "svg",
+          "caption": "GIS collects geographic data onto a latitude-longitude digital base map, analyses and stores it, and outputs maps, graphs, and tables for six major real-world sectors.",
+          "alt_text": "Diagram showing the 4-stage GIS workflow (Collect -> Analyse & Store -> Digital Base Map -> Maps, Graphs & Tables) on the left, connected to six application badges (Cartography, Resource Conservation, Disaster Management, Tourism, Transportation, Communication) on the right.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Geographic Information System (GIS): How It Works &amp; Its Uses</text><rect x='26' y='44' width='260' height='184' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='156' y='64' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>GIS Process</text><rect x='46' y='74' width='220' height='28' rx='5' fill='#eff6ff' stroke='#93c5fd'/><text x='156' y='92' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>1. Collect Geographic Data</text><line x1='156' y1='102' x2='156' y2='114' stroke='#2563eb' stroke-width='2'/><rect x='46' y='114' width='220' height='28' rx='5' fill='#eff6ff' stroke='#93c5fd'/><text x='156' y='132' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>2. Fix Lat/Long on Digital Base Map</text><line x1='156' y1='142' x2='156' y2='154' stroke='#2563eb' stroke-width='2'/><rect x='46' y='154' width='220' height='28' rx='5' fill='#f0fdf4' stroke='#86efac'/><text x='156' y='172' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#15803d' text-anchor='middle'>3. Analyse &amp; Store in Computers</text><line x1='156' y1='182' x2='156' y2='192' stroke='#16a34a' stroke-width='2'/><rect x='46' y='192' width='220' height='26' rx='5' fill='#dcfce7' stroke='#16a34a'/><text x='156' y='209' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>4. Output: Maps, Graphs &amp; Tables</text><line x1='292' y1='136' x2='338' y2='136' stroke='#0f766e' stroke-width='3'/><polygon points='338,136 327,130 327,142' fill='#0f766e'/><rect x='346' y='44' width='308' height='184' rx='8' fill='#ffffff' stroke='#0d9488' stroke-width='1.6'/><text x='500' y='64' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#0f766e' text-anchor='middle'>Six Major Applications of GIS</text><rect x='362' y='78' width='132' height='36' rx='6' fill='#eff6ff' stroke='#93c5fd'/><text x='428' y='100' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Cartography</text><rect x='506' y='78' width='132' height='36' rx='6' fill='#f0fdf4' stroke='#86efac'/><text x='572' y='100' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>Resource Conserv.</text><rect x='362' y='124' width='132' height='36' rx='6' fill='#fef2f2' stroke='#fca5a5'/><text x='428' y='146' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>Disaster Mgmt.</text><rect x='506' y='124' width='132' height='36' rx='6' fill='#fef3c7' stroke='#fcd34d'/><text x='572' y='146' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>Tourism</text><rect x='362' y='170' width='132' height='36' rx='6' fill='#f5f3ff' stroke='#c4b5fd'/><text x='428' y='192' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#5b21b6' text-anchor='middle'>Transportation</text><rect x='506' y='170' width='132' height='36' rx='6' fill='#ecfeff' stroke='#67e8f9'/><text x='572' y='192' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#0e7490' text-anchor='middle'>Communication</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Exam-Style 4-Mark Note (Textbook p. 58)",
+          "problem": "What is Geographic Information System (GIS)? Mention any four fields in which GIS technology is used.",
+          "solution_steps": [
+            "**Definition:** GIS (Geographic Information System) is a computer-based method of collecting, analysing, and storing geographic information and presenting it as **maps, graphs, and tables** whenever needed.",
+            "**Base Map:** It converts maps into digital form using exact latitude and longitude coordinates.",
+            "**Four Major Fields of Use (any 4 of 6):**\n1. Cartography (map making)\n2. Resource conservation\n3. Disaster management\n4. Tourism *(also Transportation and Communication)*."
+          ],
+          "final_answer": "GIS collects, analyses, stores, and presents geographic data as maps, graphs, and tables; used in cartography, resource conservation, disaster management, tourism, transportation, and communication."
+        },
+        {
+          "source_tag": "Textbook p. 58 Discussion Question",
+          "problem": "List four day-to-day instances in which we use GIS technology.",
+          "solution_steps": [
+            "1. Using **mobile navigation apps** (like Google Maps) to find the fastest route and traffic updates (**transportation**).",
+            "2. Tracking **online food or parcel deliveries** in real time (**communication & logistics**).",
+            "3. Checking **flood/cyclone alert maps** and nearby relief shelters during heavy rain (**disaster management**).",
+            "4. Searching for nearby tourist spots, hospitals, ATMs, or hotels while travelling (**tourism & services**)."
+          ],
+          "final_answer": "Live route navigation, parcel/food delivery tracking, weather/disaster alerts, and locating tourist spots or nearby public services."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Writing that GIS only *draws maps* without mentioning data storage and analysis.",
+          "correction": "Always include all four textbook actions: **collecting, analysing, storing**, and **presenting** geographic information as **maps, graphs, and tables**!"
+        }
+      ],
+      "quick_summary": [
+        "**GIS (Geographic Information System)** collects, analyses, and stores geographic data on a digital base map (fixed by latitude & longitude) and outputs maps, graphs, and tables.",
+        "GIS is widely applied in **cartography, resource conservation, disaster management, tourism, transportation, and communication**.",
+        "Proper map reading identifies **exact location, direction, and altitude from sea level**."
+      ]
+    }
+  ]
+}

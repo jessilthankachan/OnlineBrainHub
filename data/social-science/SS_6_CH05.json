@@ -1,0 +1,355 @@
+{
+  "class": 6,
+  "board": "SCERT Kerala",
+  "subject": "Social Science",
+  "textbook_part": "Part 1 (2025 Edition)",
+  "chapter_no": "5",
+  "chapter_slug": "culture-and-cultural-diversities",
+  "chapter_title": "Culture and Cultural Diversities",
+  "schema_version": "2.2-scert-class6",
+  "batch_info": {
+    "current_batch": 1,
+    "total_batches": 1,
+    "included_subtopics": [
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4"
+    ],
+    "remaining_subtopics": []
+  },
+  "subtopics": [
+    {
+      "subtopic_no": "5.1",
+      "subtopic_title": "Unity in Diversity, Meaning and Components of Culture",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "Know the exact definition of **culture** and **socialisation**, and practice classifying examples into **Material Culture** (tangible/visible items like shirts, books, utensils, phones) vs **Non-Material Culture** (intangible items like language, beliefs, love, respect, knowledge). Remember how **Unity in Diversity** is expressed in Nehru's *The Discovery of India* (1946) and the 1988 song *Mile Sur Mera Tumhara*.",
+      "overview": "From the snow-capped Himalayas to the southern seas, India brings together diverse languages, foods, dresses, dances, and festivals within one shared national identity. Understanding what **culture** is, how we acquire it through **socialisation**, and how its **material and non-material components** shape human life reveals why respect for cultural diversity strengthens society.",
+      "key_concepts": [
+        {
+          "title": "Unity in Diversity in India",
+          "content": "- **Jawaharlal Nehru (*The Discovery of India*, 1946):** Described India as a land of vibrant colours, diverse languages, rich traditions, countless festivals, music, and dance forms—emphasizing that **India's true strength lies in embracing differences and finding 'unity in diversity'**.\n- **'Mile Sur Mera Tumhara' (1988):** A multilingual national integration song composed to strengthen national unity. Just as different rivers merge into one ocean, diverse people, cultures, and ideas come together to create unity.\n- **Cultural Diversity in Daily Life (Kerala vs Rajasthan Example):**\n  - *Similarities (Onam in Kerala & Hariyali Teej in Rajasthan):* Celebrated in the same month (*Chingam* / *Sravana*), putting up swings, wearing new clothes, preparing sweets, and feasting at relatives' houses.\n  - *Differences:* Rajasthan celebrates fairs like *Pushkar Mela* and *Gaja Mela*; traditional men's wear includes turbans and coats, and women wear skirts, *cholis* (blouses), and sarees.\n- **Linguistic & Social Diversity:** India is home to diverse religions, castes, tribal communities, and languages (15 regional languages appear in the language panel of Indian currency notes plus Hindi and English, and 22 languages are listed in the Eighth Schedule of the Indian Constitution)."
+        },
+        {
+          "title": "What is Culture & Socialisation?",
+          "content": "- **Meaning of Culture:** Culture is formed by factors such as our food, clothing, language, and the way we think and act. It is **inherited traditionally as members of society**, and **all the achievements of humanity** (art, music, literature, philosophy, religion, science) can be termed as culture.\n- **Human-Made:** Culture is what sets humans apart from other species; because all cultural elements are created by humans, culture is considered **human-made**.\n- **Socialisation:** The **learning process through which individuals learn how to behave and interact within the society they live in**. It **begins at birth and continues throughout life**. Major agents of socialisation are **family, education (school), peers, and media**."
+        },
+        {
+          "title": "Components of Culture: Material vs Non-Material Culture",
+          "content": "Culture consists of two broad components:\n1. **Material Culture (Visible & Tangible):** Physical, human-made objects that can be seen and touched on the surface—e.g., food, clothing, household items, utensils, houses, books, bags, watches, phones, and spades.\n2. **Non-Material Culture (Invisible & Intangible):** Ideas, values, and practices that cannot be touched physically—e.g., language (such as Malayalam), religious beliefs, thoughts, ideas, love, respect, knowledge, rituals, symbols, traditions, and behaviour."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Culture",
+          "definition": "All human-made achievements inherited traditionally as members of society, including food, clothing, language, beliefs, arts, and ways of thinking and acting."
+        },
+        {
+          "term": "Socialisation",
+          "definition": "The lifelong learning process (starting at birth) through which individuals acquire culture and learn how to behave and interact in society."
+        },
+        {
+          "term": "Material Culture",
+          "definition": "Tangible, visible human-made components of culture such as food, clothing, tools, houses, and gadgets."
+        },
+        {
+          "term": "Non-Material Culture",
+          "definition": "Intangible, invisible components of culture such as language, beliefs, thoughts, values, love, respect, and knowledge."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_5_1_culture_components",
+          "title": "Two Components of Culture (Material vs Non-Material) & Agents of Socialisation",
+          "type": "svg",
+          "caption": "Culture splits into tangible Material Culture and intangible Non-Material Culture, both acquired continuously from birth through socialisation agents (family, school, peers, media).",
+          "alt_text": "Two-panel concept graphic showing Material Culture (visible/tangible items) versus Non-Material Culture (invisible/intangible ideas) on the left, and the four agents of lifelong Socialisation on the right.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Components of Culture &amp; Lifelong Socialisation</text><rect x='24' y='42' width='388' height='186' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><rect x='158' y='52' width='120' height='28' rx='6' fill='#2563eb'/><text x='218' y='71' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#ffffff' text-anchor='middle'>CULTURE</text><line x1='188' y1='80' x2='120' y2='102' stroke='#2563eb' stroke-width='2'/><line x1='248' y1='80' x2='316' y2='102' stroke='#16a34a' stroke-width='2'/><rect x='38' y='102' width='168' height='114' rx='6' fill='#eff6ff' stroke='#93c5fd'/><text x='122' y='122' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Material Culture</text><text x='122' y='138' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>(Visible &amp; Tangible)</text><text x='122' y='160' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Shirt, Book, Utensils</text><text x='122' y='178' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>House, Bag, Watch</text><text x='122' y='196' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Phone, Spade, Food</text><rect x='230' y='102' width='168' height='114' rx='6' fill='#f0fdf4' stroke='#86efac'/><text x='314' y='122' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Non-Material Culture</text><text x='314' y='138' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>(Invisible &amp; Intangible)</text><text x='314' y='160' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Language (Malayalam)</text><text x='314' y='178' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Religious Beliefs, Love</text><text x='314' y='196' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Respect, Knowledge</text><rect x='432' y='42' width='224' height='186' rx='8' fill='#ffffff' stroke='#d97706' stroke-width='1.6'/><text x='544' y='64' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Agents of Socialisation</text><text x='544' y='80' font-family='Arial, sans-serif' font-size='10' fill='#78350f' text-anchor='middle'>(Begins at birth; lifelong learning)</text><rect x='454' y='92' width='180' height='26' rx='5' fill='#fef3c7' stroke='#fcd34d'/><text x='544' y='109' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>1. Family</text><rect x='454' y='124' width='180' height='26' rx='5' fill='#fef3c7' stroke='#fcd34d'/><text x='544' y='141' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>2. Education / School</text><rect x='454' y='156' width='180' height='26' rx='5' fill='#fef3c7' stroke='#fcd34d'/><text x='544' y='173' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>3. Peers (Friends)</text><rect x='454' y='188' width='180' height='26' rx='5' fill='#fef3c7' stroke='#fcd34d'/><text x='544' y='205' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>4. Media &amp; Society</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 64 Classification Activity",
+          "problem": "Classify the following items into **Material Culture** and **Non-Material Culture**: *Malayalam, Shirt, Book, Religious beliefs, Utensils, House, Bag, Love, Watch, Phone, Spade, Respect, Knowledge.*",
+          "solution_steps": [
+            "**Rule:** Tangible physical objects that can be seen and touched belong to **Material Culture**; intangible ideas, feelings, values, and languages belong to **Non-Material Culture**.",
+            "**Material Culture:** Shirt, Book, Utensils, House, Bag, Watch, Phone, Spade.",
+            "**Non-Material Culture:** Malayalam, Religious beliefs, Love, Respect, Knowledge."
+          ],
+          "final_answer": "Material: Shirt, Book, Utensils, House, Bag, Watch, Phone, Spade | Non-Material: Malayalam, Religious beliefs, Love, Respect, Knowledge"
+        },
+        {
+          "source_tag": "Textbook p. 62 Comparison Question",
+          "problem": "Compare the **Onam** festival of Kerala and the **Hariyali Teej** festival of Rajasthan based on Rithi's message.",
+          "solution_steps": [
+            "**Similarities:** Both are celebrated during the same season/month (*Chingam* in Kerala / *Sravana* in Rajasthan), and both involve putting up swings, wearing new clothes, eating special sweets, and feasting at relatives' houses.",
+            "**Differences (Features unique to Rajasthan):** Celebrates traditional fairs like *Pushkar Mela* and *Gaja Mela*; men wear turbans and coats, while women wear skirts, *cholis*, and sarees."
+          ],
+          "final_answer": "Shared festive spirit (swings, sweets, new clothes, family feasts in Chingam/Sravana) alongside distinct regional dresses and fairs."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Placing **Language** (e.g., Malayalam) or **Knowledge** into Material Culture because we see words written inside a book.",
+          "correction": "A **book** is **Material Culture** (physical paper object), whereas **language (Malayalam)** and **knowledge** are **Non-Material Culture** (intangible ideas and communication systems)."
+        }
+      ],
+      "quick_summary": [
+        "**Culture** encompasses all human-made achievements (food, clothing, language, beliefs, arts) inherited as members of society.",
+        "Individuals acquire culture throughout life via **socialisation** (through family, school, peers, and media).",
+        "Culture has two components: **Material Culture** (tangible objects) and **Non-Material Culture** (intangible beliefs, values, language, knowledge)."
+      ]
+    },
+    {
+      "subtopic_no": "5.2",
+      "subtopic_title": "Features of Culture",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Summative Assessment (Q3(B) a & b)! Memorize all **five core features of culture** (**Learnt, Shared, Symbolic, Dynamic, Customary**), the term **Enculturation**, and how each textbook indicator (Onam feast, National symbols, modern marriages, Theyyam/Padayani) maps to its exact feature!",
+      "overview": "Cultures vary widely across the globe, yet every human culture obeys five universal characteristics: it is **learnt**, **shared**, **symbolic**, **dynamic**, and **customary**. Recognising these features explains how traditions survive across generations while adapting to modern life.",
+      "key_concepts": [
+        {
+          "title": "1. Culture is Learnt (Enculturation) & 2. Culture is Shared",
+          "content": "- **1. Culture is Learnt:** Culture is **NOT innate (not born with us)**; we acquire it through the process of **socialisation** via interactions with **family, school, peers, and society** (e.g., learning to respect elders from family, standing up during the National Anthem, making *Athappookkalam*).\n  - **Enculturation:** The process by which an individual **learns and habitualises their own culture**.\n- **2. Culture is Shared:** Culture belongs to a whole community, not a single isolated person. It is **collectively received and transmitted** through common traditions, food, and celebrations—for example, all sections of society sitting together to enjoy the **Onam Feast (*Onasadya*)** on banana leaves, or a school Cultural Day uniting students from different states."
+        },
+        {
+          "title": "3. Culture is Symbolic",
+          "content": "- **Symbols in Culture:** Cultures express deep shared meanings and values through **symbols**—including **national symbols** (National Flag, National Emblem, National Anthem, National Bird—Peacock, patriotic songs) that evoke **nationalism** (patriotism and national unity), as well as **language, gestures** (folding hands to greet elders/guests), **colours** (white signifying peace), **monuments**, and **religious symbols**.\n- These symbols nurture cultural identity and shared social values across generations."
+        },
+        {
+          "title": "4. Culture is Dynamic (Blending Tradition & Modernity)",
+          "content": "- **Culture Keeps Changing:** Culture is not frozen in time; it evolves continuously by **incorporating tradition and modernity at the same time**.\n- **Textbook Example — Changes in Marriage Practices:** Earlier marriages were simple one-day ceremonies held in a front-yard pavilion with close relatives cooking the food. Modern marriages often take place in decorated auditoriums with photography/videography, pre-wedding celebrations (*haldi*, *mehandi*), catering teams, and **event management** (creating new employment sectors)—yet core traditional marriage customs still continue alongside these modern changes."
+        },
+        {
+          "title": "5. Culture is Customary",
+          "content": "- **Continuity of Traditional Customs:** Every society preserves traditional **customs and rituals** passed down from ancestors to new generations.\n- **Textbook Example — Theyyam (Northern Kerala):** A customary ritualistic art form performed annually at *Kaavu* (sacred groves) and other places. It begins with the ritual *'Adayalam Kodukkal'* (fixing the date and preparing the artist), and the performer observes *vrutham* (vow) for 1 to 7 days. Similarly, ritual arts like **Padayani** reflect the customary continuity of Kerala's culture."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Enculturation",
+          "definition": "The process of an individual learning and habitualising their own culture."
+        },
+        {
+          "term": "Nationalism",
+          "definition": "A feeling of patriotism and national unity evoked by shared symbols like the National Flag, Emblem, and Anthem."
+        },
+        {
+          "term": "Dynamic Culture",
+          "definition": "The quality of culture undergoing continuous change over time while blending tradition with modernity."
+        },
+        {
+          "term": "Theyyam",
+          "definition": "A customary ritual art form of northern Kerala performed at sacred groves (Kaavu), showcasing cultural continuity."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_5_2_five_features_culture",
+          "title": "Five Core Features of Culture & Their Exam Indicators",
+          "type": "svg",
+          "caption": "Every human culture is Learnt, Shared, Symbolic, Dynamic, and Customary—paired here with the exact indicators from the SCERT textbook concept map (p. 69).",
+          "alt_text": "Central hub labeled Features of Culture branching into five colored boxes: Learnt (Athappookkalam, Enculturation), Shared (Onam Feast together), Symbolic (National Flag, White for peace), Dynamic (Event management in weddings), and Customary (Theyyam, Padayani).",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Five Essential Features of Culture</text><circle cx='340' cy='138' r='44' fill='#1e3a8a' stroke='#93c5fd' stroke-width='3'/><text x='340' y='134' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#ffffff' text-anchor='middle'>FEATURES</text><text x='340' y='150' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#dbeafe' text-anchor='middle'>OF CULTURE</text><line x1='298' y1='116' x2='224' y2='84' stroke='#2563eb' stroke-width='2.2'/><line x1='382' y1='116' x2='456' y2='84' stroke='#16a34a' stroke-width='2.2'/><line x1='296' y1='154' x2='224' y2='188' stroke='#7c3aed' stroke-width='2.2'/><line x1='384' y1='154' x2='456' y2='188' stroke='#d97706' stroke-width='2.2'/><line x1='340' y1='182' x2='340' y2='202' stroke='#dc2626' stroke-width='2.2'/><rect x='26' y='44' width='202' height='68' rx='7' fill='#eff6ff' stroke='#2563eb' stroke-width='1.6'/><text x='127' y='64' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>1. Learnt (Not Innate)</text><text x='127' y='82' font-family='Arial, sans-serif' font-size='10.5' fill='#1d4ed8' text-anchor='middle'>Via Socialisation / Enculturation</text><text x='127' y='98' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#475569' text-anchor='middle'>Ex: Athappookkalam, Respecting elders</text><rect x='452' y='44' width='202' height='68' rx='7' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.6'/><text x='553' y='64' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>2. Shared Collectively</text><text x='553' y='82' font-family='Arial, sans-serif' font-size='10.5' fill='#15803d' text-anchor='middle'>Connects &amp; unites all sections</text><text x='553' y='98' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#475569' text-anchor='middle'>Ex: Onam Feast, Cultural Day</text><rect x='26' y='154' width='202' height='68' rx='7' fill='#f5f3ff' stroke='#7c3aed' stroke-width='1.6'/><text x='127' y='174' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#5b21b6' text-anchor='middle'>3. Symbolic</text><text x='127' y='192' font-family='Arial, sans-serif' font-size='10.5' fill='#6d28d9' text-anchor='middle'>Uses gestures, emblems, colours</text><text x='127' y='208' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#475569' text-anchor='middle'>Ex: National Flag, White = Peace</text><rect x='452' y='154' width='202' height='68' rx='7' fill='#fef3c7' stroke='#d97706' stroke-width='1.6'/><text x='553' y='174' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>4. Dynamic (Changing)</text><text x='553' y='192' font-family='Arial, sans-serif' font-size='10.5' fill='#b45309' text-anchor='middle'>Blends tradition &amp; modernity</text><text x='553' y='208' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#475569' text-anchor='middle'>Ex: Event Management in weddings</text><rect x='244' y='202' width='192' height='40' rx='6' fill='#fef2f2' stroke='#dc2626' stroke-width='1.6'/><text x='340' y='219' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>5. Customary (Rituals)</text><text x='340' y='234' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Ex: Theyyam, Customs of Padayani</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q3(B)(a) & (b)",
+          "problem": "(a) A school news report on *Cultural Day* mentions that students from different states presented their costumes, dances, and food styles, and notes that 'culture is a force that connects people across the world.' Which feature of culture is connected to this news?\nA. Culture is symbolic   B. Culture is customary   C. Culture is dynamic   D. Culture is shared\n(b) Why is it said that **culture is learned**? Explain. *(4 marks)*",
+          "solution_steps": [
+            "(a) Presenting diverse cultural practices together and connecting people across communities demonstrates that **Culture is shared** $\\rightarrow$ **Option D**.",
+            "(b) Key scoring points (from official Answer Key & Textbook p. 66):\n1. Culture is **not innate** (humans are not born knowing cultural practices).\n2. It is **acquired through the process of socialisation**.\n3. We learn cultural habits—such as respecting elders, behaving politely in society, and standing for the National Anthem—through daily interaction with **family, school, peers, and society**.\n4. Learning and habitualising one's own culture is called **enculturation**."
+          ],
+          "final_answer": "(a) **D. Culture is shared**; (b) Culture is not innate—it is acquired lifelong through socialisation via family, school, peers, and society (enculturation)."
+        },
+        {
+          "source_tag": "Textbook p. 69 Concept Map Matching",
+          "problem": "Match each indicator to the correct feature of culture (*Learnt, Shared, Symbolic, Dynamic, Customary*): *Customs of Padayani, Event Management, Athappookkalam, White signifying peace, All sections of people having Onam feast together.*",
+          "solution_steps": [
+            "- **Athappookkalam** (floral design skill passed down and practiced) $\\rightarrow$ **Learnt**",
+            "- **All sections of people having Onam feast together** $\\rightarrow$ **Shared**",
+            "- **White signifying peace** $\\rightarrow$ **Symbolic**",
+            "- **Event Management** (modern trend changing traditional marriage ceremonies) $\\rightarrow$ **Dynamic**",
+            "- **Customs of Padayani** (traditional ritual art form) $\\rightarrow$ **Customary**"
+          ],
+          "final_answer": "Learnt: Athappookkalam | Shared: Onam feast together | Symbolic: White signifying peace | Dynamic: Event Management | Customary: Customs of Padayani"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing **Socialisation** with **Enculturation**, or thinking culture is inherited biologically (by birth).",
+          "correction": "Culture is **NEVER innate/biological**—it is learnt! **Socialisation** is the broad lifelong process of learning how to behave and interact in society, while **Enculturation** specifically means an individual learning and habitualising their **own** culture."
+        }
+      ],
+      "quick_summary": [
+        "Culture has five key features: **Learnt** (via socialisation/enculturation, not innate), **Shared** (Onam feast, Cultural Day), **Symbolic** (National Flag, gestures, white for peace), **Dynamic** (changing wedding styles/event management), and **Customary** (Theyyam, Padayani)."
+      ]
+    },
+    {
+      "subtopic_no": "5.3",
+      "subtopic_title": "Cultural Changes: Internal Factors (Diffusion, Acculturation & Assimilation)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Exam (Q3(A)(a))! Be crystal-clear on the **three internal ways cultures change when they come into contact**: (1) **Cultural Diffusion** (friendly blending/spread of unique traits, e.g., panipuri/paneer tikka/Holi in Kerala); (2) **Acculturation** (**partial** adoption of another culture while **keeping** one's own—Rithi celebrating both Teej & Onam); and (3) **Cultural Assimilation** (**complete** absorption into a dominant culture so original traits are lost—Vinu's family in Australia)!",
+      "overview": "Because culture is dynamic, elements of both material and non-material culture transform over time. When two different cultures meet inside a society, internal cultural changes unfold through three distinct processes: **cultural diffusion**, **acculturation**, and **cultural assimilation**.",
+      "key_concepts": [
+        {
+          "title": "What is Cultural Change? & 1. Cultural Diffusion",
+          "content": "- **Cultural Change:** The transformation that takes place in **both material and non-material elements of culture across time** (visible in diet, clothing, family relationships, and education systems). It happens due to **internal factors** (contact between cultures) and **external factors** (innovations and environment).\n- **1. Cultural Diffusion:**\n  - *Definition:* The **spread of unique aspects of one culture into another** when different cultures interact in a **friendly manner** (two-way: from one culture to another and vice versa).\n  - *Examples:* Along with traditional Kerala dishes (*puttu, dosa, appam*), non-Kerala dishes like *naan, chapathi, tandoori, panipuri, paneer tikka, dal makhani, al faham, manthi,* and *noodles* became widely popular in Kerala as guest workers arrived; Malayalis also celebrating **Holi**; blending of clothing, languages, and festivals."
+        },
+        {
+          "title": "2. Acculturation (Partial Change — Original Culture Sustained)",
+          "content": "- **Definition:** Occurs when individuals or groups **learn and accommodate to another (dominant) culture while still maintaining many of their own original cultural practices**.\n- **Key Feature:** Only **partial changes** happen in one's own culture; original cultural roots are **NOT lost**.\n- **Textbook Example:** Rithi's Rajasthani family settled in Kerala—she celebrates **Onam** with friends in Kerala while still going to her village to celebrate **Hariyali Teej** (just as guest workers in Kerala celebrate **both Holi and Onam**)."
+        },
+        {
+          "title": "3. Cultural Assimilation (Complete Absorption — Original Culture Replaced)",
+          "content": "- **Definition:** Occurs when **one dominant culture subordinates another culture**, and individuals or groups are **completely absorbed into the dominant culture**.\n- **Key Feature:** The unique features of one's original culture are **gradually lost** and replaced by the language, food habits, and social practices of the dominant culture.\n- **Textbook Example:** Vinu and his family migrated from Kerala to Australia, obtained Australian citizenship, and gradually gave up their original cultural practices to completely adopt Australian language, food habits, and lifestyle."
+        },
+        {
+          "title": "Acculturation vs Cultural Assimilation (Direct Exam Comparison)",
+          "content": "- **Similarity:** Both occur when different cultures come into contact with a dominant culture.\n- **Core Difference:**\n  - In **Acculturation**, people adapt to the dominant culture **while preserving their own original culture** (e.g., Rithi's family in Kerala).\n  - In **Cultural Assimilation**, people are **completely absorbed** into the dominant culture and **gradually lose their own unique cultural traits** (e.g., Vinu's family in Australia)."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Cultural Change",
+          "definition": "Transformation occurring in both material and non-material elements of culture over time."
+        },
+        {
+          "term": "Cultural Diffusion",
+          "definition": "The friendly spread and blending of unique cultural traits (food, dress, festivals) from one culture into another."
+        },
+        {
+          "term": "Acculturation",
+          "definition": "Accommodating to another culture (partial change) while still maintaining and preserving one's own original cultural practices."
+        },
+        {
+          "term": "Cultural Assimilation",
+          "definition": "Complete absorption of an individual or group into a dominant culture, causing original cultural features to be gradually lost."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_5_3_internal_cultural_change",
+          "title": "Internal Cultural Changes: Diffusion vs Acculturation vs Assimilation",
+          "type": "svg",
+          "caption": "Diffusion shares traits across cultures peacefully; Acculturation adds Culture B while keeping Culture A (A + B); Assimilation replaces Culture A completely with dominant Culture B.",
+          "alt_text": "Three-panel visual diagram contrasting Cultural Diffusion (two-way friendly exchange between A and B), Acculturation (person keeping A while adding B, Rithi's example), and Cultural Assimilation (A completely absorbed into dominant B, Vinu's example).",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Internal Factors of Cultural Change (Cultural Contact)</text><rect x='22' y='42' width='202' height='188' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='123' y='62' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>1. Cultural Diffusion</text><circle cx='88' cy='112' r='30' fill='#dbeafe' stroke='#2563eb' stroke-width='2'/><text x='88' y='116' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Culture A</text><circle cx='158' cy='112' r='30' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='158' y='116' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Culture B</text><line x1='112' y1='102' x2='134' y2='102' stroke='#dc2626' stroke-width='2.2'/><line x1='134' y1='122' x2='112' y2='122' stroke='#dc2626' stroke-width='2.2'/><text x='123' y='162' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Friendly spread &amp; blending</text><rect x='34' y='174' width='178' height='44' rx='5' fill='#eff6ff' stroke='#93c5fd'/><text x='123' y='191' font-family='Arial, sans-serif' font-size='10' fill='#1e3a8a' text-anchor='middle'>Ex: Panipuri, Paneer Tikka</text><text x='123' y='207' font-family='Arial, sans-serif' font-size='10' fill='#1e3a8a' text-anchor='middle'>&amp; Holi celebrated in Kerala</text><rect x='239' y='42' width='202' height='188' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><text x='340' y='62' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>2. Acculturation</text><circle cx='316' cy='112' r='30' fill='#fef3c7' stroke='#d97706' stroke-width='2.2'/><circle cx='364' cy='112' r='30' fill='#dcfce7' opacity='0.78' stroke='#16a34a' stroke-width='2.2'/><text x='304' y='116' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>Own</text><text x='376' y='116' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>New</text><text x='340' y='162' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>Partial change; KEEP own!</text><rect x='251' y='174' width='178' height='44' rx='5' fill='#f0fdf4' stroke='#86efac'/><text x='340' y='191' font-family='Arial, sans-serif' font-size='10' fill='#166534' text-anchor='middle'>Ex: Rithi celebrating BOTH</text><text x='340' y='207' font-family='Arial, sans-serif' font-size='10' fill='#166534' text-anchor='middle'>Teej (own) &amp; Onam (Kerala)</text><rect x='456' y='42' width='202' height='188' rx='8' fill='#ffffff' stroke='#dc2626' stroke-width='1.6'/><text x='557' y='62' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#991b1b' text-anchor='middle'>3. Cultural Assimilation</text><circle cx='557' cy='112' r='36' fill='#fee2e2' stroke='#dc2626' stroke-width='2.4'/><circle cx='557' cy='112' r='14' fill='#fca5a5' stroke='#b91c1c' stroke-width='1.5' stroke-dasharray='3,2'/><text x='557' y='92' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#991b1b' text-anchor='middle'>Dominant</text><text x='557' y='116' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#7f1d1d' text-anchor='middle'>Lost</text><text x='557' y='162' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Fully absorbed; own LOST!</text><rect x='468' y='174' width='178' height='44' rx='5' fill='#fef2f2' stroke='#fca5a5'/><text x='557' y='191' font-family='Arial, sans-serif' font-size='10' fill='#991b1b' text-anchor='middle'>Ex: Vinu's family fully</text><text x='557' y='207' font-family='Arial, sans-serif' font-size='10' fill='#991b1b' text-anchor='middle'>adopting Australian culture</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q3(A)(a)",
+          "problem": "Match the indicators with the correct type of cultural change:\n- **(i)** Partial changes occur in one's own culture due to the influence of another culture, while many original elements are sustained.\n- **(ii)** One culture completely dominates and absorbs another culture.\n- **(iii)** Unique characteristics of one culture spread and blend into another culture.\n*Options:* (a) Cultural diffusion, (b) Acculturation, (c) Cultural assimilation",
+          "solution_steps": [
+            "- Indicator **(i)** describes partial adoption while retaining original traits $\\rightarrow$ **b) Acculturation**.",
+            "- Indicator **(ii)** describes complete dominance/absorption replacing the original culture $\\rightarrow$ **c) Cultural assimilation**.",
+            "- Indicator **(iii)** describes friendly blending of unique traits across cultures $\\rightarrow$ **a) Cultural diffusion**."
+          ],
+          "final_answer": "**i - b (Acculturation), ii - c (Cultural assimilation), iii - a (Cultural diffusion)** (Option C in 2025 Exam)"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Mixing up **Acculturation** and **Cultural Assimilation** in match-the-following questions.",
+          "correction": "Use the keyword test: **'partial changes / original sustained'** ALWAYS means **Acculturation**; **'completely absorbed / dominates / original lost'** ALWAYS means **Cultural Assimilation**!"
+        }
+      ],
+      "quick_summary": [
+        "Internal cultural change occurs through contact between cultures in three ways: **Cultural Diffusion** (friendly spread of traits), **Acculturation** (partial adaptation while keeping original culture), and **Cultural Assimilation** (complete absorption into a dominant culture)."
+      ]
+    },
+    {
+      "subtopic_no": "5.4",
+      "subtopic_title": "Cultural Changes: External Factors (Innovations & Environmental Changes)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Exam (Q3(A)(b) — 4 marks)! Be ready to explain how **technological development leads to cultural innovation** using the exact textbook examples: **evolution of cooking stoves** (*Wood $\\rightarrow$ Kerosene wick $\\rightarrow$ Kerosene pressure $\\rightarrow$ Gas $\\rightarrow$ Induction $\\rightarrow$ Oven*), changes in cooking methods, and **online food purchasing systems**. Also master the p. 74 news-headline classification table!",
+      "overview": "Not all cultural changes come from people of different cultures meeting—powerful **external forces** reshape human lifestyles just as deeply. Advances in technology spark **cultural innovations**, while natural disasters and climate shifts force communities to relocate and reorganize their daily lives.",
+      "key_concepts": [
+        {
+          "title": "1. Cultural Innovations (Driven by Technological Progress)",
+          "content": "- **How Technology Drives Cultural Change:** Developments in science and technology introduce new tools, methods, and conveniences called **cultural innovations**, transforming everyday life.\n- **Textbook Example 1 — Evolution of Cooking Stoves:** Technological progress reshaped kitchen designs and food culture across six stages:\n  **Wood Stove $\\rightarrow$ Kerosene Stove (wick) $\\rightarrow$ Kerosene Stove (pressure) $\\rightarrow$ Gas Stove $\\rightarrow$ Induction Stove $\\rightarrow$ Oven**.\n- **Textbook Example 2 — Online Food Systems:** Modern digital technology and mobile apps have transformed how people order and purchase food online."
+        },
+        {
+          "title": "2. Environmental Changes (Natural Disasters & Climate Change)",
+          "content": "- **Impact of Environment on Culture:** Natural calamities and climate change directly alter where people live, what they build, and how they earn a living.\n- **Key Environmental Triggers:** **Landslides, droughts, floods, and rising sea levels** often force communities to leave their native places and migrate elsewhere (such as government rehabilitation townships), causing major shifts in their daily lives and cultural practices."
+        },
+        {
+          "title": "Complete Summary: Internal vs External Factors & Cultural Harmony",
+          "content": "- **Internal Factors of Cultural Change (within society / cultural contact):**\n  1. Cultural Diffusion\n  2. Acculturation\n  3. Cultural Assimilation\n- **External Factors of Cultural Change:**\n  1. Cultural Innovations (technology)\n  2. Environmental Changes (natural disasters, climate change)\n- **Core Social Value:** The beauty and goodness of social life lie in the peaceful coexistence of diverse cultures; hence we must **respect and tolerate different cultures** and promote **cultural harmony**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Cultural Innovation",
+          "definition": "New tools, designs, or practices driven by technological development (such as modern stoves and online food delivery) that transform culture."
+        },
+        {
+          "term": "Environmental Change",
+          "definition": "Natural disasters (floods, landslides, droughts) and climate changes (rising sea levels) that displace populations and alter their cultural lifestyles."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_5_4_external_cultural_change",
+          "title": "External Factors of Cultural Change: Technology (Stoves) & Environment",
+          "type": "svg",
+          "caption": "Top: Technological innovation transformed food culture from wood stoves to induction stoves, ovens, and online food apps. Bottom: Environmental disasters force displacement and lifestyle change alongside internal cultural contact.",
+          "alt_text": "Two-section infographic displaying the 6-stage cooking stove progression (Wood, Kerosene Wick, Kerosene Pressure, Gas, Induction, Oven) under Cultural Innovation at top, and Environmental Changes versus Internal Factors summary cards at bottom.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>External Factors of Cultural Change &amp; Master Classification</text><rect x='24' y='38' width='632' height='92' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='340' y='58' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>1. Cultural Innovation via Technology: Evolution of Cooking Stoves + Online Food Apps</text><rect x='36' y='70' width='86' height='46' rx='5' fill='#fef3c7' stroke='#d97706'/><text x='79' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Wood</text><text x='79' y='105' font-family='Arial, sans-serif' font-size='10' fill='#78350f' text-anchor='middle'>Stove</text><text x='130' y='96' font-family='Arial, sans-serif' font-size='14' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='138' y='70' width='88' height='46' rx='5' fill='#ffedd5' stroke='#ea580c'/><text x='182' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#9a3412' text-anchor='middle'>Kerosene</text><text x='182' y='105' font-family='Arial, sans-serif' font-size='10' fill='#9a3412' text-anchor='middle'>(Wick)</text><text x='234' y='96' font-family='Arial, sans-serif' font-size='14' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='242' y='70' width='90' height='46' rx='5' fill='#fee2e2' stroke='#dc2626'/><text x='287' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>Kerosene</text><text x='287' y='105' font-family='Arial, sans-serif' font-size='10' fill='#991b1b' text-anchor='middle'>(Pressure)</text><text x='340' y='96' font-family='Arial, sans-serif' font-size='14' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='348' y='70' width='84' height='46' rx='5' fill='#dbeafe' stroke='#2563eb'/><text x='390' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Gas</text><text x='390' y='105' font-family='Arial, sans-serif' font-size='10' fill='#1d4ed8' text-anchor='middle'>Stove</text><text x='440' y='96' font-family='Arial, sans-serif' font-size='14' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='448' y='70' width='92' height='46' rx='5' fill='#dcfce7' stroke='#16a34a'/><text x='494' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>Induction</text><text x='494' y='105' font-family='Arial, sans-serif' font-size='10' fill='#15803d' text-anchor='middle'>Stove</text><text x='548' y='96' font-family='Arial, sans-serif' font-size='14' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='556' y='70' width='88' height='46' rx='5' fill='#f5f3ff' stroke='#7c3aed'/><text x='600' y='90' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#5b21b6' text-anchor='middle'>Oven &amp;</text><text x='600' y='105' font-family='Arial, sans-serif' font-size='10' fill='#6d28d9' text-anchor='middle'>Online Apps</text><rect x='24' y='142' width='308' height='94' rx='8' fill='#fef2f2' stroke='#dc2626' stroke-width='1.6'/><text x='178' y='162' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#991b1b' text-anchor='middle'>2. Environmental Changes (External)</text><text x='178' y='184' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Landslides • Droughts • Floods • Sea-Level Rise</text><text x='178' y='204' font-family='Arial, sans-serif' font-size='10.5' fill='#475569' text-anchor='middle'>Forces migration &amp; relocation to new areas,</text><text x='178' y='220' font-family='Arial, sans-serif' font-size='10.5' fill='#475569' text-anchor='middle'>changing homes, occupations &amp; daily life</text><rect x='348' y='142' width='308' height='94' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.6'/><text x='502' y='162' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Master Summary: Factors of Cultural Change</text><text x='502' y='186' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Internal: Diffusion, Acculturation, Assimilation</text><text x='502' y='208' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#15803d' text-anchor='middle'>External: Cultural Innovations, Environment</text><text x='502' y='226' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Respect &amp; tolerance foster cultural harmony!</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q3(A)(b)",
+          "problem": "\"The development of technology leads to cultural innovation.\" Do you agree with this statement? Explain with examples. *(4 marks)*",
+          "solution_steps": [
+            "**Standpoint:** **Yes, I agree** with this statement—technological progress is a major external factor causing cultural innovations and changing our daily habits.",
+            "**Example 1 (Cooking Stoves & Kitchens):** Over time, stove technology progressed from traditional **wood stoves** to **kerosene stoves (wick & pressure)**, **gas stoves**, **induction stoves**, and **ovens**, dramatically changing cooking methods and food culture.",
+            "**Example 2 (Online Food Systems):** Today, smartphones and **online delivery systems** are widely used to purchase food, transforming how families eat and shop.",
+            "**Example 3 (Communication & Celebrations):** Digital media, photography, and internet platforms have also transformed education, communication, and celebrations."
+          ],
+          "final_answer": "Yes; technological advances (e.g., wood to gas/induction stoves and ovens, changing cooking methods, and online food purchasing systems) directly drive cultural innovation."
+        },
+        {
+          "source_tag": "Textbook p. 74 News Headline Classification Table",
+          "problem": "Arrange the following 5 news headlines into **Internal Factors** (*Cultural Diffusion, Acculturation, Cultural Assimilation*) and **External Factors** (*Environmental Change, Cultural Innovation*):\n1. *Government to build townships for those who lost their homes in natural calamities.*\n2. *Government scheme for kitchen renovation for all BPL families.*\n3. *Malayalis also celebrate Holi by splashing colours.*\n4. *Increase in number of Malayalis acquiring foreign citizenship.*\n5. *Guest workers celebrating both Holi and Onam.*",
+          "solution_steps": [
+            "- Headline **3** (*Malayalis celebrating Holi*): Friendly spread of a festival trait from another culture $\\rightarrow$ **Internal: Cultural Diffusion**.",
+            "- Headline **5** (*Guest workers celebrating both Holi and Onam*): Adopting local culture while retaining own festival $\\rightarrow$ **Internal: Acculturation**.",
+            "- Headline **4** (*Malayalis acquiring foreign citizenship*): Complete absorption into a foreign dominant culture $\\rightarrow$ **Internal: Cultural Assimilation**.",
+            "- Headline **1** (*Townships for victims of natural calamities*): Lifestyle shift forced by disasters $\\rightarrow$ **External: Environmental Change**.",
+            "- Headline **2** (*Kitchen renovation scheme*): Upgrading household cooking facilities/technology $\\rightarrow$ **External: Cultural Innovation**."
+          ],
+          "final_answer": "Internal — Cultural Diffusion: 3, Acculturation: 5, Cultural Assimilation: 4 | External — Environmental Change: 1, Cultural Innovation: 2"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Listing *Cultural Diffusion* or *Acculturation* as **External Factors** of cultural change.",
+          "correction": "In the SCERT Class 6 textbook (p. 72–73), **Diffusion, Acculturation, and Assimilation** are classified strictly as **Internal Factors** (within society), while **Cultural Innovations** and **Environmental Changes** are the two **External Factors**!"
+        }
+      ],
+      "quick_summary": [
+        "External factors of cultural change are **Cultural Innovations** (technology—such as modern stoves and online food apps) and **Environmental Changes** (landslides, floods, droughts, rising sea levels).",
+        "Respecting diverse cultures and practising tolerance promote **cultural harmony** and **unity in diversity**."
+      ]
+    }
+  ]
+}

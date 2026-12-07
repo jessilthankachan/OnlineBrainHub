@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class 6 Social Science — Static Notes & Quiz Testing | OnlineBrainHub</title>
+  <meta name="description" content="Test Class 6 SCERT Kerala Social Science notes and quizzes using static JSON and CSV files, without a D1 database.">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#243244;font-family:Segoe UI,Arial,sans-serif;line-height:1.55}
+    header{background:#fff;padding:20px 5%;box-shadow:0 2px 10px #0001}header a{color:#008f76;text-decoration:none;font-weight:800;font-size:1.3rem}
+    main{max-width:1000px;margin:30px auto;padding:0 16px}h1{font-size:1.8rem;margin:0 0 6px}.muted{color:#64748b}
+    .note{padding:16px;background:#fff8e6;border:1px solid #f5d88f;border-radius:10px;line-height:1.6;margin:22px 0}
+    .chapter{background:#fff;border:1px solid #dbe3ed;border-radius:15px;margin:18px 0;overflow:hidden;box-shadow:0 3px 12px #00000008}
+    .chapter-head{padding:18px 20px;background:#f8fbff;border-bottom:1px solid #e4ebf3}.chapter-head h2{margin:5px 0 0;font-size:1.2rem}
+    .chapter-meta{font-size:.9rem;color:#64748b}.subtopic{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #edf1f5}.subtopic:last-child{border-bottom:0}
+    .subtopic h3{font-size:1rem;margin:6px 0 0}.number{display:inline-block;color:#087f70;background:#e4f6f2;border-radius:7px;padding:3px 9px;font-weight:800;font-size:.85rem}
+    .actions{display:flex;gap:9px;flex-wrap:wrap}.actions a{display:inline-block;text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:700;font-size:.92rem;white-space:nowrap}
+    .primary{background:#009d83;color:#fff}.secondary{background:#e8f1ff;color:#145da0}.status{font-size:.9rem;color:#64748b;padding:16px 20px}
+    footer{max-width:1000px;margin:25px auto 40px;padding:0 16px;color:#64748b;font-size:.9rem}
+    @media(max-width:650px){.subtopic{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions a{flex:1;text-align:center}}
+  </style>
+</head>
+<body>
+  <header><a href="/">🧠 OnlineBrainHub</a></header>
+  <main>
+    <h1>Class 6 Social Science — Notes & Quiz Testing</h1>
+    <p class="muted">SCERT Kerala · Static JSON + CSV · No D1 database required</p>
+    <div class="note"><strong>Testing mode:</strong> This index loads chapter details from the JSON files and opens the static note and quiz loaders. Quiz questions are read directly from CSV files. This does not write to D1 or replace the live production loaders.</div>
+    <div id="chapter-list"><p class="status">Loading chapter list…</p></div>
+  </main>
+  <footer>OnlineBrainHub · Static chapter test launcher</footer>
+<script>
+  // Add future chapters here after placing their matching JSON and CSV files in /data/social-science/.
+  const CHAPTERS = [
+    { topicId: 'SS_6_CH04', json: '/data/social-science/SS_6_CH04.json', csv: '/data/social-science/SS_6_CH04.csv' },
+    { topicId: 'SS_6_CH05', json: '/data/social-science/SS_6_CH05.json', csv: '/data/social-science/SS_6_CH05.csv' },
+    { topicId: 'SS_6_CH06', json: '/data/social-science/SS_6_CH06.json', csv: '/data/social-science/SS_6_CH06.csv' },
+    { topicId: 'SS_6_CH07', json: '/data/social-science/SS_6_CH07.json', csv: '/data/social-science/SS_6_CH07.csv' },
+    { topicId: 'SS_6_CH08', json: '/data/social-science/SS_6_CH08.json', csv: '/data/social-science/SS_6_CH08.csv' }
+  ];
+
+  const root = document.getElementById('chapter-list');
+  const esc = value => String(value ?? '');
+
+  function makeLink(label, className, href) {
+    const a = document.createElement('a');
+    a.className = className;
+    a.textContent = label;
+    a.href = href;
+    return a;
+  }
+
+  function loaderURL(file, params) {
+    return '/' + file + '?' + new URLSearchParams(params).toString();
+  }
+
+  function buildSubtopicCard(chapter, subtopic, data) {
+    const subId = esc(subtopic.subtopic_no || subtopic.id || subtopic.subtopic_id);
+    const subTitle = esc(subtopic.subtopic_title || subtopic.title || 'Study notes');
+    const topicTitle = esc(data.chapter_title || data.topicTitle || ('Chapter ' + data.chapter_no));
+    const common = {
+      data: chapter.json,
+      csv: chapter.csv,
+      topicId: chapter.topicId,
+      subtopicId: subId,
+      dbSubject: esc(data.subject || 'Social Science'),
+      dbLevel: 'Class ' + esc(data.class || '6'),
+      topicName: topicTitle,
+      subtopicName: subTitle,
+      dbTopic: subTitle,
+      progressSubject: esc(data.subject || 'Social Science'),
+      progressKey: chapter.topicId + '_' + subId
+    };
+    const quizParams = {
+      csv: chapter.csv,
+      subject: esc(data.subject || 'Social Science'),
+      category: subTitle,
+      level: 'Class ' + esc(data.class || '6'),
+      topicId: chapter.topicId,
+      subtopicId: subId,
+      topic: subTitle,
+      progressSubject: esc(data.subject || 'Social Science'),
+      progressKey: chapter.topicId + '_' + subId,
+      mode: 'subtopic'
+    };
+
+    const article = document.createElement('article'); article.className = 'subtopic';
+    const info = document.createElement('div');
+    const badge = document.createElement('span'); badge.className = 'number'; badge.textContent = subId;
+    const heading = document.createElement('h3'); heading.textContent = subTitle;
+    info.append(badge, heading);
+    const actions = document.createElement('div'); actions.className = 'actions';
+    actions.append(
+      makeLink('Open notes', 'primary', loaderURL('note-loader-static.html', common)),
+      makeLink('Test quiz', 'secondary', loaderURL('quiz-loader-static.html', quizParams))
+    );
+    article.append(info, actions);
+    return article;
+  }
+
+  async function loadChapter(chapter) {
+    const response = await fetch(chapter.json, { cache: 'no-store' });
+    if (!response.ok) throw new Error('Could not load ' + chapter.json + ' (' + response.status + ').');
+    const data = await response.json();
+    if (!Array.isArray(data.subtopics)) throw new Error('The chapter JSON must contain a subtopics array: ' + chapter.json);
+    if (data.topic_id && data.topic_id !== chapter.topicId) throw new Error('Topic ID mismatch in ' + chapter.json);
+    const section = document.createElement('section'); section.className = 'chapter';
+    const head = document.createElement('div'); head.className = 'chapter-head';
+    const meta = document.createElement('div'); meta.className = 'chapter-meta';
+    meta.textContent = (data.board || 'SCERT Kerala') + ' · Class ' + (data.class || '6') + ' · ' + (data.subject || 'Social Science');
+    const title = document.createElement('h2'); title.textContent = 'Chapter ' + (data.chapter_no || '') + ': ' + (data.chapter_title || 'Untitled chapter');
+    head.append(meta, title); section.append(head);
+    data.subtopics.forEach(subtopic => section.append(buildSubtopicCard(chapter, subtopic, data)));
+    return section;
+  }
+
+  (async function init() {
+    const results = await Promise.allSettled(CHAPTERS.map(loadChapter));
+    root.replaceChildren();
+    let loaded = 0;
+    results.forEach((result, index) => {
+      if (result.status === 'fulfilled') { root.append(result.value); loaded++; }
+      else {
+        const error = document.createElement('div'); error.className = 'note';
+        error.textContent = 'Chapter data could not be loaded (' + CHAPTERS[index].topicId + '): ' + result.reason.message;
+        root.append(error);
+      }
+    });
+    if (!loaded) {
+      const p = document.createElement('p'); p.className = 'status'; p.textContent = 'No chapter data could be loaded. Check the JSON file paths and hosting permissions.'; root.append(p);
+    }
+  })();
+</script>
+</body>
+</html>

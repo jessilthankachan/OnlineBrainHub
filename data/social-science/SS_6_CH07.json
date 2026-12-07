@@ -1,0 +1,342 @@
+{
+  "class": 6,
+  "board": "SCERT Kerala",
+  "subject": "Social Science",
+  "textbook_part": "Part 1 (2025 Edition)",
+  "chapter_no": "7",
+  "chapter_slug": "through-the-continents",
+  "chapter_title": "Through the Continents...",
+  "schema_version": "2.2-scert-class6",
+  "batch_info": {
+    "current_batch": 1,
+    "total_batches": 1,
+    "included_subtopics": [
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4"
+    ],
+    "remaining_subtopics": []
+  },
+  "subtopics": [
+    {
+      "subtopic_no": "7.1",
+      "subtopic_title": "Introduction to Continents and Asia (The Largest Continent)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Exam (Q4A(b) comparing Asia & Australia, and Q4B(a) matching Mount Everest -> Asia)! Memorize Asia's **four borders**, the **Ural Mountains** (separating Asia and Europe), **Mount Everest**, **Yangtze River**, **Mawsynram / Siberia / Arabian Desert**, **60% of world population**, and the **six Asian landforms** on p. 90!",
+      "overview": "Earth's surface is divided into vast oceans and seven large landmasses called **continents**, each with distinct landforms, climates, wildlife, and human cultures. Our journey begins with **Asia**—the largest and most populous continent, home to India, the Himalayas, and nearly one-third of all land on Earth.",
+      "key_concepts": [
+        {
+          "title": "What Are Continents? & Commander Abhilash Tomy",
+          "content": "- **Continents:** Large landmasses situated among the oceans. Most continents comprise many countries, and each has unique geographical features.\n- **Seven Continents (from Largest to Smallest in Area):**\n  1. **Asia**  2. **Africa**  3. **North America**  4. **South America**  5. **Antarctica**  6. **Europe**  7. **Australia**\n- **Commander Abhilash Tomy:** The first Indian and Malayalee sailor to circumnavigate the world non-stop solo in the Indian Navy sailboat **'Mhadei'**, described in his travelogue *Kadal Ottakku Kshanichapol*."
+        },
+        {
+          "title": "Asia: Size, Boundaries & Landform Categories",
+          "content": "- **Size:** **Largest continent** on Earth; comprises almost **one-third** of Earth's total land area. India is part of Asia.\n- **Borders of Asia (Textbook p. 88 Table):**\n  - **North:** Arctic Ocean\n  - **South:** Indian Ocean\n  - **East:** Pacific Ocean\n  - **West:** Europe (land border separated by the **Ural mountain ranges**)\n- **Major Physiographic Features of Asia:**\n  - **Mountains:** **The Himalayas** (home to **Mount Everest**, the highest peak in the world); **Ural Mountains** (western boundary with Europe).\n  - **Longest River:** **Yangtze** (also forms the Yangtze valley).\n  - **Deserts:** **The Thar** (hot desert) and **Ladakh** (cold desert).\n  - **Plains & Plateaus:** **Manchurian Plain** (plain) and **Deccan Plateau** (plateau).\n- **Three Basic Landform Definitions (p. 89):**\n  - **Deserts:** Regions with very low rainfall and vast arid land (hot deserts with extreme heat; cold deserts with extreme cold).\n  - **Plains:** Almost flat land areas (alluvial plains formed by river sediments are generally fertile).\n  - **Plateaus:** Elevated land areas with a comparatively flat top surface."
+        },
+        {
+          "title": "Asia: Climate, Flora & Fauna, and Human Life",
+          "content": "- **Climate (Highly Diverse):**\n  - *North (near polar region):* Extreme cold (**Siberia**).\n  - *East (near oceans):* Moderate heat and cold.\n  - *South (near equator):* Hot, humid, heavy rainfall (**Mawsynram** receives the **highest rainfall in the world**).\n  - *West (arid region):* Generally high temperature (**Arabian Desert**).\n- **Flora & Fauna:** **Rafflesia**, **Neelakurinji**, **Snow Leopard**, **Red Panda**.\n- **Human Life:**\n  - **Highest population** in the world—**60% of the world's population** lives in Asia.\n  - Most Asians depend on **agriculture**; Asia is the **largest producer of paddy (rice)** in the world.\n  - Rich blend of cultures, languages, and religions; contains giant cities like **Tokyo** and **Mumbai** alongside sparsely populated villages."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Continent",
+          "definition": "A large continuous landmass situated among the world's oceans."
+        },
+        {
+          "term": "Ural Mountains",
+          "definition": "The mountain range on the western side of Asia that forms the natural land border separating Asia from Europe."
+        },
+        {
+          "term": "Mawsynram",
+          "definition": "The region in Asia (India) that receives the highest rainfall in the world."
+        },
+        {
+          "term": "Alluvial Plain",
+          "definition": "A fertile flat land area formed by sediments deposited by rivers."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_7_1_asia_profile",
+          "title": "Asia at a Glance: Boundaries, Landforms, Climate Extremes & Human Life",
+          "type": "svg",
+          "caption": "Asia borders three oceans and Europe (via the Urals), houses Mount Everest and the Yangtze, spans extreme climates (Siberia to Mawsynram), and holds 60% of Earth's people.",
+          "alt_text": "Two-panel infographic showing a compass diagram of Asia's four borders (Arctic North, Indian South, Pacific East, Europe/Ural West) on the left, and key facts on Physiography, Climate Extremes, Flora/Fauna, and Human Life on the right.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Asia: Foremost in Size (~1/3 of Land) &amp; Population (60%)</text><rect x='24' y='42' width='260' height='190' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='154' y='62' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Natural Borders of Asia</text><rect x='110' y='112' width='88' height='46' rx='8' fill='#dbeafe' stroke='#2563eb' stroke-width='2.2'/><text x='154' y='140' font-family='Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>ASIA</text><line x1='154' y1='112' x2='154' y2='86' stroke='#0284c7' stroke-width='2'/><text x='154' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0369a1' text-anchor='middle'>N: Arctic Ocean</text><line x1='154' y1='158' x2='154' y2='184' stroke='#0284c7' stroke-width='2'/><text x='154' y='200' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0369a1' text-anchor='middle'>S: Indian Ocean</text><line x1='198' y1='135' x2='218' y2='135' stroke='#0284c7' stroke-width='2'/><text x='246' y='132' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>E: Pacific</text><text x='246' y='145' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>Ocean</text><line x1='110' y1='135' x2='90' y2='135' stroke='#dc2626' stroke-width='2'/><text x='58' y='132' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#b91c1c' text-anchor='middle'>W: Europe</text><text x='58' y='145' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>(Urals)</text><text x='154' y='222' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#15803d' text-anchor='middle'>Only land border: West (Ural Mts)</text><rect x='300' y='42' width='356' height='190' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><rect x='314' y='54' width='328' height='36' rx='5' fill='#f0fdf4' stroke='#86efac'/><text x='478' y='70' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Physiography: Himalayas (Mt. Everest), Urals, Yangtze River</text><text x='478' y='84' font-family='Arial, sans-serif' font-size='10' fill='#15803d' text-anchor='middle'>Thar (hot desert), Ladakh (cold desert), Deccan Plateau, Manchurian Plain</text><rect x='314' y='96' width='328' height='36' rx='5' fill='#fef3c7' stroke='#fcd34d'/><text x='478' y='112' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>Climate Extremes: Siberia (Cold) | Arabian Desert (Heat)</text><text x='478' y='126' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309' text-anchor='middle'>Mawsynram: Highest rainfall in the world!</text><rect x='314' y='138' width='328' height='34' rx='5' fill='#eff6ff' stroke='#93c5fd'/><text x='478' y='159' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Flora &amp; Fauna: Rafflesia, Neelakurinji, Snow Leopard, Red Panda</text><rect x='314' y='178' width='328' height='42' rx='5' fill='#fef2f2' stroke='#fca5a5'/><text x='478' y='195' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#991b1b' text-anchor='middle'>Human Life: 60% world population; Largest producer of paddy</text><text x='478' y='211' font-family='Arial, sans-serif' font-size='10.5' fill='#b91c1c' text-anchor='middle'>Agriculture mainstay; major cities like Tokyo &amp; Mumbai</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 90 Landform Identification Activity",
+          "problem": "Identify the exact landform category for each of the six Asian features pictured in the textbook: *The Himalayas, Manchurian, The Thar, Ladakh, Yangtze, Deccan.*",
+          "solution_steps": [
+            "- **The Himalayas** $\\rightarrow$ **Mountain**",
+            "- **Manchurian** $\\rightarrow$ **Plain**",
+            "- **The Thar** $\\rightarrow$ **Hot desert**",
+            "- **Ladakh** $\\rightarrow$ **Cold desert** *(given)*",
+            "- **Yangtze** $\\rightarrow$ **Valley / River valley** *(given)*",
+            "- **Deccan** $\\rightarrow$ **Plateau** *(given)*"
+          ],
+          "final_answer": "Himalayas: Mountain; Manchurian: Plain; Thar: Hot desert; Ladakh: Cold desert; Yangtze: Valley; Deccan: Plateau"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing **Yangtze** (longest river in **Asia**) with **Nile** (longest river in the **world**, in Africa) or **Amazon** (largest river in the world, in South America).",
+          "correction": "Keep the three rivers separate: **Yangtze** = longest in **Asia**; **Nile** = longest in **Africa & the world**; **Amazon** = largest by water volume in **South America & the world**!"
+        }
+      ],
+      "quick_summary": [
+        "**Asia** is the largest (~1/3 of Earth's land) and most populous (60% of world population) continent, separated from Europe by the **Ural Mountains**.",
+        "Key highlights: **Mount Everest** (Himalayas), **Yangtze** river, **Mawsynram** (wettest place), **Siberia**, **Arabian Desert**, **largest producer of paddy**, and wildlife like **Snow Leopard, Red Panda, Rafflesia, and Neelakurinji**."
+      ]
+    },
+    {
+      "subtopic_no": "7.2",
+      "subtopic_title": "Africa and Europe",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "Sahara Desert -> Africa was directly tested in the 2025 Second Term Exam (Q4B(a))! Memorize Africa's unique distinction (**Equator, Tropic of Cancer, and Tropic of Capricorn ALL THREE pass through Africa**), **Sahara, Nile, Kilimanjaro, Congo Basin, Savannah**, and Europe's **Alps/Black Forest/Carpathians, Danube/Volga/Rhine, Steppe, Fjords**, and **Athens/Rome/Paris/London/Berlin**!",
+      "overview": "Separated by the narrow Mediterranean Sea, **Africa** and **Europe** offer a striking geographical contrast: Africa spans both sides of the Equator with vast deserts, rainforests, and savannah migrations, while Europe lies in the temperate northern belt with moderate climates, alpine ranges, glacial fjord coasts, and ancient cities.",
+      "key_concepts": [
+        {
+          "title": "Africa: Size, Position, Landforms & Borders",
+          "content": "- **Size & Unique Latitudinal Position:** **Second largest continent** in the world. Spread **almost equally in the Northern and Southern Hemispheres**—it is the **ONLY continent through which all three major latitudes (Equator, Tropic of Cancer, and Tropic of Capricorn) pass**!\n- **Borders:** North — Mediterranean Sea & Europe; East — Indian Ocean; West — Atlantic Ocean; South — Southern Ocean.\n- **Major Geographical Features (Textbook p. 92 Worksheet):**\n  - **Largest hot desert in the world:** **The Sahara Desert**.\n  - **Longest river in the world:** **River Nile**.\n  - **Highest mountain in Africa:** **Mount Kilimanjaro**.\n  - **River basin with tropical rainforests:** **Congo River Basin**.\n  - **Vast grasslands:** **Savannah grasslands**."
+        },
+        {
+          "title": "Africa: Climate, Flora & Fauna, and Human Life",
+          "content": "- **Climate:** Generally experiences a **hot climate** due to its equatorial spread, with **moderate climate** along coastal areas and in temperate-zone parts.\n- **Flora & Fauna:** Rich diversity across Savannah grasslands and Congo rainforests—examples include **Baobab Tree**, **Black Rhinoceros**, and **African Wild Dog**. The **seasonal migration of animals in Serengeti** is a major characteristic of Africa.\n- **Human Life:** The majority of people live in **villages** and engage in **agriculture**. Rich in cultures, languages, and history—birthplace of the ancient **Egyptian civilization** (known for its **pyramids**)."
+        },
+        {
+          "title": "Europe: Location, Landforms, Climate, Wildlife & Human Life",
+          "content": "- **Historical Link:** The continent from which **Vasco da Gama** started his historic sea voyage to India.\n- **Borders:** East — Asia (**Ural Mountains**); West — Atlantic Ocean; North — Arctic Ocean; South — Mediterranean Sea / Africa.\n- **Geographical Features:**\n  - **Mountain Ranges:** **The Alps**, **the Black Forest**, and **the Carpathian**.\n  - **Major Rivers:** **Danube**, **Volga**, and **Rhine**.\n  - **Grasslands:** Vast grasslands of eastern Europe are called the **Steppe**.\n  - **Northern Coastline Feature:** Narrow glacial coastal inlets surrounded by steep slopes/mountains called **Fjords (Fiords)** (e.g., Norway).\n- **Climate:** Generally experiences **moderate heat and cold**, with common **winter snowfall** in northern regions.\n- **Flora & Fauna:** **Alpine region** is famous for **Alpine Steppe grasslands**; **Mediterranean regions** are famous for **vineyards**; notable species include **Cork Oak Trees** and **Lynx**.\n- **Human Life:** High standard of living and rich art/cultural heritage. Home to ancient cities **Athens** and **Rome**, and modern centres of art, fashion, and technology such as **Paris, London, and Berlin**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Savannah",
+          "definition": "The expansive tropical grasslands of Africa rich in wildlife."
+        },
+        {
+          "term": "Steppe",
+          "definition": "The vast temperate grasslands situated in eastern Europe."
+        },
+        {
+          "term": "Fjords (Fiords)",
+          "definition": "Narrow coastal inlets along northern Europe formed by glacial action and bordered by steep mountain slopes."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_7_2_africa_vs_europe",
+          "title": "Side-by-Side Profile: Africa vs Europe",
+          "type": "svg",
+          "caption": "Africa (2nd largest, crossed by Equator & both Tropics) features hot deserts, Congo rainforests, and Savannah; Europe features moderate climate, Alps, Steppe grasslands, and northern Fjords.",
+          "alt_text": "Two-column comparison SVG detailing Africa (Sahara, Nile, Kilimanjaro, Congo Basin, Savannah, Baobab/Black Rhino, Egyptian Pyramids) on the left and Europe (Alps/Black Forest/Carpathian, Danube/Volga/Rhine, Steppe, Fjords, Cork Oak/Lynx, Athens/Rome/Paris) on the right.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Comparing Continents: Africa vs Europe</text><rect x='24' y='40' width='306' height='196' rx='8' fill='#ffffff' stroke='#d97706' stroke-width='1.8'/><rect x='24' y='40' width='306' height='30' rx='8' fill='#d97706'/><text x='177' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>AFRICA (2nd Largest Continent)</text><text x='38' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e'>• Position: Equator + BOTH Tropics pass through!</text><text x='38' y='106' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Borders: Atlantic (W), Indian (E), Southern (S)</text><text x='38' y='124' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309'>• Key Landforms: Sahara (largest hot desert),</text><text x='48' y='139' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Nile (world's longest river), Kilimanjaro (highest),</text><text x='48' y='154' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Congo Basin (rainforests), Savannah grasslands</text><text x='38' y='172' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Climate: Generally hot; moderate near coasts</text><text x='38' y='190' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Wildlife: Baobab, Black Rhino, African Wild Dog</text><text x='38' y='208' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Human Life: Villages, farming; Egyptian Pyramids</text><text x='38' y='225' font-family='Arial, sans-serif' font-size='10' fill='#475569'>  &amp; Serengeti seasonal animal migration</text><rect x='350' y='40' width='306' height='196' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.8'/><rect x='350' y='40' width='306' height='30' rx='8' fill='#2563eb'/><text x='503' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>EUROPE (Land of Ancient Mariners)</text><text x='364' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a'>• Borders: Asia/Urals (E), Atlantic (W), Arctic (N)</text><text x='364' y='106' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8'>• Mountains: Alps, Black Forest, Carpathian</text><text x='364' y='124' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Rivers: Danube, Volga, Rhine</text><text x='364' y='142' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Plains &amp; Coasts: Steppe grasslands (East);</text><text x='374' y='157' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Fjords / Fiords (glacial coasts in North)</text><text x='364' y='175' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Climate: Moderate heat/cold; winter snow (North)</text><text x='364' y='193' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Flora/Fauna: Vineyards, Cork Oak, Alpine Steppe, Lynx</text><text x='364' y='211' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#5b21b6'>• Human Life: High living standard; Athens, Rome,</text><text x='374' y='226' font-family='Arial, sans-serif' font-size='10.5' fill='#475569'>Paris, London, Berlin (art, fashion, tech)</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 92 Africa Worksheet",
+          "problem": "Complete the worksheet on the geographical characteristics of Africa:\n1. The largest hot desert $\\rightarrow$ ?\n2. The highest mountain $\\rightarrow$ ?\n3. The river basin with Tropical rainforests $\\rightarrow$ ?\n4. Vast grasslands $\\rightarrow$ ?",
+          "solution_steps": [
+            "1. Largest hot desert = **The Sahara Desert**",
+            "2. Highest mountain in Africa = **Mount Kilimanjaro**",
+            "3. River basin with tropical rainforests = **Congo River Basin**",
+            "4. Vast grasslands = **Savannah grasslands**"
+          ],
+          "final_answer": "1. Sahara Desert; 2. Mount Kilimanjaro; 3. Congo River Basin; 4. Savannah"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing **Savannah** (African grasslands), **Steppe** (Eastern European grasslands), and **Prairies** (North American grasslands).",
+          "correction": "Lock the three grassland pairs together: **Savannah $\\rightarrow$ Africa**, **Steppe $\\rightarrow$ Europe**, and **Prairies $\\rightarrow$ North America**!"
+        }
+      ],
+      "quick_summary": [
+        "**Africa** (2nd largest; crossed by Equator, Tropic of Cancer & Capricorn) is home to the **Sahara Desert, Nile River, Kilimanjaro, Congo rainforests, and Savannah**.",
+        "**Europe** features the **Alps, Black Forest, Carpathians, Danube/Volga/Rhine rivers, Steppe grasslands, northern Fjords**, moderate climate, and historic/modern cities (**Athens, Rome, Paris, London, Berlin**)."
+      ]
+    },
+    {
+      "subtopic_no": "7.3",
+      "subtopic_title": "North America and South America",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "HEAVILY TESTED in the 2025 Second Term Exam (Q4A(a): western border of South America = **Pacific Ocean**; Q4B(a): Amazon Rainforest = **South America**; Q4B(b): **4-mark comparison of North America and South America** on Boundaries, Physiography, Climate, and Human Life)! Master every item in the comparison table below!",
+      "overview": "Stretching from the icy Arctic Circle down to the freezing tip near Antarctica, **North America** and **South America** form the great landmasses of the Western Hemisphere. From the Rockies, Prairies, and Five Great Lakes in the north to the towering Andes and the Amazon 'Lungs of the Earth' in the south, these twin continents showcase extraordinary natural and cultural variety.",
+      "key_concepts": [
+        {
+          "title": "North America: Borders, Physiography, Climate, Wildlife & Human Life",
+          "content": "- **Natural Borders:** Surrounded by three oceans—**Arctic Ocean (North)**, **Atlantic Ocean (East)**, and **Pacific Ocean (West)** (connected to South America in the South).\n- **Physiography:**\n  - **Mountain Ranges:** **Rocky Mountains** and **Appalachian Mountains**.\n  - **Plains & Grasslands:** Fertile **Great Plains** and vast **Prairies** grasslands.\n  - **Rivers & Lakes:** **Mississippi** and **Missouri** rivers; the **Five Great Lakes** (freshwater lakes).\n  - **Natural Wonder:** **The Grand Canyon** (huge valley in Arizona).\n- **Climate:** The **northern region** experiences **extreme cold** (close to the polar region); **temperature gradually increases** as one moves from **North to South**.\n- **Flora & Fauna:** **Sequoia forests** (in the West), Great Plains grasslands, **California Poppy**, **Saguaro Cactus**, and **Moose**.\n- **Human Life:** **USA and Canada** are renowned for high standards of living and technological advancement; major metropolitan cities include **New York, Los Angeles, and Mexico**; rich agriculture; **Inuits (Eskimos)** live in the snowy northern regions."
+        },
+        {
+          "title": "South America: Borders, Physiography, Climate, Wildlife & Human Life",
+          "content": "- **Natural Borders:** **Pacific Ocean (West)**, **Atlantic Ocean (East)**, **Southern Ocean (South)**, and North America / Caribbean Sea (North).\n- **Physiography:**\n  - **Longest Mountain Range in the World:** **The Andes**.\n  - **Largest River & Rainforest:** **River Amazon** (largest river on Earth) and **Amazon Rainforests** (called the **'Lungs of the Earth'**).\n  - **Most Arid Desert in the World:** **The Atacama Desert**.\n  - **Major Wetland:** **Pantanal** (one of the largest tropical wetlands in the world).\n- **Climate:** **Northern regions** (in the equatorial zone) are **very hot with plenty of rainfall**; the **southernmost region** experiences **extreme cold**.\n- **Flora & Fauna:** **Amazon Water Lily**, **Anaconda**, **Andean Lupin** (Andes), **Llama** (Andes), and **Capybara** (Pantanal wetland).\n- **Human Life:** Most people engage in **agriculture, fishing, and industry**. Remarkable cultural diversity formed by **indigenous people, Europeans, Africans, and Asians**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Prairies",
+          "definition": "The vast fertile temperate grasslands of North America."
+        },
+        {
+          "term": "Lungs of the Earth",
+          "definition": "Popular name for the dense Amazon rainforests of South America."
+        },
+        {
+          "term": "Atacama Desert",
+          "definition": "The most arid (driest) desert in the world, located in South America."
+        },
+        {
+          "term": "Pantanal",
+          "definition": "One of the largest tropical wetland areas in the world, located in South America (habitat of the Capybara)."
+        },
+        {
+          "term": "Inuits (Eskimos)",
+          "definition": "People living in the snowy northern polar regions of North America."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_7_3_north_vs_south_america",
+          "title": "PYQ Comparison Chart: North America vs South America",
+          "type": "svg",
+          "caption": "Structured along the exact four Second Term 2025 PYQ hints—Boundaries, Physiography, Climate, and Human Life—for quick 4-mark answer recall.",
+          "alt_text": "Two-column SVG comparison card contrasting North America (Arctic/Atlantic/Pacific, Rockies/Appalachians, Prairies, Mississippi-Missouri, Five Great Lakes, North cold to South warm, USA/Canada/Inuits) and South America (Pacific West/Atlantic East, Andes, Amazon, Atacama, Pantanal, North hot/wet to South cold, diverse farming/fishing/industry).",
+          "data": "<svg viewBox='0 0 680 255' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='255' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>North America vs South America (2025 PYQ Comparison)</text><rect x='24' y='40' width='306' height='202' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.8'/><rect x='24' y='40' width='306' height='30' rx='8' fill='#2563eb'/><text x='177' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>NORTH AMERICA</text><text x='38' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a'>• Boundaries:</text><text x='116' y='88' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Arctic (N), Atlantic (E), Pacific (W)</text><text x='38' y='108' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a'>• Physiography:</text><text x='128' y='108' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Rockies &amp; Appalachians,</text><text x='48' y='123' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Great Plains, Prairies, Mississippi &amp; Missouri,</text><text x='48' y='138' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Five Great Lakes, Grand Canyon (Arizona)</text><text x='38' y='158' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a'>• Climate:</text><text x='98' y='158' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Extreme cold in North; warms going South</text><text x='38' y='178' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Wildlife:</text><text x='98' y='178' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Sequoia, Poppy, Saguaro Cactus, Moose</text><text x='38' y='198' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#5b21b6'>• Human Life:</text><text x='116' y='198' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>USA &amp; Canada (high tech/living),</text><text x='48' y='213' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>New York, Los Angeles, Mexico; Inuits (North)</text><rect x='350' y='40' width='306' height='202' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.8'/><rect x='350' y='40' width='306' height='30' rx='8' fill='#16a34a'/><text x='503' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>SOUTH AMERICA</text><text x='364' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534'>• Boundaries:</text><text x='442' y='88' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Pacific (W!), Atlantic (E), Southern (S)</text><text x='364' y='108' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534'>• Physiography:</text><text x='454' y='108' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Andes (longest Mts),</text><text x='374' y='123' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Amazon River &amp; Rainforests ('Lungs of Earth'),</text><text x='374' y='138' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Atacama (driest desert), Pantanal wetland</text><text x='364' y='158' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534'>• Climate:</text><text x='424' y='158' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>North hot &amp; rainy; far South very cold</text><text x='364' y='178' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309'>• Wildlife:</text><text x='424' y='178' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Water Lily, Anaconda, Lupin, Llama, Capybara</text><text x='364' y='198' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#5b21b6'>• Human Life:</text><text x='442' y='198' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Agriculture, fishing &amp; industry;</text><text x='374' y='213' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Indigenous, European, African &amp; Asian mix</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q4(A)(a) & Q4(B)(a)",
+          "problem": "(a) Which is the **western border** of South America on the world map?\nA) Pacific Ocean   B) Arctic Ocean   C) Indian Ocean   D) Africa\n(b) Match the geographical features with their continents:\n(i) Mount Everest   (ii) Sahara Desert   (iii) Amazon Rainforest\n*Continents:* (a) Africa, (b) South America, (c) Asia",
+          "solution_steps": [
+            "(a) Looking at the world map (Map 7.1), the **Pacific Ocean** borders South America on the **west** (and the Atlantic Ocean borders it on the east) $\\rightarrow$ **A) Pacific Ocean**.",
+            "(b) Mount Everest is in **Asia (c)**, Sahara Desert is in **Africa (a)**, and Amazon Rainforest is in **South America (b)** $\\rightarrow$ **i-c, ii-a, iii-b** (Option B in 2025 Exam)."
+          ],
+          "final_answer": "(a) **A) Pacific Ocean**; (b) **B. i-c, ii-a, iii-b**"
+        },
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q4(B)(b)",
+          "problem": "Prepare a note comparing the features of **North America** and **South America** using the hints: *Boundaries, Physiography, Climate, Human life.* *(4 marks)*",
+          "solution_steps": [
+            "Write at least one clear point under each of the 4 hints for both continents (per official Answer Key):",
+            "1. **Boundaries:** North America is bounded by the Arctic (N), Atlantic (E), and Pacific (W) oceans; South America is bounded by the Pacific (W), Atlantic (E), and Southern (S) oceans.",
+            "2. **Physiography:** North America has the Rocky and Appalachian mountains, Great Plains, Prairies, Mississippi–Missouri rivers, Five Great Lakes, and Grand Canyon; South America has the Andes (longest mountain range), Amazon river and rainforests ('Lungs of the Earth'), Atacama desert (most arid), and Pantanal wetland.",
+            "3. **Climate:** North America is extremely cold in the north and warms towards the south; South America is hot and rainy in the equatorial north and extremely cold at its southernmost tip.",
+            "4. **Human Life:** North America features technologically advanced nations (USA, Canada), major cities (New York, Los Angeles, Mexico), rich farming, and Inuits in snowy areas; South America relies on agriculture, fishing, and industry with rich cultural diversity of indigenous, European, African, and Asian peoples."
+          ],
+          "final_answer": "Structured 4-point comparison across Boundaries, Physiography, Climate, and Human Life."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing **Rockies** (North America) with **Andes** (South America), or reversing the climate gradient of South America.",
+          "correction": "The **Andes** (longest mountain range in the world) run along **South America**, while the **Rockies & Appalachians** lie in **North America**. Also remember South America sits mostly south of the Equator—so its **north** is hot/wet and its **south** is freezing cold (opposite to North America)!"
+        }
+      ],
+      "quick_summary": [
+        "**North America** (Arctic/Atlantic/Pacific) features Rockies, Appalachians, Prairies, Mississippi–Missouri, Five Great Lakes, Grand Canyon, advanced USA/Canada cities, and Inuits.",
+        "**South America** (Pacific West, Atlantic East) features the **Andes**, **Amazon** ('Lungs of the Earth'), **Atacama** (driest desert), and **Pantanal** wetland."
+      ]
+    },
+    {
+      "subtopic_no": "7.4",
+      "subtopic_title": "Antarctica and Australia (The White Continent & The Smallest Continent)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Exam (Q4A(b): 4-mark comparison of **Asia and Australia** on *Size, Physiography, Weather/Climate, Human life*)! Also memorize **India's two Antarctic research stations (Maitri and Bharati)**, **Vinson Massif**, **98% glacier**, and **Australia's 4 p. 101 worksheet landmarks** (*Great Victoria Desert, Great Barrier Reef, Murray–Darling Basin, Great Dividing Range*) + Marsupials & egg-laying mammals!",
+      "overview": "At the far south of our planet lie two dramatically different southern continents: **Antarctica**, the frozen 'White Continent' holding most of Earth's fresh water and visited only by scientists and explorers, and **Australia**, the smallest continent—an isolated island-continent famous for coral reefs, arid interiors, marsupials, and modern coastal cities.",
+      "key_concepts": [
+        {
+          "title": "Antarctica: The White Continent",
+          "content": "- **Ice Cover & Location:** **98%** of Antarctica is covered by the **Antarctic glacier**, which holds **most of the pure (fresh) water on Earth**. Surrounded entirely by the **Southern Ocean**.\n- **Indian Research Centres:** **Maitri** and **Bharati** are two research stations established by India in Antarctica.\n- **Geographical Features:**\n  - **Transantarctic mountain ranges** divide the continent into **Eastern Antarctica** and **Western Antarctica**.\n  - **Antarctic Peninsula** is a physiographic division lying close to South America.\n  - **Highest Mountain:** **Vinson Massif**; several **volcanoes** are also present.\n- **Climate:** A **cold desert** covered by snow throughout the year.\n- **Flora & Fauna:** Mostly barren except for **mosses** growing in glacier rifts; coastal regions are habitats of **Penguins** and **Seals**.\n- **Human Life:** Very limited human habitation—visited only by **environmental researchers** and **adventure tourists**."
+        },
+        {
+          "title": "Australia: Size, Physiography, Climate, Unique Wildlife & Human Life",
+          "content": "- **Size & Location:** **Smallest continent** in the world; situated **completely in the Southern Hemisphere** and completely surrounded by oceans (Indian Ocean on West, Pacific Ocean on East, Southern Ocean on South).\n- **Geographical Features (Textbook p. 101 Worksheet):**\n  - **Mountain Range:** **The Great Dividing Range**.\n  - **Major Desert:** **The Great Victoria Desert**.\n  - **Coral Reef Region:** **The Great Barrier Reef** (on the eastern coast, made of coral reefs).\n  - **Fertile River Basin:** **Murray–Darling River Basin** (fertile agricultural region).\n- **Climate:** The major area experiences an **arid (dry) climate**, and the intensity of dryness **increases toward the interior**.\n- **Unique Flora & Fauna (Due to Geographic Isolation):**\n  - **Marsupials** (animals carrying young in belly pouches): **Kangaroo**, **Koala**.\n  - **Egg-laying mammals:** **Platypus**, **Echidna**.\n  - **Flora:** **Eucalyptus** trees and **Acacia** (known as **Wattle**).\n- **Human Life:** Combines rich indigenous tribal ethnic culture with modern cities enjoying high standards of living—such as **Sydney, Melbourne, and Brisbane**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Maitri and Bharati",
+          "definition": "The two scientific research stations established by India in Antarctica."
+        },
+        {
+          "term": "Vinson Massif",
+          "definition": "The highest mountain peak in Antarctica."
+        },
+        {
+          "term": "Great Barrier Reef",
+          "definition": "The vast coral-reef region situated along the eastern coast of Australia."
+        },
+        {
+          "term": "Marsupials",
+          "definition": "Mammals native to Australia (such as Kangaroo and Koala) that carry their young in belly pouches."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_7_4_antarctica_australia",
+          "title": "Antarctica (White Continent) & Australia (Land of Marsupials)",
+          "type": "svg",
+          "caption": "Antarctica is a 98%-frozen cold desert hosting India's Maitri & Bharati stations, while Australia is the smallest, arid-interior continent famed for the Great Barrier Reef, Murray-Darling basin, and marsupials.",
+          "alt_text": "Two-panel SVG profiling Antarctica (98% glacier, Southern Ocean, Transantarctic Mts, Vinson Massif, Maitri & Bharati, Mosses/Penguins/Seals) on the left, and Australia (Smallest continent, Great Dividing Range, Great Victoria Desert, Great Barrier Reef, Murray-Darling, Marsupials & Platypus/Echidna, Sydney/Melbourne/Brisbane) on the right.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Southern Extremes: Antarctica &amp; Australia</text><rect x='24' y='40' width='306' height='196' rx='8' fill='#ffffff' stroke='#0284c7' stroke-width='1.8'/><rect x='24' y='40' width='306' height='30' rx='8' fill='#0284c7'/><text x='177' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>ANTARCTICA (The White Continent)</text><text x='38' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0369a1'>• 98% Glacier (holds most of Earth's pure water!)</text><text x='38' y='106' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Surrounded completely by the Southern Ocean</text><text x='38' y='124' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a'>• Landforms: Transantarctic Mts (East/West split),</text><text x='48' y='139' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Vinson Massif (highest peak), Antarctic Peninsula</text><text x='38' y='157' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Climate: Cold desert; snow-covered all year</text><text x='38' y='175' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Flora &amp; Fauna: Mosses (in rifts), Penguins, Seals</text><rect x='38' y='186' width='278' height='40' rx='5' fill='#e0f2fe' stroke='#38bdf8'/><text x='177' y='202' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0369a1' text-anchor='middle'>India's Research Stations: Maitri &amp; Bharati</text><text x='177' y='218' font-family='Arial, sans-serif' font-size='10' fill='#0c4a6e' text-anchor='middle'>Visited only by researchers &amp; adventure tourists</text><rect x='350' y='40' width='306' height='196' rx='8' fill='#ffffff' stroke='#ea580c' stroke-width='1.8'/><rect x='350' y='40' width='306' height='30' rx='8' fill='#ea580c'/><text x='503' y='60' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>AUSTRALIA (Smallest Continent)</text><text x='364' y='88' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#9a3412'>• Completely in Southern Hemisphere (island)</text><text x='364' y='106' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309'>• 4 Key Landforms (p. 101 Worksheet):</text><text x='374' y='121' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Great Dividing Range • Great Victoria Desert</text><text x='374' y='136' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Great Barrier Reef (East) • Murray–Darling Basin</text><text x='364' y='154' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Climate: Mostly arid (drier towards interior)</text><text x='364' y='172' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Unique Life: Kangaroo, Koala (marsupials);</text><text x='374' y='187' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>Platypus, Echidna (egg-laying); Eucalyptus, Acacia</text><rect x='364' y='196' width='278' height='30' rx='5' fill='#ffedd5' stroke='#fb923c'/><text x='503' y='215' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#9a3412' text-anchor='middle'>Cities: Sydney, Melbourne, Brisbane + Tribal Culture</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q4(A)(b)",
+          "problem": "Prepare a note comparing the characteristics of **Asia** and **Australia** using the given hints: *Size, Physiography, Weather (Climate), Human life.* *(4 marks)*",
+          "solution_steps": [
+            "Address all 4 hints cleanly for both continents (per official Answer Key):",
+            "1. **Size:** **Asia** is the **largest** continent (almost one-third of Earth's land), whereas **Australia** is the **smallest** continent (completely in the Southern Hemisphere and surrounded by oceans).",
+            "2. **Physiography:** **Asia** has the Himalayas (Mount Everest), Ural Mountains, Yangtze river, Thar and Ladakh deserts, Deccan plateau, and Manchurian plain; **Australia** has the Great Dividing Range, Great Victoria Desert, Great Barrier Reef (coral reefs), and fertile Murray–Darling river basin.",
+            "3. **Weather / Climate:** **Asia** has highly diverse climates—extreme cold in north (Siberia), moderate in east, hot/humid heavy rain in south (Mawsynram), and hot arid west (Arabian Desert); **Australia** has mostly an **arid climate** that becomes drier toward its interior.",
+            "4. **Human Life:** **Asia** has the **highest population (60% of world)**, largely agricultural (largest paddy producer) with megacities like Tokyo and Mumbai; **Australia** combines rich indigenous tribal culture with modern, high-living-standard cities like **Sydney, Melbourne, and Brisbane**."
+          ],
+          "final_answer": "4-point structured comparison covering Size, Physiography, Climate, and Human Life of Asia vs Australia."
+        },
+        {
+          "source_tag": "Textbook p. 101 Australia Worksheet",
+          "problem": "Complete the worksheet on the geographical features of Australia:\n- Desert $\\rightarrow$ The Great Victoria *(given)*\n- Region made up of coral reefs $\\rightarrow$ ?\n- A fertile river basin $\\rightarrow$ ?\n- Mountain range $\\rightarrow$ ?",
+          "solution_steps": [
+            "- Region made up of coral reefs = **The Great Barrier Reef**",
+            "- Fertile river basin = **Murray–Darling river basin**",
+            "- Mountain range = **The Great Dividing Range**"
+          ],
+          "final_answer": "Great Barrier Reef; Murray–Darling river basin; Great Dividing Range"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Calling **Platypus** or **Echidna** marsupials, or forgetting that Antarctica is a **cold desert**.",
+          "correction": "**Kangaroo** and **Koala** are **marsupials** (pouched mammals), whereas **Platypus** and **Echidna** are **egg-laying mammals**! And Antarctica receives very little precipitation—making it a **cold desert** covered in snow year-round."
+        }
+      ],
+      "quick_summary": [
+        "**Antarctica** (98% glacier, cold desert, Southern Ocean) has **Vinson Massif**, **Transantarctic Mountains**, Penguins/Seals/Mosses, and India's research centres **Maitri and Bharati**.",
+        "**Australia** (smallest continent, Southern Hemisphere, arid interior) features the **Great Dividing Range, Great Victoria Desert, Great Barrier Reef, Murray–Darling Basin**, marsupials (**Kangaroo, Koala**), egg-laying mammals (**Platypus, Echidna**), and cities **Sydney, Melbourne, Brisbane**."
+      ]
+    }
+  ]
+}

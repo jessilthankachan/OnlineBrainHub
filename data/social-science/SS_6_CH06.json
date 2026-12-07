@@ -1,0 +1,345 @@
+{
+  "class": 6,
+  "board": "SCERT Kerala",
+  "subject": "Social Science",
+  "textbook_part": "Part 1 (2025 Edition)",
+  "chapter_no": "6",
+  "chapter_slug": "from-agriculture-to-industry",
+  "chapter_title": "From Agriculture to Industry",
+  "schema_version": "2.2-scert-class6",
+  "batch_info": {
+    "current_batch": 1,
+    "total_batches": 1,
+    "included_subtopics": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4"
+    ],
+    "remaining_subtopics": []
+  },
+  "subtopics": [
+    {
+      "subtopic_no": "6.1",
+      "subtopic_title": "Spread of Agriculture, Beginning of Trade and Growth of Cities",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Summative Assessment (Q2a & Q2b)! Memorize the exact 6-step chain showing how the **spread of agriculture led to the formation of cities** (*Expansion of agriculture $\\rightarrow$ Surplus production $\\rightarrow$ Storage of goods $\\rightarrow$ Exchange of goods $\\rightarrow$ Fairs/Markets $\\rightarrow$ Trade centres/Cities*) and remember the three continents connected by the **Silk Route** (**Asia, Europe, and Africa**)!",
+      "overview": "As early humans began making sharp, strong iron tools to clear forests and till larger fields, agricultural output grew far beyond immediate family needs. That **surplus production** sparked storage, exchange of goods, coinage, long-distance trade routes like the **Silk Route**, and eventually the rise of bustling towns and cities.",
+      "key_concepts": [
+        {
+          "title": "Expansion of Agriculture & Use of Iron Tools",
+          "content": "- **Early Farming:** Initially, humans relied solely on land and intensive physical human labour for agricultural production.\n- **Role of Iron Tools:** Gradually, humans crafted **sharp and strong tools made of iron** to clear land and make more area fit for cultivation. This directly helped **expand agricultural land** and significantly **increase food production** (reflected in Vyloppilli Sreedhara Menon's poem *Panthangal*)."
+        },
+        {
+          "title": "From Surplus Production to Trade & Coinage",
+          "content": "- **Chronological Stages of Early Economic Progress (Textbook Fig 6.1):**\n  1. The making of weapons and tools\n  2. The expansion of agriculture\n  3. The exchange of commodities\n  4. The sale of commodities\n- **Surplus & Barter System:** Increased production generated **surplus production** (extra food beyond immediate needs). People stored surplus food for future use and shared or exchanged it with those in need. The early practice of exchanging goods directly for other goods is known as the **Barter System**.\n- **Trade & Medium of Exchange:** **Trade** is the process of exchanging goods or services for reward. As exchange spread from local areas to distant regions, **coins made of copper, silver, and gold** gradually came into use as a medium of exchange.\n- **Major Domestic Trade Items:** **Handicrafts, textiles, and spices** were the main items of early domestic trade."
+        },
+        {
+          "title": "Growth of Cities & The Silk Route",
+          "content": "- **How Agriculture Led to Cities (6-Stage Flowchart):**\n  **Expansion of agriculture $\\rightarrow$ Surplus production $\\rightarrow$ Storage of goods $\\rightarrow$ Exchange of goods $\\rightarrow$ Fairs/Markets $\\rightarrow$ Trade centres/Cities**.\n- **The Silk Route:** As trade expanded to distant lands, famous international trade routes emerged. The **Silk Route** maintained commercial relationships between the **east and west of Asia** and connected three major continents: **Asia, Europe, and Africa**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Surplus Production",
+          "definition": "Extra agricultural output produced beyond immediate consumption needs, stored for future use or exchange."
+        },
+        {
+          "term": "Barter System",
+          "definition": "The early practice of exchanging goods directly for other goods without using money."
+        },
+        {
+          "term": "Trade",
+          "definition": "The process of exchanging goods or services for a reward."
+        },
+        {
+          "term": "Silk Route",
+          "definition": "An ancient international commercial trade route connecting East and West Asia as well as Asia, Europe, and Africa."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_6_1_agriculture_to_cities",
+          "title": "From Agriculture to Cities Flowchart & The Silk Route Network",
+          "type": "svg",
+          "caption": "Top: Six-step progression from iron-enabled agricultural expansion to trade centres and cities. Bottom: Evolution from Barter to metal coins and the Silk Route connecting Asia, Europe, and Africa.",
+          "alt_text": "Two-section SVG showing the six connected flowchart steps from Expansion of Agriculture to Trade Centres/Cities at top, and summary boxes for Exchange Evolution (Barter to Coins) and the Silk Route (Asia-Europe-Africa) at bottom.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>How the Spread of Agriculture Led to Trade &amp; Cities</text><rect x='22' y='44' width='94' height='58' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='1.8'/><text x='69' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>1. Expansion</text><text x='69' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>of Agriculture</text><text x='124' y='77' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='132' y='44' width='94' height='58' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='1.8'/><text x='179' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>2. Surplus</text><text x='179' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>Production</text><text x='234' y='77' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='242' y='44' width='92' height='58' rx='6' fill='#eff6ff' stroke='#2563eb' stroke-width='1.8'/><text x='288' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>3. Storage</text><text x='288' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>of Goods</text><text x='342' y='77' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='350' y='44' width='94' height='58' rx='6' fill='#eff6ff' stroke='#2563eb' stroke-width='1.8'/><text x='397' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>4. Exchange</text><text x='397' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>of Goods</text><text x='452' y='77' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='460' y='44' width='90' height='58' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='1.8'/><text x='505' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>5. Fairs /</text><text x='505' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Markets</text><text x='558' y='77' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='566' y='44' width='92' height='58' rx='6' fill='#fee2e2' stroke='#dc2626' stroke-width='1.8'/><text x='612' y='69' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>6. Trade</text><text x='612' y='84' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>Centres/Cities</text><rect x='26' y='124' width='306' height='104' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.6'/><text x='179' y='146' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Evolution of Exchange &amp; Domestic Trade</text><text x='179' y='168' font-family='Arial, sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Barter System (goods for goods)</text><text x='179' y='186' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b45309' text-anchor='middle'>&#8595; Coins: Copper, Silver &amp; Gold</text><text x='179' y='210' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>Main Items: Handicrafts, Textiles, Spices</text><rect x='348' y='124' width='306' height='104' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='1.6'/><text x='501' y='146' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#92400e' text-anchor='middle'>The Historic Silk Route (PYQ Key!)</text><text x='501' y='170' font-family='Arial, sans-serif' font-size='11' fill='#78350f' text-anchor='middle'>Linked East &amp; West Asia</text><rect x='376' y='182' width='250' height='32' rx='5' fill='#ffffff' stroke='#d97706'/><text x='501' y='202' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>ASIA  &#8596;  EUROPE  &#8596;  AFRICA</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q2(a) & Q2(b)",
+          "problem": "(a) How did the spread of agriculture help in the formation of cities? Prepare a note. *(4 marks)*\n(b) Which are the continents that maintained commercial relationship through the Silk Route?\nA. Asia - Europe - Africa   B. Asia - South America - Africa   C. Asia - North America - Europe   D. Asia - Africa - North America",
+          "solution_steps": [
+            "(a) Trace the exact progression from the textbook flowchart & Answer Key:\n1. The use of strong **iron tools** helped clear more land and **expand agriculture**, increasing food production.\n2. Increased production created **surplus production**, which people **stored** for future use.\n3. Surplus goods led to the **exchange of goods** (first locally via barter, later using copper, silver, and gold coins).\n4. Regular exchange led to the growth of **fairs and markets**.\n5. Over time, these busy markets developed into permanent **trade centres**, which eventually grew into **towns and cities**.",
+            "(b) The Silk Route maintained commercial links between **Asia, Europe, and Africa** $\\rightarrow$ **Option A**."
+          ],
+          "final_answer": "(a) Expansion of agriculture $\\rightarrow$ surplus production $\\rightarrow$ storage $\\rightarrow$ exchange $\\rightarrow$ fairs/markets $\\rightarrow$ trade centres/cities; (b) **A. Asia - Europe - Africa**"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Selecting North America or South America as part of the ancient Silk Route.",
+          "correction": "The ancient Silk Route connected strictly Old-World continents: **Asia, Europe, and Africa**!"
+        }
+      ],
+      "quick_summary": [
+        "Sharp **iron tools** expanded farming and created **surplus production**, driving storage, barter/coin exchange, fairs/markets, and finally **trade centres and cities**.",
+        "Domestic trade focused on **handicrafts, textiles, and spices**, while the **Silk Route** linked **Asia, Europe, and Africa**."
+      ]
+    },
+    {
+      "subtopic_no": "6.2",
+      "subtopic_title": "Economic Activities and Sectors of the Economy",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Summative Assessment (Q1a & Q1b — 5 marks total)! Know the definition of **economic activities**, the alternate names and examples of all **three sectors** (**Primary / Agricultural**, **Secondary / Industrial**, **Tertiary / Service**), and be able to explain **how all three sectors are interconnected** using the textbook examples (**Tea**, **Bamboo $\\rightarrow$ Notebook**, **Latex $\\rightarrow$ Tyre/Rubber Footwear**)!",
+      "overview": "As Kautilya wrote in *Arthashastra*, economic activity is the root of prosperity. Every income-generating job in a country—from plucking tea leaves and manufacturing tyres to running banks and hospitals—fits into three deeply interconnected sectors: **Primary, Secondary, and Tertiary**.",
+      "key_concepts": [
+        {
+          "title": "Meaning of Economic Activities (Kautilya's View)",
+          "content": "- **Kautilya (*Arthashastra*):** Noted that *\"the root of prosperity is economic activity; the lack of it brings material distress\"*—economic activity determines the progress of any society.\n- **Definition:** **Activities that generate income are called economic activities.** They are made possible through the process of **production**."
+        },
+        {
+          "title": "Three Sectors of Economic Activities",
+          "content": "1. **Primary Sector (Agricultural Sector):**\n   - Includes activities that **directly utilise natural resources**.\n   - Also called the **Agricultural Sector** because of the major importance given to agriculture.\n   - *Examples:* **Agriculture, forestry, mining, fishing / fisheries**.\n2. **Secondary Sector (Industrial Sector):**\n   - Involves activities that **create new products using raw materials obtained from the primary sector**.\n   - Also called the **Industrial Sector** because it gives importance to industries.\n   - *Examples:* **Textile industry, production of electricity, construction, manufacturing industries**.\n3. **Tertiary Sector (Service Sector):**\n   - Provides **support to economic activities in the primary and secondary sectors**.\n   - Includes all kinds of **service activities** such as storage, transport, and distribution of goods.\n   - Also called the **Service Sector**.\n   - *Examples:* **Banking, healthcare (health sector), communication, transport, trade**."
+        },
+        {
+          "title": "Growth of Industries & Interconnectedness of the Three Sectors",
+          "content": "- **Shift to Industrial Raw Materials:** Initially humans cultivated mainly food crops; later, industrial crops like **cotton and jute** expanded to supply raw materials to factories.\n- **How All Three Sectors Work Together (Textbook Production Chains):**\n  1. **Tea:** Plucking tea leaves in a plantation (**Primary**) $\\rightarrow$ processing into tea powder and packing in a factory (**Secondary**) $\\rightarrow$ transporting by vehicles and selling in shops (**Tertiary**).\n  2. **Notebook:** Growing/harvesting **bamboo** (**Primary**) $\\rightarrow$ making **paper rolls and notebooks** (**Secondary**) $\\rightarrow$ transporting and selling in bookshops (**Tertiary**).\n  3. **Tyre / Rubber Footwear:** Collecting **latex** from rubber trees (**Primary**) $\\rightarrow$ making **rubber sheets**, vulcanizing, and moulding **tyres / footwear** (**Secondary**) $\\rightarrow$ transport, banking, and marketing to customers (**Tertiary**)."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Economic Activities",
+          "definition": "Activities performed through production that generate income and drive a society's prosperity."
+        },
+        {
+          "term": "Primary Sector",
+          "definition": "The Agricultural Sector—economic activities that directly use natural resources (agriculture, mining, fishing, forestry)."
+        },
+        {
+          "term": "Secondary Sector",
+          "definition": "The Industrial Sector—activities that process primary-sector raw materials into new manufactured products."
+        },
+        {
+          "term": "Tertiary Sector",
+          "definition": "The Service Sector—service activities (transport, banking, healthcare, communication) supporting the primary and secondary sectors."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_6_2_three_economic_sectors",
+          "title": "Three Sectors of the Economy & How They Interconnect",
+          "type": "svg",
+          "caption": "Primary extracts natural resources, Secondary turns them into finished goods, and Tertiary supports both through transport, storage, banking, communication, and healthcare.",
+          "alt_text": "Three-column infographic comparing Primary (Agricultural), Secondary (Industrial), and Tertiary (Service) sectors with examples, plus bottom arrows showing the Tea, Bamboo-Notebook, and Latex-Tyre interconnection chains.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Three Interconnected Sectors of Economic Activities</text><rect x='22' y='40' width='200' height='126' rx='8' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.8'/><text x='122' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#166534' text-anchor='middle'>1. Primary Sector</text><text x='122' y='76' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>(Agricultural Sector)</text><text x='122' y='96' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Directly uses natural resources</text><text x='122' y='118' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>• Agriculture  • Forestry</text><text x='122' y='136' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>• Mining  • Fishing</text><text x='231' y='108' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='240' y='40' width='200' height='126' rx='8' fill='#eff6ff' stroke='#2563eb' stroke-width='1.8'/><text x='340' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>2. Secondary Sector</text><text x='340' y='76' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>(Industrial Sector)</text><text x='340' y='96' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Makes new goods from raw inputs</text><text x='340' y='118' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>• Industries  • Textiles</text><text x='340' y='136' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>• Electricity  • Construction</text><text x='449' y='108' font-family='Arial, sans-serif' font-size='18' font-weight='bold' fill='#2563eb' text-anchor='middle'>&#8594;</text><rect x='458' y='40' width='200' height='126' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='1.8'/><text x='558' y='60' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#92400e' text-anchor='middle'>3. Tertiary Sector</text><text x='558' y='76' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309' text-anchor='middle'>(Service Sector)</text><text x='558' y='96' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Supports Primary &amp; Secondary</text><text x='558' y='118' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>• Banking  • Healthcare</text><text x='558' y='136' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>• Communication  • Transport</text><rect x='22' y='178' width='636' height='58' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><text x='340' y='198' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>Examples Showing How All Three Sectors Interconnect</text><text x='340' y='218' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Tea Leaves &#8594; Factory Tea Powder &#8594; Transport/Shops   |   Latex &#8594; Rubber Sheet/Tyre &#8594; Market</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q1(a) & Q1(b)",
+          "problem": "(a) Find the statements related to the **primary sector**:\n(i) Directly utilizes natural resources.  (ii) Includes all service activities.  (iii) Known as agricultural sector.  (iv) Gives importance to industries.\nA. i, ii   B. i, iii   C. i, iv   D. ii, iii\n(b) Explain with examples how the primary, secondary, and tertiary sectors relate with each other. *(4 marks)*",
+          "solution_steps": [
+            "(a) Statements (i) and (iii) describe the Primary Sector $\\rightarrow$ **Option B (i, iii)**.",
+            "(b) Explain all three sectors and connect them with a concrete example (per official Answer Key):\n- **Primary Sector:** Directly uses natural resources (e.g., plucking **tea leaves**, collecting **rubber latex**, or harvesting **bamboo**).\n- **Secondary Sector:** Uses primary raw materials to manufacture new products (e.g., processing tea leaves into **tea powder**, latex into **rubber sheets/tyres/footwear**, or bamboo into **paper rolls/notebooks**).\n- **Tertiary Sector:** Provides essential services like **transport, storage, banking, communication, and retail distribution** so raw materials reach factories and finished goods reach consumers. Thus all three sectors depend on each other."
+          ],
+          "final_answer": "(a) **B. i, iii**; (b) Primary supplies raw materials, Secondary manufactures finished goods, and Tertiary transports, stores, finances, and distributes them (e.g., tea leaves $\\rightarrow$ tea powder $\\rightarrow$ transport & shops)."
+        },
+        {
+          "source_tag": "Textbook p. 79 Classification Activity (Fig 6.3)",
+          "problem": "Classify the following nine activities into Primary, Secondary, and Tertiary sectors: *Mining, Fishing, Health sector, Industry, Construction, Agriculture, Production of electricity, Communication, Banking.*",
+          "solution_steps": [
+            "- **Primary Sector:** Mining, Fishing, Agriculture.",
+            "- **Secondary Sector:** Industry, Construction, Production of electricity.",
+            "- **Tertiary Sector:** Health sector, Communication, Banking."
+          ],
+          "final_answer": "Primary: Mining, Fishing, Agriculture | Secondary: Industry, Construction, Production of electricity | Tertiary: Health sector, Communication, Banking"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Putting **Mining** in the Secondary Sector or **Production of Electricity** in the Primary Sector.",
+          "correction": "**Mining** extracts natural minerals directly from Earth, so it is **Primary**; **Production of electricity** converts fuel/water energy into usable power in power plants, so it is **Secondary**!"
+        }
+      ],
+      "quick_summary": [
+        "**Economic activities** generate income through production and fall into three interconnected sectors: **Primary (Agricultural)**, **Secondary (Industrial)**, and **Tertiary (Service)**."
+      ]
+    },
+    {
+      "subtopic_no": "6.3",
+      "subtopic_title": "Production and Factors of Production",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "Guaranteed match-the-following & worksheet question! Memorize the **4 Factors of Production** and their exact **Rewards**: **Land $\\rightarrow$ Rent**, **Labour $\\rightarrow$ Wages**, **Capital $\\rightarrow$ Interest**, and **Organisation $\\rightarrow$ Profit**! Also know that in economics, **Land** includes ALL natural resources (surface, atmosphere, and interior)!",
+      "overview": "Making any good or service—whether a notebook, a bicycle, or a hospital service—requires bringing together four essential building blocks called the **factors of production**: natural resources (**Land**), human effort (**Labour**), physical and financial resources (**Capital**), and leadership (**Organisation**).",
+      "key_concepts": [
+        {
+          "title": "Meaning of Production & The Four Factors of Production",
+          "content": "- **Production:** The process of making **goods and services** needed for people.\n- **Factors of Production:** The four essential elements that work together to make production possible:\n  1. **Land:** In economics, 'land' means **all natural resources** used in production from three zones:\n     - *Earth's Surface:* Soil, water, rocks, forest resources.\n     - *Atmosphere:* Air, sunlight, wind (e.g., windmills).\n     - *Earth's Interior:* Mined minerals, coal, petroleum, metals.\n  2. **Labour:** The use of **manpower of workers** in the production process using their **physical and intellectual capabilities**. Workers who receive rewards for their work are called **labourers**.\n  3. **Capital:** The **wealth and physical/financial resources** used to produce goods and services—including **factories, buildings, machineries, raw materials, vehicles, computers, and money for wages**.\n  4. **Organisation:** The **co-ordination of land, labour, and capital** to produce goods and services. Those who lead this work are called **organisers / entrepreneurs**—they form a new business idea, raise the necessary capital, and implement the idea."
+        },
+        {
+          "title": "Rewards for the Factors of Production (Must-Memorize Table)",
+          "content": "Every factor contributing to production receives a specific economic reward:\n- **Land** $\\rightarrow$ **Rent**\n- **Labour** $\\rightarrow$ **Wages**\n- **Capital** $\\rightarrow$ **Interest**\n- **Organisation** $\\rightarrow$ **Profit**"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Production",
+          "definition": "The process of creating goods and services needed to satisfy human wants."
+        },
+        {
+          "term": "Land",
+          "definition": "All natural resources from Earth's surface, atmosphere, and interior used in production; its reward is Rent."
+        },
+        {
+          "term": "Labour",
+          "definition": "Physical and intellectual manpower of workers used in production; its reward is Wages."
+        },
+        {
+          "term": "Capital",
+          "definition": "Wealth, machinery, buildings, raw materials, vehicles, and infrastructure used in production; its reward is Interest."
+        },
+        {
+          "term": "Organisation (Entrepreneur)",
+          "definition": "The coordination of land, labour, and capital by an entrepreneur who conceives and runs a business; its reward is Profit."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_6_3_factors_and_rewards",
+          "title": "Four Factors of Production & Their Economic Rewards",
+          "type": "svg",
+          "caption": "Production unites Land (natural resources -> Rent), Labour (physical & intellectual effort -> Wages), Capital (factories/machines/money -> Interest), and Organisation (entrepreneurs -> Profit).",
+          "alt_text": "Four-card visual diagram pairing Land with Rent, Labour with Wages, Capital with Interest, and Organisation with Profit, with key textbook examples under each factor.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Four Factors of Production &amp; Their Rewards</text><rect x='22' y='44' width='150' height='182' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.8'/><rect x='22' y='44' width='150' height='32' rx='8' fill='#16a34a'/><text x='97' y='65' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#ffffff' text-anchor='middle'>1. LAND</text><text x='97' y='96' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>All Natural Resources</text><text x='97' y='116' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Surface: Soil, Water, Forest</text><text x='97' y='132' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Air: Sunlight, Wind</text><text x='97' y='148' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Interior: Coal, Oil, Metals</text><rect x='36' y='176' width='122' height='36' rx='6' fill='#dcfce7' stroke='#16a34a'/><text x='97' y='191' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#15803d' text-anchor='middle'>REWARD</text><text x='97' y='206' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#166534' text-anchor='middle'>RENT</text><rect x='184' y='44' width='150' height='182' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.8'/><rect x='184' y='44' width='150' height='32' rx='8' fill='#2563eb'/><text x='259' y='65' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#ffffff' text-anchor='middle'>2. LABOUR</text><text x='259' y='96' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Human Manpower</text><text x='259' y='118' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Physical capabilities</text><text x='259' y='136' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Intellectual capabilities</text><text x='259' y='154' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Paid workers / labourers</text><rect x='198' y='176' width='122' height='36' rx='6' fill='#dbeafe' stroke='#2563eb'/><text x='259' y='191' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>REWARD</text><text x='259' y='206' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>WAGES</text><rect x='346' y='44' width='150' height='182' rx='8' fill='#ffffff' stroke='#d97706' stroke-width='1.8'/><rect x='346' y='44' width='150' height='32' rx='8' fill='#d97706'/><text x='421' y='65' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#ffffff' text-anchor='middle'>3. CAPITAL</text><text x='421' y='96' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Wealth &amp; Infrastructure</text><text x='421' y='116' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Factories, Buildings</text><text x='421' y='132' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Machines, Raw materials</text><text x='421' y='148' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Vehicles, Computers, Cash</text><rect x='360' y='176' width='122' height='36' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='421' y='191' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#b45309' text-anchor='middle'>REWARD</text><text x='421' y='206' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#92400e' text-anchor='middle'>INTEREST</text><rect x='508' y='44' width='150' height='182' rx='8' fill='#ffffff' stroke='#7c3aed' stroke-width='1.8'/><rect x='508' y='44' width='150' height='32' rx='8' fill='#7c3aed'/><text x='583' y='65' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#ffffff' text-anchor='middle'>4. ORGANISATION</text><text x='583' y='96' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#5b21b6' text-anchor='middle'>Coordination &amp; Ideas</text><text x='583' y='116' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Organiser / Entrepreneur</text><text x='583' y='132' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Forms business idea</text><text x='583' y='148' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Raises capital &amp; leads</text><rect x='522' y='176' width='122' height='36' rx='6' fill='#f5f3ff' stroke='#7c3aed'/><text x='583' y='191' font-family='Arial, sans-serif' font-size='9.5' font-weight='bold' fill='#6d28d9' text-anchor='middle'>REWARD</text><text x='583' y='206' font-family='Arial, sans-serif' font-size='13' font-weight='bold' fill='#5b21b6' text-anchor='middle'>PROFIT</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 83 Factors of Production Worksheet",
+          "problem": "Fill in the correct answer for each statement:\n1. Uses physical and intellectual labour $\\rightarrow$ ?\n2. The reward for capital in the production process $\\rightarrow$ ?\n3. The factor of production that provides the necessary physical infrastructure for production $\\rightarrow$ ?\n4. A person who takes the leadership in implementing a new business idea $\\rightarrow$ ?\n5. In the production process, the factor in which rent is the reward $\\rightarrow$ ?",
+          "solution_steps": [
+            "1. Person using physical & intellectual effort for reward = **The Labourer** (given example in textbook).",
+            "2. Reward for Capital = **Interest**.",
+            "3. Factor providing factories, buildings, machines, and physical infrastructure = **Capital**.",
+            "4. Person who leads and implements a new business idea = **Organiser / Entrepreneur**.",
+            "5. Factor rewarded with Rent = **Land**."
+          ],
+          "final_answer": "1. The Labourer; 2. Interest; 3. Capital; 4. Organiser / Entrepreneur; 5. Land"
+        },
+        {
+          "source_tag": "Textbook p. 86 Land Concept Map",
+          "problem": "Complete the three natural-resource categories under **Land**: (a) Earth's Surface Resources, (b) Atmospheric Resources (*Air, Sunlight, Wind*), and (c) Interior Resources (*Petroleum, Coal, Metals*).",
+          "solution_steps": [
+            "- **Surface Resources (missing box):** **Soil, Water, Rocks, Forest resources**.",
+            "- **Atmospheric Resources:** Air, Sunlight, Wind.",
+            "- **Interior Resources:** Petroleum, Coal, Metals (and other mined minerals)."
+          ],
+          "final_answer": "Surface Resources: Soil, Water, Rocks, Forest resources | Atmosphere: Air, Sunlight, Wind | Interior: Petroleum, Coal, Metals"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Thinking **Capital** means *only money* or that **Land** means *only soil/ground*.",
+          "correction": "In economics, **Land** includes **ALL natural resources** (sunlight, air, water, wind, forests, minerals), and **Capital** includes **factories, buildings, machines, raw materials, vehicles, computers, AND funds**!"
+        },
+        {
+          "mistake": "Swapping **Interest** and **Profit** in the factor-reward table.",
+          "correction": "Remember: **Capital** earns **Interest**, while **Organisation (Entrepreneur)** earns **Profit**!"
+        }
+      ],
+      "quick_summary": [
+        "**Production** creates goods and services using four factors with fixed rewards: **Land (Rent)**, **Labour (Wages)**, **Capital (Interest)**, and **Organisation (Profit)**."
+      ]
+    },
+    {
+      "subtopic_no": "6.4",
+      "subtopic_title": "Consumption, Consumer Rights and Consumer Protection",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "High-yield short-note & awareness question! Memorize the definitions of **Consumption** and **Consumer**, the **four key consumer rights/expectations** (*Quality, Credibility, After-sales service, Accuracy in measurement & weighing*), the year of the **Consumer Protection Act (1986)**, the **three tiers of Consumer Disputes Redressal Courts (District, State, National)**, and **National Consumer Day (24th December)**!",
+      "overview": "Every single production chain ends with the **consumer**—the person who buys and uses goods and services to meet everyday needs. Because consumers can face adulteration, fake claims, or weighing fraud, awareness of consumer rights and the **Consumer Protection Act (1986)** is vital for a fair market.",
+      "key_concepts": [
+        {
+          "title": "Consumption, Consumer & Gandhiji's Message",
+          "content": "- **Consumption:** The act of **buying and using goods and services** to meet human needs such as food, shelter, clothing, health, education, and entertainment.\n- **Consumer:** A person who **buys and uses any goods or services for a price** or on an agreement to pay for it.\n- **Mahatma Gandhi's View:** Emphasised that **a customer is the most important visitor** on business premises—businesses depend on the customer, not the other way around, and serving a customer is an opportunity rather than a favour."
+        },
+        {
+          "title": "Consumer Exploitation, Rights & Smart Buying Checklist",
+          "content": "- **Common Malpractices Faced by Consumers:** Food adulteration (e.g., curry powder, stale fish), poor hygiene in hotels, measurement and weighing fraud, and misleading advertisements.\n- **Four Key Expectations / Rights of a Consumer (Textbook p. 85):**\n  1. **Quality** (safe goods matching price and advertised claims)\n  2. **Credibility** (honest, trustworthy sellers and brands)\n  3. **After-sales service** (timely repair/warranty support, especially for electronics)\n  4. **Accuracy in measurement and weighing**\n- **Smart Consumer Habits:** Always check the legally stamped **Maximum Retail Price (MRP)**, verify the **expiry date** on food items, inspect product quality, and ensure timely after-sales service."
+        },
+        {
+          "title": "Consumer Protection Act (1986), Consumer Courts & National Consumer Day",
+          "content": "- **Consumer Protection Act:** Came into force in India in **1986** to prevent consumer exploitation through strict laws and consumer education.\n- **Where to Complain:** If consumer rights are denied, a consumer can approach concerned **government departments** and **Consumer Disputes Redressal Courts**, which function at **three levels**:\n  1. **District level**\n  2. **State level**\n  3. **National level**\n- **National Consumer Day:** Observed in India every year on **24th December**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Consumption",
+          "definition": "The act of buying and using goods and services to satisfy human needs."
+        },
+        {
+          "term": "Consumer",
+          "definition": "A person who buys and uses goods or services for a price or on an agreement to pay."
+        },
+        {
+          "term": "Consumer Protection Act (1986)",
+          "definition": "The Indian law enacted in 1986 to safeguard consumers against exploitation and provide redressal courts."
+        },
+        {
+          "term": "National Consumer Day",
+          "definition": "Observed annually in India on 24th December to promote awareness of consumer rights."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_6_4_consumer_rights_protection",
+          "title": "Consumer Rights, Smart Buying Checks & Three-Tier Consumer Courts",
+          "type": "svg",
+          "caption": "Every consumer is entitled to Quality, Credibility, After-sales service, and Accurate weighing/measurement, protected by the Consumer Protection Act (1986) and three-tier Redressal Courts.",
+          "alt_text": "Two-panel infographic showing the four consumer rights and MRP/Expiry checks on the left, and the 1986 Consumer Protection Act, 24th December National Consumer Day, and three-tier Consumer Disputes Redressal Courts pyramid (District, State, National) on the right.",
+          "data": "<svg viewBox='0 0 680 245' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='245' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Consumer Rights &amp; Consumer Protection System in India</text><rect x='24' y='42' width='306' height='186' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='177' y='64' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Four Key Consumer Rights</text><rect x='38' y='76' width='134' height='40' rx='6' fill='#eff6ff' stroke='#93c5fd'/><text x='105' y='100' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>1. Quality</text><rect x='182' y='76' width='134' height='40' rx='6' fill='#f0fdf4' stroke='#86efac'/><text x='249' y='100' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#15803d' text-anchor='middle'>2. Credibility</text><rect x='38' y='124' width='134' height='40' rx='6' fill='#fef3c7' stroke='#fcd34d'/><text x='105' y='142' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>3. After-Sales</text><text x='105' y='156' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Service</text><rect x='182' y='124' width='134' height='40' rx='6' fill='#fef2f2' stroke='#fca5a5'/><text x='249' y='142' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>4. Accurate</text><text x='249' y='156' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>Weighing/Measure</text><rect x='38' y='174' width='278' height='42' rx='6' fill='#f8fafc' stroke='#cbd5e1'/><text x='177' y='192' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#0f172a' text-anchor='middle'>Always Check: MRP &amp; Expiry Date!</text><text x='177' y='208' font-family='Arial, sans-serif' font-size='10' fill='#475569' text-anchor='middle'>Guards against adulteration &amp; fraud</text><rect x='350' y='42' width='306' height='186' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><text x='503' y='64' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#166534' text-anchor='middle'>Consumer Disputes Redressal Courts</text><polygon points='503,76 446,110 560,110' fill='#dc2626'/><text x='503' y='103' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#ffffff' text-anchor='middle'>National Level</text><polygon points='442,114 564,114 584,144 422,144' fill='#2563eb'/><text x='503' y='134' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#ffffff' text-anchor='middle'>State Level</text><polygon points='418,148 588,148 608,176 398,176' fill='#16a34a'/><text x='503' y='167' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#ffffff' text-anchor='middle'>District Level</text><rect x='366' y='186' width='274' height='32' rx='5' fill='#f0fdf4' stroke='#86efac'/><text x='503' y='200' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#166534' text-anchor='middle'>Consumer Protection Act: 1986</text><text x='503' y='213' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#0f766e' text-anchor='middle'>National Consumer Day: 24th December</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Exam-Style 4-Mark Short Note (Textbook p. 84–86)",
+          "problem": "Who is a **consumer**? What are the key rights of a consumer, and what legal protection exists in India if these rights are denied?",
+          "solution_steps": [
+            "**Consumer:** A person who buys and uses any goods or services for a price or on an agreement to pay for it.",
+            "**Four Key Consumer Rights/Expectations:** (1) **Quality**, (2) **Credibility**, (3) **After-sales service**, and (4) **Accuracy in measurement and weighing** (along with checking MRP and expiry dates).",
+            "**Legal Protection:** The **Consumer Protection Act (1986)** safeguards consumers in India. If rights are denied, consumers can file complaints with concerned government departments or **Consumer Disputes Redressal Courts** operating at **district, state, and national levels**."
+          ],
+          "final_answer": "A consumer buys/uses goods or services for a price; entitled to quality, credibility, after-sales service, and accurate measurement; protected by the 1986 Consumer Protection Act and District/State/National Consumer Courts."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing the year of the **Consumer Protection Act (1986)** or forgetting the date of **National Consumer Day (24th December)**.",
+          "correction": "Keep the pair locked together: **Consumer Protection Act — 1986**, and **National Consumer Day — 24th December**!"
+        }
+      ],
+      "quick_summary": [
+        "**Consumption** is buying and using goods/services; a **consumer** is entitled to **quality, credibility, after-sales service, and accurate measurement/weighing**.",
+        "India's **Consumer Protection Act (1986)** provides **District, State, and National** Consumer Disputes Redressal Courts; **National Consumer Day** is observed on **24th December**."
+      ]
+    }
+  ]
+}

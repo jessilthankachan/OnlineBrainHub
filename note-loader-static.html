@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32"
+      href="/favicon-32x32.png">
+<link rel="apple-touch-icon"
+      href="/apple-touch-icon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Notes | OnlineBrainHub</title>
+
+
+<!-- SEO Meta Tags -->
+<meta name="description" id="meta-description"
+      content="Explore structured study notes on OnlineBrainHub.">
+
+<meta name="robots" content="index, follow">
+
+<!-- Canonical URL -->
+<link rel="canonical" id="canonical-url"
+      href="https://onlinebrainhub.com/note-loader-static.html">
+
+<!-- Open Graph SEO -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Online Brain Hub">
+<meta property="og:title" id="og-title"
+      content="Study Notes - OnlineBrainHub">
+<meta property="og:description" id="og-description"
+      content="Explore structured study notes on OnlineBrainHub.">
+<meta property="og:url" id="og-url"
+      content="https://onlinebrainhub.com/note-loader-static.html">
+
+  
+  <!-- MathJax for rendering equations in notes -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      startup: { typeset: true }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <style>
+    :root {
+      --bg-color: #f0f2f5;
+      --primary: #00b894;
+      --secondary: #0984e3;
+      --accent: #fdcb6e;
+      --text: #2d3436;
+      --panel: #ffffff;
+    }
+    
+    * { box-sizing: border-box; }
+    
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      margin: 0; 
+      background-color: var(--bg-color); 
+      color: var(--text); 
+      overflow-x: hidden; 
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    
+    /* Universal Header & Navigation */
+    header { 
+      background: white; padding: 15px 5%; display: flex; 
+      justify-content: space-between; align-items: center; 
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; 
+      top: 0; z-index: 100;
+    }
+    .logo { font-size: 1.5em; font-weight: 800; color: var(--primary); margin: 0; text-decoration: none;}
+    
+    .nav-links { display: flex; gap: 25px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--text); font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+    
+    .auth-btn { 
+      display: inline-block; padding: 10px 20px; background: #0984e3; 
+      color: white; text-decoration: none; border-radius: 8px; 
+      font-weight: bold; transition: 0.2s;
+    }
+    .auth-btn:hover { background: #076bb8; transform: translateY(-2px); }
+
+    /* Ad Banners */
+    .ad-banner { 
+      background: #e2e2e2; border: 2px dashed #b2bec3; display: flex; 
+      align-items: center; justify-content: center; color: #636e72; 
+      font-weight: bold; text-align: center; border-radius: 10px;
+    }
+    .ad-top { width: 100%; max-width: 728px; height: 90px; margin: 20px auto; }
+    
+    /* Main Layout with Sidebar */
+    .layout { 
+      display: flex; max-width: 1200px; margin: 0 auto 30px auto; 
+      padding: 0 15px; gap: 30px; flex: 1; width: 100%;
+    }
+    .main-content { flex: 1; min-width: 0; }
+    
+    .sidebar { width: 300px; display: none; flex-shrink: 0;}
+    @media(min-width: 900px) { .sidebar { display: block; } } 
+    .ad-sticky { width: 100%; height: 600px; position: sticky; top: 90px; }
+
+    /* Notes Content Styles */
+    .back-btn { color: var(--primary); font-weight: bold; text-decoration: none; font-size: 1.1em; display: inline-block; margin-bottom: 20px;}
+    .back-btn:hover { text-decoration: underline; }
+
+    .notes-card { background: var(--panel); border-radius: 15px; padding: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+    .notes-title { color: var(--primary); font-size: 2.2em; margin-top: 0; margin-bottom: 20px; border-bottom: 2px solid #dfe6e9; padding-bottom: 10px;}
+    
+    .notes-content h3 { color: var(--secondary); margin-top: 30px; }
+    .notes-content p { font-size: 1.1em; color: #4b4b4b; }
+    .notes-content ul { font-size: 1.1em; color: #4b4b4b; padding-left: 20px; }
+    .notes-content li { margin-bottom: 10px; }
+    .notes-content .highlight { background: #fff3cd; padding: 2px 6px; border-radius: 4px; font-weight: bold; color: #856404; }
+    .notes-content .example-box { background: #e8f8f5; border-left: 4px solid var(--primary); padding: 15px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+
+    /* Structured study-note sections */
+    .note-section { margin: 26px 0; }
+    .note-section h2 { color: var(--secondary); font-size: 1.45em; margin: 0 0 14px; }
+    .note-overview { font-size: 1.1em; line-height: 1.8; }
+    .concept-card, .formula-card, .example-card, .mistake-card, .visual-card { background: #f8fafc; border: 1px solid #e4eaf0; border-radius: 10px; padding: 17px; margin: 13px 0; }
+    .concept-card h3, .formula-card h3, .example-card h3, .mistake-card h3, .visual-card h3 { margin: 0 0 9px; color: #245b83; }
+    .note-section ul, .note-section ol { padding-left: 25px; }
+    .formula-equation { overflow-x: auto; padding: 8px 0; }
+    .formula-variables { margin: 8px 0 0; }
+    .visual-card svg { display: block; width: 100%; height: auto; max-height: 440px; margin: 10px auto; }
+    .visual-caption { color: #526575; font-size: .95em; margin: 8px 0 0; }
+    .final-answer { margin-top: 12px; padding: 10px 13px; background: #e8f8f5; border-left: 4px solid var(--primary); border-radius: 5px; }
+    .mistake-card { border-left: 4px solid #e0a12b; }
+    .summary-list { background: #f0f8ff; padding: 18px 22px 18px 42px; border-radius: 10px; }
+
+    .utilities-section { margin-top: 30px; padding: 22px; background: #f7fbff; border: 1px solid #d6e9f8; border-radius: 12px; }
+    .utilities-heading { margin: 0 0 15px; color: var(--secondary); font-size: 1.25em; }
+    .utilities-list { display: flex; flex-wrap: wrap; gap: 12px; }
+    .utility-link { display: inline-flex; align-items: center; gap: 9px; padding: 12px 17px; border: 1px solid #bbdefb; border-radius: 9px; background: #e3f2fd; color: #075b9a; text-decoration: none; font-weight: 700; transition: .2s; }
+    .utility-link:hover { background: #d2eaff; border-color: var(--secondary); transform: translateY(-1px); }
+    .utility-link .utility-description { display: block; margin-top: 3px; color: #526575; font-size: .82em; font-weight: 400; }
+    .utility-link .utility-icon { font-size: 1.25em; }
+    @media (max-width: 768px) { .utilities-section { padding: 17px; } .utility-link { width: 100%; } }
+
+    .notes-mode .active { background: var(--primary) !important; color: #fff !important; box-shadow: 0 5px 0 #008f72 !important; }
+    .quiz-cta { margin-top: 40px; text-align: center; border-top: 2px dashed #dfe6e9; padding-top: 30px; }
+    .quiz-btn { background: var(--accent); color: #2d3436; border: none; padding: 15px 40px; font-size: 1.2em; border-radius: 30px; cursor: pointer; font-weight: bold; box-shadow: 0 5px 0 #e1b35c; transition: 0.2s;}
+    .quiz-btn:hover { transform: translateY(3px); box-shadow: 0 2px 0 #e1b35c; }
+
+    #loading-error { 
+      background: #ffeaa7; color: #d63031; padding: 20px; 
+      border-radius: 10px; border: 2px solid #d63031; 
+      font-size: 1.1em; display: none; margin-bottom: 20px;
+    }
+
+    /* Universal Footer (AdSense Mandatory) */
+    .universal-footer { 
+      background: #2d3436; color: #f5f6fa; padding: 40px 5% 20px; 
+      margin-top: 50px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    }
+    .footer-content { 
+      display: flex; flex-wrap: wrap; justify-content: space-between; 
+      gap: 30px; max-width: 1200px; margin: 0 auto; 
+    }
+    .footer-section { flex: 1; min-width: 200px; }
+    .footer-section h4 { color: var(--accent); margin-top: 0; margin-bottom: 15px; font-size: 1.2em; }
+    .footer-section p { color: #b2bec3; line-height: 1.6; font-size: 0.9em; }
+    .footer-section a { 
+      display: block; color: #b2bec3; text-decoration: none; 
+      margin-bottom: 10px; transition: 0.2s; font-size: 0.9em; 
+    }
+    .footer-section a:hover { color: white; padding-left: 5px; }
+    .footer-bottom { 
+      text-align: center; border-top: 1px solid #636e72; 
+      margin-top: 30px; padding-top: 20px; color: #b2bec3; font-size: 0.85em; 
+    }
+
+    @media (max-width: 768px) {
+      .notes-card { padding: 25px; }
+      .notes-title { font-size: 1.8em; }
+      .nav-links { display: none; }
+      header { padding: 12px 20px; }
+      .logo { font-size: 1.3em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Universal Header -->
+  <header>
+    <a href="/" class="logo">🧠 BrainHub</a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/subject.html">Subjects</a>
+      <a href="/about.html">About Us</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <a href="/login.html" id="auth-btn" class="auth-btn">Login</a>
+  </header>
+
+  <!-- Top AdSense Banner Placeholder -->
+  <div class="ad-banner ad-top">
+    AdSense Top Banner (728x90)
+  </div>
+
+  <div class="layout">
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <a href="javascript:history.back()" class="back-btn">← Back to Subtopics</a>
+      
+      <div class="notes-card">
+        <h1 class="notes-title" id="notes-title">Loading...</h1>
+        
+        <!-- Diagnostic Error Box -->
+        <div id="loading-error"></div>
+        
+        <div class="notes-content" id="notes-content">
+          <!-- ID-matched JSON content injected here -->
+        </div>
+
+        <section class="utilities-section" id="utilities-section" style="display:none;" aria-label="Related learning tools">
+          <h3 class="utilities-heading">Related Tools</h3>
+          <div class="utilities-list" id="utilities-list"></div>
+        </section>
+
+        <div class="quiz-cta" id="quiz-cta" style="display: none;">
+          <h3 style="margin-top: 0;">Ready to test your knowledge?</h3>
+          <button class="quiz-btn" onclick="startQuiz()">🎮 Take the Quiz</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Sticky AdSense Sidebar -->
+    <aside class="sidebar">
+      <div class="ad-banner ad-sticky">
+        AdSense Sticky Sidebar<br>(300x600)
+      </div>
+    </aside>
+  </div>
+
+  <!-- Universal Footer (Mandatory for AdSense) -->
+  <footer class="universal-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>🧠 Online Brain Hub</h4>
+        <p>Empowering students globally with interactive study notes, smart quizzes, and daily challenges in Mathematics, Science, and Social Studies.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="/">Home</a>
+        <a href="/subject.html">All Subjects</a>
+        <a href="/about.html">About Us</a>
+        <a href="/contact.html">Contact Us</a>
+      </div>
+      <div class="footer-section">
+        <h4>Legal & Policies</h4>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="/disclaimer.html">Disclaimer</a>
+        <a href="/cookie-policy.html">Cookie Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Online Brain Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const topicId = params.get('topicId') || '';
+    const subtopicId = params.get('subtopicId') || '';
+    const topicName = params.get('topicName') || '';
+    const subtopicName = params.get('subtopicName') || params.get('target') || '';
+    const subjectCode = params.get('dbSubject') || 'math';
+    const levelCode = params.get('dbLevel') || '';
+    const progressSubject = params.get('progressSubject') || 'Maths';
+    const progressKey = params.get('progressKey') || subtopicId;
+    let activeRecord = null;
+    const staticDataPath = params.get('data') || '';
+
+    function safeDataPath(path) {
+      if (!path || !path.startsWith('/data/') || path.includes('..') || path.includes('\\')) {
+        throw new Error('The data parameter must be a same-site path under /data/.');
+      }
+      return path;
+    }
+
+    const titleEl = document.getElementById('notes-title');
+    const contentEl = document.getElementById('notes-content');
+    const errorEl = document.getElementById('loading-error');
+    const utilitiesSection = document.getElementById('utilities-section');
+    const utilitiesList = document.getElementById('utilities-list');
+
+    function showError(message) {
+      errorEl.textContent = message;
+      errorEl.style.display = 'block';
+      contentEl.replaceChildren();
+      utilitiesSection.style.display = 'none';
+      utilitiesList.replaceChildren();
+      document.getElementById('quiz-cta').style.display = 'none';
+    }
+
+    // Render simple Markdown emphasis using text nodes (no HTML injection).
+    function appendFormattedText(parent, value) {
+      const text = String(value ?? '');
+      const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
+      parts.forEach(part => {
+        if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+          const strong = document.createElement('strong');
+          strong.textContent = part.slice(2, -2);
+          parent.appendChild(strong);
+        } else if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+          const em = document.createElement('em');
+          em.textContent = part.slice(1, -1);
+          parent.appendChild(em);
+        } else {
+          parent.appendChild(document.createTextNode(part));
+        }
+      });
+    }
+
+    // Convert authored paragraphs and simple bullet/numbered lines into safe HTML.
+    function appendRichText(parent, value) {
+      const lines = String(value ?? '').split(/\r?\n/);
+      let list = null;
+      let listType = '';
+      const closeList = () => { list = null; listType = ''; };
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line) { closeList(); continue; }
+        const bullet = line.match(/^[-•]\s+(.+)$/);
+        const numbered = line.match(/^\d+[.)]\s+(.+)$/);
+        if (bullet || numbered) {
+          const type = bullet ? 'ul' : 'ol';
+          if (!list || listType !== type) {
+            list = document.createElement(type);
+            parent.appendChild(list);
+            listType = type;
+          }
+          const li = document.createElement('li');
+          appendFormattedText(li, (bullet || numbered)[1]);
+          list.appendChild(li);
+        } else {
+          closeList();
+          const p = document.createElement('p');
+          appendFormattedText(p, line);
+          parent.appendChild(p);
+        }
+      }
+    }
+
+    function makeSection(title, className = '') {
+      const section = document.createElement('section');
+      section.className = `note-section ${className}`.trim();
+      const heading = document.createElement('h2');
+      heading.textContent = title;
+      section.appendChild(heading);
+      return section;
+    }
+
+    function appendList(parent, items, ordered = false) {
+      if (!Array.isArray(items) || !items.length) return;
+      const list = document.createElement(ordered ? 'ol' : 'ul');
+      items.forEach(item => {
+        const li = document.createElement('li');
+        appendRichText(li, item);
+        list.appendChild(li);
+      });
+      parent.appendChild(list);
+    }
+
+    // SVG is parsed as XML and copied using a strict element/attribute allow-list.
+    // Parse and safely preserve the SVG features used by the generated learning diagrams.
+    // Matplotlib SVGs rely on CSS classes, <use> glyph references and clip paths.
+    function appendSafeSvg(parent, svgMarkup, altText) {
+      if (typeof svgMarkup !== 'string' || !svgMarkup.trim()) return false;
+
+      // Remove an optional XML declaration/DOCTYPE before browser XML parsing.
+      const cleanMarkup = svgMarkup
+        .replace(/^\uFEFF/, '')
+        .replace(/<\?xml[\s\S]*?\?>/i, '')
+        .replace(/<!DOCTYPE[\s\S]*?>/i, '');
+
+      const parsed = new DOMParser().parseFromString(cleanMarkup, 'image/svg+xml');
+      const root = parsed.documentElement;
+      if (!root || root.localName !== 'svg' || parsed.querySelector('parsererror')) return false;
+
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const XLINK_NS = 'http://www.w3.org/1999/xlink';
+
+      const allowedTags = new Set([
+        'svg', 'g', 'rect', 'circle', 'ellipse', 'line',
+        'polyline', 'polygon', 'path', 'text', 'tspan',
+        'defs', 'marker', 'clipPath', 'use', 'style',
+        'title', 'desc', 'symbol', 'mask'
+      ]);
+
+      const allowedAttrs = new Set([
+        'xmlns', 'version', 'viewBox', 'width', 'height',
+        'x', 'y', 'x1', 'x2', 'y1', 'y2',
+        'cx', 'cy', 'r', 'rx', 'ry', 'd', 'points',
+        'fill', 'fill-rule', 'fill-opacity',
+        'stroke', 'stroke-width', 'stroke-linecap',
+        'stroke-linejoin', 'stroke-miterlimit',
+        'stroke-dasharray', 'stroke-dashoffset', 'stroke-opacity',
+        'font-size', 'font-family', 'font-weight', 'font-style',
+        'font-variant', 'text-anchor', 'dominant-baseline',
+        'letter-spacing', 'word-spacing',
+        'transform', 'opacity', 'visibility',
+        'id', 'class', 'clip-path', 'clip-rule',
+        'mask', 'marker-end', 'marker-start', 'marker-mid',
+        'refX', 'refY', 'orient', 'markerWidth', 'markerHeight',
+        'preserveAspectRatio'
+      ]);
+
+      const safeStyleProperties = new Set([
+        'fill', 'fill-rule', 'fill-opacity',
+        'stroke', 'stroke-width', 'stroke-linecap',
+        'stroke-linejoin', 'stroke-miterlimit',
+        'stroke-dasharray', 'stroke-dashoffset', 'stroke-opacity',
+        'font-size', 'font-family', 'font-weight', 'font-style',
+        'font-variant', 'text-anchor', 'dominant-baseline',
+        'letter-spacing', 'word-spacing',
+        'opacity', 'visibility'
+      ]);
+
+      function isSafeValue(value) {
+        return !/[<>]|javascript:|expression\s*\(|@import/i.test(value);
+      }
+
+      function safeDeclarations(cssText) {
+        const declarations = [];
+        cssText.split(';').forEach(declaration => {
+          const colon = declaration.indexOf(':');
+          if (colon < 1) return;
+
+          const property = declaration.slice(0, colon).trim().toLowerCase();
+          const value = declaration.slice(colon + 1).trim();
+
+          if (!safeStyleProperties.has(property) || !value || !isSafeValue(value)) return;
+          // External paint/font resources are not needed by these diagrams.
+          if (/url\s*\(/i.test(value) && !/^url\(\s*#[-\w:.]+\s*\)$/i.test(value)) return;
+          declarations.push(`${property}: ${value}`);
+        });
+        return declarations.join('; ');
+      }
+
+      function sanitizeStyleSheet(cssText) {
+        const safeRules = [];
+        const rulePattern = /([^{}]+)\{([^{}]*)\}/g;
+        let match;
+
+        while ((match = rulePattern.exec(cssText)) !== null) {
+          const selector = match[1].trim();
+          // Generated diagram styles use simple class selectors (e.g. .st0).
+          if (!/^(\.[A-Za-z_][\w-]*\s*,?\s*)+$/.test(selector)) continue;
+
+          const declarations = safeDeclarations(match[2]);
+          if (declarations) safeRules.push(`${selector} { ${declarations} }`);
+        }
+        return safeRules.join('\n');
+      }
+
+      function copyNode(source) {
+        if (source.nodeType === Node.TEXT_NODE) {
+          return document.createTextNode(source.nodeValue || '');
+        }
+        if (source.nodeType !== Node.ELEMENT_NODE) return null;
+
+        const tag = source.localName;
+        if (!allowedTags.has(tag)) return null;
+
+        const target = document.createElementNS(SVG_NS, tag);
+
+        if (tag === 'style') {
+          target.textContent = sanitizeStyleSheet(source.textContent || '');
+          return target;
+        }
+
+        [...source.attributes].forEach(attr => {
+          const name = attr.name;
+          const value = attr.value.trim();
+
+          // Never copy event-handler attributes or unsafe values.
+          if (/^on/i.test(name) || !isSafeValue(value)) return;
+
+          if (name === 'style') {
+            const declarations = safeDeclarations(value);
+            if (declarations) target.setAttribute('style', declarations);
+            return;
+          }
+
+          // Matplotlib stores glyphs as local <use href="#glyph-id"> references.
+          if (name === 'href' || name === 'xlink:href') {
+            if (tag === 'use' && /^#[\w:.-]+$/.test(value)) {
+              target.setAttribute('href', value);
+              target.setAttributeNS(XLINK_NS, 'xlink:href', value);
+            }
+            return;
+          }
+
+          if (!allowedAttrs.has(name)) return;
+
+          // References must remain inside this SVG; external URLs are rejected.
+          if (['clip-path', 'mask', 'marker-end', 'marker-start', 'marker-mid'].includes(name)) {
+            if (!/^url\(\s*#[-\w:.]+\s*\)$/i.test(value)) return;
+          }
+          if (['fill', 'stroke'].includes(name) && /url\s*\(/i.test(value) &&
+              !/^url\(\s*#[-\w:.]+\s*\)$/i.test(value)) return;
+
+          if (name === 'class' && !/^[A-Za-z0-9_\s-]+$/.test(value)) return;
+          if (name === 'id' && !/^[A-Za-z0-9_.:-]+$/.test(value)) return;
+
+          target.setAttribute(name, value);
+        });
+
+        [...source.childNodes].forEach(child => {
+          const copied = copyNode(child);
+          if (copied) target.appendChild(copied);
+        });
+        return target;
+      }
+
+      const safeSvg = copyNode(root);
+      if (!safeSvg) return false;
+
+      safeSvg.setAttribute('xmlns', SVG_NS);
+      safeSvg.setAttribute('role', 'img');
+      safeSvg.setAttribute('aria-label', altText || 'Mathematical illustration');
+      parent.appendChild(safeSvg);
+      return true;
+    }
+
+    function renderExamFocus(record) {
+      if (!record || (!record.pyq_focus_note && !record.exam_scope)) return;
+      const section = makeSection('Exam Focus');
+      if (record.pyq_focus_note) {
+        const note = document.createElement('div');
+        note.className = 'example-card';
+        appendRichText(note, record.pyq_focus_note);
+        section.appendChild(note);
+      }
+      if (record.exam_scope && typeof record.exam_scope === 'object') {
+        const labels = [];
+        if (record.exam_scope.term_exam) labels.push('Term exam');
+        if (record.exam_scope.annual_exam) labels.push('Annual exam');
+        if (record.exam_scope.pyq_tested) labels.push('Previous-year question tested');
+        if (labels.length) {
+          const p = document.createElement('p');
+          const strong = document.createElement('strong');
+          strong.textContent = 'Exam relevance: ';
+          p.appendChild(strong);
+          p.appendChild(document.createTextNode(labels.join(' · ')));
+          section.appendChild(p);
+        }
+      }
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderOverview(record) {
+      if (typeof record.overview !== 'string' || !record.overview.trim()) return;
+      const section = makeSection('Overview');
+      const wrap = document.createElement('div'); wrap.className = 'note-overview';
+      appendRichText(wrap, record.overview); section.appendChild(wrap); contentEl.appendChild(section);
+    }
+
+    function renderConcepts(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Key Concepts');
+      items.forEach(item => {
+        if (!item) return;
+        const heading = item.title || item.concept || item.name || '';
+        const body = item.content || item.definition || '';
+        if (!heading && !body && !(Array.isArray(item.details) && item.details.length)) return;
+        const card = document.createElement('article'); card.className = 'concept-card';
+        if (heading) { const h = document.createElement('h3'); appendFormattedText(h, heading); card.appendChild(h); }
+        if (body) appendRichText(card, body);
+        appendList(card, item.details);
+        section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderKeyTerms(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Key Terms');
+      items.forEach(item => {
+        if (!item || !(item.term || item.definition)) return;
+        const card = document.createElement('article'); card.className = 'concept-card';
+        if (item.term) { const h = document.createElement('h3'); appendFormattedText(h, item.term); card.appendChild(h); }
+        if (item.definition) { const p = document.createElement('p'); appendFormattedText(p, item.definition); card.appendChild(p); }
+        section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderFormulas(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Important Formulas');
+      items.forEach(item => {
+        if (!item || !(item.name || item.equation)) return;
+        const card = document.createElement('article'); card.className = 'formula-card';
+        if (item.name) { const h = document.createElement('h3'); appendFormattedText(h, item.name); card.appendChild(h); }
+        if (item.equation) { const eq = document.createElement('div'); eq.className = 'formula-equation'; appendFormattedText(eq, item.equation); card.appendChild(eq); }
+        if (item.variables && typeof item.variables === 'object' && Object.keys(item.variables).length) {
+          const h = document.createElement('strong'); h.textContent = 'Where:'; card.appendChild(h);
+          const list = document.createElement('ul');
+          Object.entries(item.variables).forEach(([symbol, meaning]) => { const li = document.createElement('li'); li.appendChild(document.createTextNode(`${symbol}: `)); appendFormattedText(li, meaning); list.appendChild(li); });
+          card.appendChild(list);
+        }
+        section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderVisuals(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Visual Learning');
+      items.forEach(item => {
+        if (!item) return;
+        const card = document.createElement('figure'); card.className = 'visual-card';
+        if (item.title) { const h = document.createElement('h3'); appendFormattedText(h, item.title); card.appendChild(h); }
+        const ok = appendSafeSvg(card, item.data, item.alt_text);
+        if (!ok && item.alt_text) { const p = document.createElement('p'); p.textContent = item.alt_text; card.appendChild(p); }
+        if (item.caption) { const cap = document.createElement('figcaption'); cap.className = 'visual-caption'; appendFormattedText(cap, item.caption); card.appendChild(cap); }
+        if (card.children.length) section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderExamples(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Worked Examples');
+      items.forEach((item, index) => {
+        if (!item) return;
+        const card = document.createElement('article'); card.className = 'example-card';
+        const h = document.createElement('h3'); h.textContent = `Example ${index + 1}`; card.appendChild(h);
+        if (item.source_tag) { const tag = document.createElement('p'); tag.className = 'visual-caption'; appendFormattedText(tag, item.source_tag); card.appendChild(tag); }
+        if (item.problem) appendRichText(card, item.problem);
+        appendList(card, item.solution_steps, true);
+        if (item.final_answer) { const answer = document.createElement('p'); answer.className = 'final-answer'; const strong = document.createElement('strong'); strong.textContent = 'Final answer: '; answer.appendChild(strong); appendFormattedText(answer, item.final_answer); card.appendChild(answer); }
+        section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderMistakes(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Common Mistakes');
+      items.forEach(item => {
+        if (!item || !(item.mistake || item.correction)) return;
+        const card = document.createElement('article'); card.className = 'mistake-card';
+        if (item.mistake) { const p = document.createElement('p'); const b = document.createElement('strong'); b.textContent = 'Mistake: '; p.appendChild(b); appendFormattedText(p, item.mistake); card.appendChild(p); }
+        if (item.correction) { const p = document.createElement('p'); const b = document.createElement('strong'); b.textContent = 'Correction: '; p.appendChild(b); appendFormattedText(p, item.correction); card.appendChild(p); }
+        section.appendChild(card);
+      });
+      if (section.children.length > 1) contentEl.appendChild(section);
+    }
+
+    function renderSummary(items) {
+      if (!Array.isArray(items) || !items.length) return;
+      const section = makeSection('Quick Summary');
+      const list = document.createElement('ul'); list.className = 'summary-list';
+      items.forEach(item => { if (typeof item === 'string' && item.trim()) { const li = document.createElement('li'); appendFormattedText(li, item); list.appendChild(li); } });
+      if (list.children.length) { section.appendChild(list); contentEl.appendChild(section); }
+    }
+
+    function renderStructuredNote(record) {
+      contentEl.replaceChildren();
+      renderOverview(record);
+      renderExamFocus(record);
+      renderConcepts(record.key_concepts);
+      renderKeyTerms(record.key_terms);
+      renderFormulas(record.formulas);
+      renderVisuals(record.visual_aids);
+      renderExamples(record.worked_examples);
+      renderMistakes(record.common_mistakes);
+      renderSummary(record.quick_summary);
+      if (!contentEl.children.length) return false;
+      if (window.MathJax?.typesetPromise) {
+        window.MathJax.typesetPromise([contentEl]).catch(err => console.warn('MathJax rendering issue', err));
+      }
+      return true;
+    }
+
+    function renderUtilities(utilities) {
+      utilitiesList.replaceChildren();
+      const validUtilities = Array.isArray(utilities)
+        ? utilities.filter(item => item && typeof item.title === 'string' && typeof item.url === 'string' && /^https:\/\//i.test(item.url))
+        : [];
+      if (!validUtilities.length) { utilitiesSection.style.display = 'none'; return; }
+      validUtilities.forEach(item => {
+        const link = document.createElement('a'); link.className = 'utility-link'; link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        const icon = document.createElement('span'); icon.className = 'utility-icon'; icon.setAttribute('aria-hidden', 'true'); icon.textContent = item.icon || '🧮';
+        const wrap = document.createElement('span'); const title = document.createElement('span'); title.textContent = item.title; wrap.appendChild(title);
+        if (typeof item.description === 'string' && item.description.trim()) { const desc = document.createElement('span'); desc.className = 'utility-description'; desc.textContent = item.description; wrap.appendChild(desc); }
+        link.append(icon, wrap); utilitiesList.appendChild(link);
+      });
+      utilitiesSection.style.display = 'block';
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const username = localStorage.getItem('brainhub_username');
+      const authBtn = document.getElementById('auth-btn');
+      if (username && authBtn) {
+        authBtn.textContent = 'Profile (' + username + ')';
+        authBtn.href = '/profile.html';
+        authBtn.style.background = '#00b894';
+      }
+    });
+
+    titleEl.textContent = subtopicName || 'Mathematics Study Notes';
+
+    async function loadNotes() {
+      if (!subtopicId) { showError('Missing subtopic ID. Add subtopicId to the page URL.'); return; }
+      try {
+        const fileUrl = staticDataPath
+          ? safeDataPath(staticDataPath) + (staticDataPath.includes('?') ? '&' : '?') + 'nocache=' + Date.now()
+          : `/data/maths/${encodeURIComponent(topicId)}.json?nocache=${Date.now()}`;
+        const response = await fetch(fileUrl, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Could not find the study-notes JSON file (${response.status}): ${fileUrl}`);
+        const data = await response.json();
+        if (data.topicId && topicId && data.topicId !== topicId) throw new Error(`Topic ID mismatch: requested ${topicId}, but this file belongs to ${data.topicId}.`);
+        if (data.subject && subjectCode && data.subject !== subjectCode && !(subjectCode === 'maths' && data.subject === 'math')) throw new Error(`Subject mismatch in notes JSON: expected ${subjectCode}, found ${data.subject}.`);
+        if (Array.isArray(data.subtopics)) {
+          activeRecord = data.subtopics.find(item => String(item.subtopic_no || item.id || item.subtopic_id || '') === String(subtopicId)) || null;
+        } else {
+          activeRecord = data?.subtopics?.[subtopicId] || null;
+        }
+        if (!activeRecord) throw new Error(`Subtopic ${subtopicId} was not found in ${fileUrl}. Check the subtopic ID in the JSON file.`);
+        const declaredId = activeRecord.subtopic_no || activeRecord.id || activeRecord.subtopic_id;
+        if (declaredId && String(declaredId) !== String(subtopicId)) throw new Error(`Subtopic ID mismatch: requested ${subtopicId}, but the note record declares ${declaredId}.`);
+        const exactTitle = activeRecord.title || activeRecord.subtopic_title || subtopicName || 'Study Notes';
+        const chapterTitle = topicName || data.chapter_title || data.topicTitle || 'Study Notes';
+        titleEl.textContent = exactTitle;
+        document.title = `${exactTitle} | ${chapterTitle} | OnlineBrainHub`;
+        const description = document.getElementById('meta-description');
+        if (description) description.setAttribute('content', `Study ${exactTitle} with free ${data.class ? 'Class ' + data.class : (data.grade || 'school-level')} notes on OnlineBrainHub.`);
+        if (!renderStructuredNote(activeRecord)) { showError('Study notes for this subtopic are not available yet.'); return; }
+        renderUtilities(activeRecord.utilities);
+        errorEl.style.display = 'none';
+        document.getElementById('quiz-cta').style.display = 'block';
+      } catch (error) {
+        console.error('Study note loading failed:', error);
+        showError(error.message || 'The requested study note could not be loaded.');
+      }
+    }
+
+    function startQuiz() {
+      if (!topicId || !subtopicId) return;
+      const quizParams = new URLSearchParams({
+        subject: subjectCode,
+        progressSubject,
+        category: subtopicName || topicName,
+        level: levelCode,
+        topicId,
+        subtopicId,
+        topic: params.get('dbTopic') || (subtopicName ? `Subtopic: ${subtopicName}` : ''),
+        progressKey,
+        diff: params.get('diff') || 'All',
+        mode: 'subtopic'
+      });
+      const csvPath = params.get('csv');
+      if (csvPath) quizParams.set('csv', csvPath);
+      window.location.href = (csvPath ? '/quiz-loader-static.html?' : '/quiz-loader.html?') + quizParams.toString();
+    }
+
+
+    loadNotes();
+  </script>
+</body>
+</html>

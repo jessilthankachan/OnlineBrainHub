@@ -1,0 +1,361 @@
+{
+  "class": 6,
+  "board": "SCERT Kerala",
+  "subject": "Social Science",
+  "textbook_part": "Part 2 (2025 Edition)",
+  "chapter_no": "8",
+  "chapter_slug": "towards-south-indian-history",
+  "chapter_title": "Towards South Indian History",
+  "schema_version": "2.2-scert-class6",
+  "batch_info": {
+    "current_batch": 1,
+    "total_batches": 1,
+    "included_subtopics": [
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4"
+    ],
+    "remaining_subtopics": []
+  },
+  "subtopics": [
+    {
+      "subtopic_no": "8.1",
+      "subtopic_title": "The Megalithic Age and Iron Age in South India",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2025 Second Term Summative Assessment (Q5a & Q5b — 5 marks)! Memorize the **5 Megalithic monuments** (*Kudakkallu, Thoppikkallu, Muniyara, Kallara/Cist, Nattukallu/Menhir*), that they are linked to **ancient burial/cremation practices**, why this era is also called the **Iron Age**, the **items buried with the dead**, and the **major sites in Kerala, Tamil Nadu, Karnataka, and Andhra Pradesh**!",
+      "overview": "Long before written chronicles appeared in South India, early communities erected massive stone monuments over the burial sites of their dead. Studying these granite and laterite structures—alongside the iron tools and ornaments unearthed from them—reveals how South Indian society progressed from food gathering to Iron Age farming.",
+      "key_concepts": [
+        {
+          "title": "What Are Megalithic Monuments & The Megalithic Age?",
+          "content": "- **Meaning of Megalithic Monuments:** Huge stone monuments made of **granite and laterite** (huge stones or stone slabs) erected in ancient South India. The period when these stone monuments were built is called the **Megalithic Age**.\n- **Purpose:** Megalithic monuments are associated with **ancient burial practices**—they were constructed to bury the remains of the dead.\n- **Five Major Types of Megalithic Monuments (Fig 8.1):**\n  1. **Kudakkallu** (Umbrella stone — shaped like an umbrella)\n  2. **Thoppikkallu** (Cap stone — shaped like a cap)\n  3. **Muniyara** (Dolmen — cave-like stone chamber)\n  4. **Kallara** (Cist)\n  5. **Nattukallu** (Menhir — tall standing stone)\n- **Things Buried with the Dead:** Along with human remains, people buried **iron weapons, iron tools, ornaments, vessels (pots), and coins** used by the dead."
+        },
+        {
+          "title": "Why the Megalithic Age Is Also Called the Iron Age",
+          "content": "- **Abundance of Iron:** Because **numerous iron tools and weapons** were excavated from Megalithic burial sites, this period is also known as the **Iron Age** in South India.\n- **Iron Objects Discovered (e.g., from Adichanallur, Tamil Nadu):** **Knife, sword, sickle, spearhead, tripod, and lamps** made of iron.\n- **Impact on Human Life:** The use of strong iron tools boosted **agricultural progress**. Megalithic culture was created by people who had progressed from **food gathering to food production**."
+        },
+        {
+          "title": "Major Megalithic Sites in South India",
+          "content": "- **South India comprises:** Five states (**Karnataka, Tamil Nadu, Kerala, Andhra Pradesh, Telangana**) and two Union Territories (**Puducherry, Lakshadweep**).\n- **Important Megalithic Sites (Textbook p. 112–113):**\n  - **Kerala:** **Marayoor, Cheramanangad, Kuppakkolli, Mangad** *(plus Thrissur study-tour sites: Kandanasseri, Muniyattukunnu, Kudakkalluparambu)*\n  - **Tamil Nadu:** **Adichanallur**\n  - **Karnataka:** **Brahmagiri**\n  - **Andhra Pradesh:** **Nagarjunakonda**"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Megalithic Monuments",
+          "definition": "Ancient burial monuments made of huge granite or laterite stones/slabs (such as Kudakkallu, Thoppikkallu, Muniyara, Kallara, and Nattukallu)."
+        },
+        {
+          "term": "Iron Age (in South India)",
+          "definition": "Alternate name for the Megalithic Age because large numbers of iron tools and weapons were discovered from these burial monuments."
+        },
+        {
+          "term": "Kudakkallu & Thoppikkallu",
+          "definition": "Umbrella-shaped (Kudakkallu) and cap-shaped (Thoppikkallu) laterite/stone Megalithic burial monuments found in Kerala."
+        },
+        {
+          "term": "Muniyara (Dolmen)",
+          "definition": "Cave-like Megalithic stone burial chamber built using large stone slabs."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_8_1_megalithic_monuments",
+          "title": "Five Megalithic Burial Monuments & Key South Indian Sites",
+          "type": "svg",
+          "caption": "Top: Simple visual shapes of the five Megalithic monuments built over ancient burial sites. Bottom: State-wise Megalithic sites and excavated Iron Age artefacts.",
+          "alt_text": "Two-section SVG displaying stylized icons of Thoppikkallu (cap stone), Kudakkallu (umbrella stone), Muniyara (dolmen), Kallara (cist), and Nattukallu (menhir) at top, and boxes summarizing South Indian Megalithic sites and Iron Age burial items at bottom.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Megalithic Monuments (Iron Age Burial Relics of South India)</text><rect x='22' y='40' width='120' height='96' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><path d='M 44 102 Q 82 62 120 102 Z' fill='#b45309' stroke='#78350f' stroke-width='2'/><text x='82' y='118' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#78350f' text-anchor='middle'>Thoppikkallu</text><text x='82' y='131' font-family='Arial, sans-serif' font-size='9.5' fill='#475569' text-anchor='middle'>(Cap Stone)</text><rect x='151' y='40' width='120' height='96' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><polygon points='193,102 229,102 223,78 199,78' fill='#64748b' stroke='#334155' stroke-width='1.8'/><path d='M 173 80 Q 211 54 249 80 Z' fill='#475569' stroke='#1e293b' stroke-width='2'/><text x='211' y='118' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e293b' text-anchor='middle'>Kudakkallu</text><text x='211' y='131' font-family='Arial, sans-serif' font-size='9.5' fill='#475569' text-anchor='middle'>(Umbrella Stone)</text><rect x='280' y='40' width='120' height='96' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><rect x='310' y='74' width='12' height='28' fill='#94a3b8' stroke='#334155' stroke-width='1.6'/><rect x='358' y='74' width='12' height='28' fill='#94a3b8' stroke='#334155' stroke-width='1.6'/><rect x='300' y='64' width='80' height='11' rx='2' fill='#475569' stroke='#1e293b' stroke-width='1.6'/><text x='340' y='118' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Muniyara</text><text x='340' y='131' font-family='Arial, sans-serif' font-size='9.5' fill='#475569' text-anchor='middle'>(Dolmen / Cave)</text><rect x='409' y='40' width='120' height='96' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><ellipse cx='469' cy='84' rx='36' ry='18' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><rect x='452' y='75' width='34' height='18' fill='#cbd5e1' stroke='#1e293b' stroke-width='1.6'/><text x='469' y='118' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#0f766e' text-anchor='middle'>Kallara</text><text x='469' y='131' font-family='Arial, sans-serif' font-size='9.5' fill='#475569' text-anchor='middle'>(Cist)</text><rect x='538' y='40' width='120' height='96' rx='7' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><polygon points='584,102 612,102 606,54 590,58' fill='#64748b' stroke='#1e293b' stroke-width='2'/><text x='598' y='118' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#991b1b' text-anchor='middle'>Nattukallu</text><text x='598' y='131' font-family='Arial, sans-serif' font-size='9.5' fill='#475569' text-anchor='middle'>(Menhir)</text><rect x='22' y='148' width='310' height='88' rx='8' fill='#eff6ff' stroke='#2563eb' stroke-width='1.6'/><text x='177' y='168' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Major South Indian Megalithic Sites</text><text x='36' y='188' font-family='Arial, sans-serif' font-size='10.5' fill='#1e3a8a'><tspan font-weight='bold'>• Kerala:</tspan> Marayoor, Cheramanangad, Kuppakkolli, Mangad</text><text x='36' y='206' font-family='Arial, sans-serif' font-size='10.5' fill='#1e3a8a'><tspan font-weight='bold'>• Tamil Nadu:</tspan> Adichanallur   <tspan font-weight='bold'>• Karnataka:</tspan> Brahmagiri</text><text x='36' y='224' font-family='Arial, sans-serif' font-size='10.5' fill='#1e3a8a'><tspan font-weight='bold'>• Andhra Pradesh:</tspan> Nagarjunakonda</text><rect x='348' y='148' width='310' height='88' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='1.6'/><text x='503' y='168' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>Burial Findings &amp; Iron Age Significance</text><text x='362' y='188' font-family='Arial, sans-serif' font-size='10.5' fill='#78350f'><tspan font-weight='bold'>• Buried Items:</tspan> Iron tools/weapons, ornaments, pots, coins</text><text x='362' y='206' font-family='Arial, sans-serif' font-size='10.5' fill='#78350f'><tspan font-weight='bold'>• Iron Objects:</tspan> Knife, sword, sickle, spearhead, tripod, lamp</text><text x='362' y='224' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Built of granite &amp; laterite; spurred farming progress!</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Second Term Exam 2025, Q5(a) & Q5(b)",
+          "problem": "(a) Which of the following are associated with Megalithic monuments?\nA. Battles   B. Trade   C. Cremation / Burial Practices   D. Agriculture\n(b) Prepare a note including the features of the Megalithic Age. *(4 marks)*",
+          "solution_steps": [
+            "(a) Megalithic monuments were erected over the remains of the dead $\\rightarrow$ **C. Cremation / Burial Practices**.",
+            "(b) Key scoring points (from official Answer Key & Textbook p. 112–114):\n1. Built of **granite and laterite** using huge stones or stone slabs, hence called **Megalithic Monuments** (e.g., *Kudakkallu, Thoppikkallu, Muniyara, Kallara, Nattukallu*).\n2. Constructed for **burying the remains of the dead**, along with their ornaments, weapons, tools, vessels, and coins.\n3. Numerous **iron tools and weapons** (knife, sword, sickle, spearhead, tripod, lamps) were found in them, so this period is also known as the **Iron Age**.\n4. The use of iron helped **agricultural progress**, marking a society that progressed from food gathering to **food production**."
+          ],
+          "final_answer": "(a) **C. Cremation Practices**; (b) Four core features covering granite/laterite huge stones, burial purpose with grave goods, Iron Age tools, and agricultural growth."
+        },
+        {
+          "source_tag": "Textbook p. 113 Megalithic Worksheet",
+          "problem": "Complete the worksheet on Megalithic monuments in South India: (1) Major sites in Kerala, Tamil Nadu, Andhra Pradesh, Karnataka; (2) Major monuments; (3) Things buried with the dead.",
+          "solution_steps": [
+            "1. **Major Megalithic Sites:** Kerala (*Marayoor, Cheramanangad, Kuppakkolli, Mangad*), Tamil Nadu (*Adichanallur*), Andhra Pradesh (*Nagarjunakonda*), Karnataka (*Brahmagiri*).",
+            "2. **Major Monuments:** *Kudakkallu (umbrella stone), Thoppikkallu (cap stone), Muniyara (dolmen), Kallara (cist), Nattukallu (menhir)*.",
+            "3. **Things Buried with the Dead:** *Ornaments, weapons, iron tools, vessels (pots), and coins*."
+          ],
+          "final_answer": "Completed 3-part worksheet with sites, five monument types, and five grave-good categories."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing *Kudakkallu* (umbrella stone) with *Thoppikkallu* (cap stone), or thinking Megalithic monuments were homes/palaces.",
+          "correction": "Megalithic monuments were **burial sites** (not living houses!). *Kuda* = umbrella (*Kudakkallu*); *Thoppi* = cap (*Thoppikkallu*); *Muniyara* = cave-like dolmen."
+        }
+      ],
+      "quick_summary": [
+        "**Megalithic Monuments** (*Kudakkallu, Thoppikkallu, Muniyara, Kallara, Nattukallu*) were huge granite/laterite burial structures of the South Indian **Iron Age**.",
+        "Excavations at **Marayoor, Cheramanangad, Adichanallur, Brahmagiri, and Nagarjunakonda** yielded iron weapons/tools, pots, ornaments, and coins."
+      ]
+    },
+    {
+      "subtopic_no": "8.2",
+      "subtopic_title": "Ancient Tamizhakam, Sangam Literature, Aintinais and Muvendar",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": true
+      },
+      "pyq_focus_note": "DIRECTLY TESTED in the 2026 Annual Summative Assessment (Q6 — full 5-mark table on the **Five Tinais / Aintinais**)! Memorize EVERY row of the **Aintinais table** (*Kurinchi, Mullai, Palai, Marutham, Neythal* + terrain + livelihood), the two **Angadis** (*Nalangadi* daytime vs *Allalavanam* evening), **Akam vs Puram songs**, the **Muvendar & their capitals** (*Cheras–Vanchi, Cholas–Uraiyur, Pandyas–Madurai*), and the three Tamil epics/works & authors!",
+      "overview": "In ancient times, much of South India—spanning modern Kerala, Tamil Nadu, and parts of Karnataka and Andhra—formed a shared cultural region called **Tamizhakam**. Preserved by assemblies of poets at Madurai (**Sangam Literature**), ancient Tamil songs give us a vivid portrait of an egalitarian society organized across five ecological zones (**Aintinais**) and ruled by the **Muvendar**.",
+      "key_concepts": [
+        {
+          "title": "Ancient Tamizhakam & Sangam Literature",
+          "content": "- **Historical Sources of Ancient Tamizhakam:** *Pazhamthamizhpattukal* (ancient Tamil songs / **Sangam literature**), coins, travelogues, and inscriptions.\n- **Sangams & Sangam Age:** **Sangams** were assemblies (groups) of Tamil poets centred around **Madurai** who collected and preserved ancient songs (**Sangam works**). The period is called the **Sangam Age**.\n- **Classification of Sangam Works:**\n  - **Akam Songs:** Deal with **family life and social life**.\n  - **Puram Songs:** Deal with **economic, political, and military life**.\n- **Important Sangam Works:** **Purananuru** (*\"Everywhere is our land, everyone is our kin\"*), **Kurumtokai**, **Akananuru**, **Nattinai**, and **Pathittupathu**.\n- **Other Great Ancient Tamil Literary Works & Authors:**\n  - **Tirukural** — authored by **Thiruvalluvar**.\n  - **Silappadikaram** — authored by **Ilango Adigal** (story of **Kannaki and Kovalan**).\n  - **Manimekalai** — authored by **Chithalai Chathanar** (story of **Manimekalai**, daughter of Kovalan and Madhavi)."
+        },
+        {
+          "title": "Socio-Economic Life & Trade in the Sangam Age",
+          "content": "- **Social Life:**\n  1. Social division existed **based on occupation** (NOT rigid birth-based caste).\n  2. **No social discriminations** existed.\n  3. **Gender equality** existed.\n- **Economic Life:**\n  1. **Agriculture** was the main livelihood; cattle rearing, fishing, and hunting were other livelihoods.\n  2. Active **foreign trade relations** existed: foreigners mainly bought **pepper and other spices**, and brought **copper, silver, and gold** in return."
+        },
+        {
+          "title": "The Five Tinais (Aintinais) & Angadis (Markets)",
+          "content": "Sangam works divide ancient Tamizhakam into **five terrain-based geographical zones (Aintinais)**, each shaping its people's livelihood:\n1. **Kurinchi** — *Terrain:* Forest, Mountains — *Livelihood:* Collection of forest produce, hunting.\n2. **Mullai** — *Terrain:* Grasslands, bushes — *Livelihood:* Cattle rearing.\n3. **Palai** — *Terrain:* Arid (dry) region — *Livelihood:* Robbery and plunder.\n4. **Marutham** — *Terrain:* Agricultural fields — *Livelihood:* Agriculture.\n5. **Neythal** — *Terrain:* Coastal region — *Livelihood:* Fishing, salt extraction.\n- **Angadis (Markets):** Exchange of resources between the five Tinais led to trade centres called **Angadis**:\n  - **Nalangadi:** **Daytime** markets.\n  - **Allalavanam:** **Evening** markets."
+        },
+        {
+          "title": "Political System: The Muvendar (Muvarasar)",
+          "content": "- **Muvendar (Muvarasar):** The three authoritative ruling dynasties of ancient Tamizhakam were the **Cheras, Cholas, and Pandyas**. Their kings were referred to by titles such as **Ko, Kon, and Kadumko**.\n- **Muvendar & Their Capitals (Map 8.1):**\n  - **Cheras** $\\rightarrow$ **Vanchi**\n  - **Cholas** $\\rightarrow$ **Uraiyur**\n  - **Pandyas** $\\rightarrow$ **Madurai**"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Sangam Literature",
+          "definition": "Collection of ancient Tamil songs preserved by poet assemblies (Sangams) centred around Madurai; divided into Akam and Puram songs."
+        },
+        {
+          "term": "Aintinais (Five Tinais)",
+          "definition": "The five geographical terrain divisions of ancient Tamizhakam—Kurinchi, Mullai, Palai, Marutham, and Neythal."
+        },
+        {
+          "term": "Nalangadi & Allalavanam",
+          "definition": "The daytime markets (Nalangadi) and evening markets (Allalavanam) where goods from different Tinais were exchanged."
+        },
+        {
+          "term": "Muvendar (Muvarasar)",
+          "definition": "The three major ruling dynasties of ancient Tamizhakam: Cheras (Vanchi), Cholas (Uraiyur), and Pandyas (Madurai)."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_8_2_aintinais_muvendar",
+          "title": "The Five Tinais (Aintinais) & Muvendar Capitals of Ancient Tamizhakam",
+          "type": "svg",
+          "caption": "Top: Complete 5-Tinai terrain-and-livelihood chart (2026 Annual Exam PYQ Q6!). Bottom: The three Muvendar dynasties with capitals and key Sangam market/song terms.",
+          "alt_text": "Five-column visual chart of Kurinchi, Mullai, Palai, Marutham, and Neythal showing terrain and occupation at top, paired with summary boxes for Muvendar capitals (Cheras-Vanchi, Cholas-Uraiyur, Pandyas-Madurai) and Sangam literature/Angadis at bottom.",
+          "data": "<svg viewBox='0 0 680 255' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='255' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Aintinais (5 Ecological Zones) &amp; Muvendar of Ancient Tamizhakam</text><rect x='20' y='40' width='122' height='108' rx='7' fill='#dcfce7' stroke='#16a34a' stroke-width='1.6'/><text x='81' y='60' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>1. Kurinchi</text><text x='81' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>Forest, Mountains</text><text x='81' y='104' font-family='Arial, sans-serif' font-size='10' fill='#334155' text-anchor='middle'>Forest produce</text><text x='81' y='119' font-family='Arial, sans-serif' font-size='10' fill='#334155' text-anchor='middle'>collection, hunting</text><rect x='149' y='40' width='122' height='108' rx='7' fill='#ecfccb' stroke='#65a30d' stroke-width='1.6'/><text x='210' y='60' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#3f6212' text-anchor='middle'>2. Mullai</text><text x='210' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#4d7c0f' text-anchor='middle'>Grasslands, Bushes</text><text x='210' y='110' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Cattle rearing</text><rect x='278' y='40' width='122' height='108' rx='7' fill='#fef3c7' stroke='#d97706' stroke-width='1.6'/><text x='339' y='60' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>3. Palai</text><text x='339' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b45309' text-anchor='middle'>Arid Region</text><text x='339' y='110' font-family='Arial, sans-serif' font-size='10' fill='#334155' text-anchor='middle'>Robbery &amp; plunder</text><rect x='407' y='40' width='122' height='108' rx='7' fill='#fef9c3' stroke='#ca8a04' stroke-width='1.6'/><text x='468' y='60' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#854d0e' text-anchor='middle'>4. Marutham</text><text x='468' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#a16207' text-anchor='middle'>Agricultural Fields</text><text x='468' y='110' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Agriculture</text><rect x='536' y='40' width='124' height='108' rx='7' fill='#dbeafe' stroke='#2563eb' stroke-width='1.6'/><text x='598' y='60' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>5. Neythal</text><text x='598' y='80' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Coastal Region</text><text x='598' y='104' font-family='Arial, sans-serif' font-size='10' fill='#334155' text-anchor='middle'>Fishing &amp;</text><text x='598' y='119' font-family='Arial, sans-serif' font-size='10' fill='#334155' text-anchor='middle'>salt extraction</text><rect x='20' y='160' width='312' height='80' rx='8' fill='#ffffff' stroke='#dc2626' stroke-width='1.6'/><text x='176' y='180' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#991b1b' text-anchor='middle'>Muvendar (Muvarasar) &amp; Capitals</text><text x='176' y='202' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Cheras &#8594; Vanchi  |  Cholas &#8594; Uraiyur</text><text x='176' y='222' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Pandyas &#8594; Madurai  (Titles: Ko, Kon, Kadumko)</text><rect x='348' y='160' width='312' height='80' rx='8' fill='#ffffff' stroke='#7c3aed' stroke-width='1.6'/><text x='504' y='180' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#5b21b6' text-anchor='middle'>Sangam Works &amp; Angadis (Markets)</text><text x='504' y='202' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'><tspan font-weight='bold'>Akam:</tspan> Family/Social  |  <tspan font-weight='bold'>Puram:</tspan> Political/Military</text><text x='504' y='222' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>Nalangadi (Day Market) | Allalavanam (Evening)</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "PYQ — Annual Summative Assessment 2026, Q6(a)",
+          "problem": "Complete the table by relating the five news headlines (cattle rearing in lush grasslands, 'Chakara' fishing celebration on the coast, forest produce collection in mountains, looting in arid regions, paddy harvesting in agrarian fields) with the **Tinais**:\n- **A** | Forest, Mountains | Collection of forest products\n- Mullai | **B** | Cattle rearing\n- Palai | Arid region | **C**\n- **D** | Agricultural fields | Agriculture\n- Neythal | Coastal areas | **E**",
+          "solution_steps": [
+            "Match each blank directly from the Aintinais table (official Answer Key, 5 marks):",
+            "- **A** = **Kurinchi**",
+            "- **B** = **Grasslands, bushes**",
+            "- **C** = **Robbery and plunder** (looting and robbery)",
+            "- **D** = **Marutham**",
+            "- **E** = **Fishing, salt extraction**"
+          ],
+          "final_answer": "A: Kurinchi; B: Grasslands, bushes; C: Robbery and plunder; D: Marutham; E: Fishing, salt extraction"
+        },
+        {
+          "source_tag": "Textbook p. 116 & 118 Quick Fact Check",
+          "problem": "Name the authors of *Tirukural*, *Silappadikaram*, and *Manimekalai*, and state the capitals of the three Muvendar dynasties.",
+          "solution_steps": [
+            "**Authors:** *Tirukural* $\\rightarrow$ **Thiruvalluvar**; *Silappadikaram* $\\rightarrow$ **Ilango Adigal**; *Manimekalai* $\\rightarrow$ **Chithalai Chathanar**.",
+            "**Muvendar Capitals:** **Cheras** $\\rightarrow$ **Vanchi**; **Cholas** $\\rightarrow$ **Uraiyur**; **Pandyas** $\\rightarrow$ **Madurai**."
+          ],
+          "final_answer": "Authors: Thiruvalluvar, Ilango Adigal, Chithalai Chathanar | Capitals: Cheras–Vanchi, Cholas–Uraiyur, Pandyas–Madurai"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Swapping **Nalangadi** and **Allalavanam**, or swapping **Akam** and **Puram** songs.",
+          "correction": "**Nalangadi** (*Nal* = day) = **Daytime market**; **Allalavanam** (*Allal* = evening/night) = **Evening market**! And **Akam** (*inner/home*) = family & social life, while **Puram** (*outer/public*) = economic, political, & military life."
+        }
+      ],
+      "quick_summary": [
+        "**Sangam literature** (Akam & Puram songs, plus *Tirukural, Silappadikaram, Manimekalai*) describes ancient **Tamizhakam** under the **Muvendar** (Cheras–Vanchi, Cholas–Uraiyur, Pandyas–Madurai).",
+        "Society had occupational division with gender equality and no discrimination; the five **Aintinais** (*Kurinchi, Mullai, Palai, Marutham, Neythal*) traded through **Nalangadi** (day) and **Allalavanam** (evening) markets."
+      ]
+    },
+    {
+      "subtopic_no": "8.3",
+      "subtopic_title": "Perumals of Mahodayapuram (Administration, Economy and Cultural Life)",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "Very high-yield for concept-map completion (p. 119 Perumal administration hierarchy)! Memorize the capital **Mahodayapuram (Makotai, near Kodungallur)**, reign (**9th to early 12th century CE**), the **4-level administrative hierarchy** (*Perumal Kingdom $\\rightarrow$ Nadus $\\rightarrow$ Desams $\\rightarrow$ Karas*), the **4 trading guilds** (*Anchuvannam, Manigramam, Valanjiar, Nanadesikal*), and the emergence of the **caste system, temples, Koothu, and Koodiyattam**!",
+      "overview": "After the Sangam Age, the Chera regions of Kerala emerged as a distinct unified kingdom in the 9th century CE under the **Perumals of Mahodayapuram** (the Later Cheras). Their three-century reign shaped Kerala's administrative divisions, flourishing port trade, temple-centred agrarian villages, and classical performing arts.",
+      "key_concepts": [
+        {
+          "title": "Establishment, Capital & Prominent Rulers of the Perumal Kingdom",
+          "content": "- **Timeline & Capital:** Established in the **9th century CE** and lasted until the **beginning of the 12th century CE**, with its capital at **Mahodayapuram (Makotai)** near present-day **Kodungallur**.\n- **Titles & Alternate Name:** The Perumals are also called the **Later Cheras**. Their kings adopted titles such as **Perumal, Cheraman, and Kulasekhara**.\n- **Prominent Rulers:** **Ramarajasekharan, Sthanu Ravi, Indukotha, and Bhaskara Ravi**.\n- **Reputation:** Mahodayapuram was famous throughout South India as a prominent centre of **knowledge and culture**."
+        },
+        {
+          "title": "Perumal Administrative Hierarchy (Textbook p. 119 Concept Map)",
+          "content": "The Perumal kingdom was organized into four clear administrative tiers from top to bottom:\n1. **Perumal Kingdom** $\\rightarrow$ Ruled by the **Perumal** (at the top of the hierarchy).\n2. **Nadus** (provinces) $\\rightarrow$ Administered by **Naduvazhis**.\n3. **Desams** (sub-divisions of Nadus) $\\rightarrow$ Administered by **Desavazhis**, who ruled under the control of popular assemblies called **Desakkoottams**.\n4. **Karas** (villages/local units) $\\rightarrow$ Ruled by **Panchayats**."
+        },
+        {
+          "title": "Economic Development & Merchant Guilds",
+          "content": "- **Foundations of Prosperity:** Both **agriculture** and **foreign spice trade** flourished.\n- **Revenue:** **Customs duties (taxes)** collected through maritime ports drove major economic changes.\n- **Major South Indian Trading Groups (Guilds):** Commercial activities of merchant groups—**Anchuvannam, Manigramam, Valanjiar, and Nanadesikal**—greatly accelerated economic development."
+        },
+        {
+          "title": "Cultural Life & Social Changes During Perumal Rule",
+          "content": "Four landmark cultural transformations marked the Perumal period:\n1. **Temples as Cultural Core:** **Temples** emerged as the nucleus of cultural life because they were the centres of agrarian villages.\n2. **Emergence of the Caste System:** Unlike the non-discriminatory Sangam era, the **caste system emerged** as people began continuing the **same occupation traditionally from birth**.\n3. **Flourishing Fine Arts:** **Architecture, sculpture, painting, instrumental music, dance, and music** thrived around temples.\n4. **Ritualistic Performing Arts:** Classical temple arts like **Koothu** and **Koodiyattam** developed during this period."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Perumals (Later Cheras)",
+          "definition": "Rulers of Kerala from the 9th to early 12th century CE with their capital at Mahodayapuram (Makotai) near Kodungallur."
+        },
+        {
+          "term": "Desakkoottams",
+          "definition": "Popular local assemblies under whose control the Desavazhis administered the Desams during Perumal rule."
+        },
+        {
+          "term": "Anchuvannam & Manigramam",
+          "definition": "Prominent South Indian merchant guilds (along with Valanjiar and Nanadesikal) active in spice trade during the Perumal period."
+        },
+        {
+          "term": "Koothu & Koodiyattam",
+          "definition": "Traditional ritualistic performing arts of Kerala that developed around temples during the Perumal period."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_8_3_perumal_admin_culture",
+          "title": "Perumal Administrative Hierarchy, Merchant Guilds & Cultural Changes",
+          "type": "svg",
+          "caption": "Left: Solved four-tier Perumal administrative hierarchy (Kingdom -> Nadus -> Desams -> Karas). Right: Key trading guilds and temple-centred cultural milestones.",
+          "alt_text": "Two-panel SVG displaying the four-tier Perumal administration flowchart on the left and Economic Development (4 merchant guilds) and Cultural Life (temples, caste emergence, Koothu/Koodiyattam) cards on the right.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Perumals of Mahodayapuram (9th – Early 12th Century CE)</text><rect x='24' y='42' width='310' height='194' rx='8' fill='#ffffff' stroke='#2563eb' stroke-width='1.6'/><text x='179' y='62' font-family='Arial, sans-serif' font-size='12.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Perumal Administration (p. 119 Map)</text><rect x='36' y='74' width='120' height='28' rx='6' fill='#dbeafe' stroke='#2563eb'/><text x='96' y='92' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Perumal Kingdom</text><line x1='156' y1='88' x2='184' y2='88' stroke='#2563eb' stroke-width='2'/><rect x='184' y='74' width='136' height='28' rx='6' fill='#eff6ff' stroke='#93c5fd'/><text x='252' y='92' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>Perumal (King)</text><line x1='96' y1='102' x2='96' y2='114' stroke='#2563eb' stroke-width='2'/><rect x='36' y='114' width='120' height='28' rx='6' fill='#dcfce7' stroke='#16a34a'/><text x='96' y='132' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Nadus</text><line x1='156' y1='128' x2='184' y2='128' stroke='#16a34a' stroke-width='2'/><rect x='184' y='114' width='136' height='28' rx='6' fill='#f0fdf4' stroke='#86efac'/><text x='252' y='132' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#15803d' text-anchor='middle'>Naduvazhis</text><line x1='96' y1='142' x2='96' y2='154' stroke='#16a34a' stroke-width='2'/><rect x='36' y='154' width='120' height='32' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='96' y='174' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>Desams</text><line x1='156' y1='170' x2='184' y2='170' stroke='#d97706' stroke-width='2'/><rect x='184' y='154' width='136' height='32' rx='6' fill='#fffbeb' stroke='#fcd34d'/><text x='252' y='168' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#92400e' text-anchor='middle'>Desavazhis</text><text x='252' y='181' font-family='Arial, sans-serif' font-size='9' fill='#78350f' text-anchor='middle'>(under Desakkoottams)</text><line x1='96' y1='186' x2='96' y2='198' stroke='#d97706' stroke-width='2'/><rect x='36' y='198' width='120' height='28' rx='6' fill='#fee2e2' stroke='#dc2626'/><text x='96' y='216' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#991b1b' text-anchor='middle'>Karas</text><line x1='156' y1='212' x2='184' y2='212' stroke='#dc2626' stroke-width='2'/><rect x='184' y='198' width='136' height='28' rx='6' fill='#fef2f2' stroke='#fca5a5'/><text x='252' y='216' font-family='Arial, sans-serif' font-size='11' font-weight='bold' fill='#b91c1c' text-anchor='middle'>Panchayats</text><rect x='350' y='42' width='306' height='88' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><text x='503' y='62' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Economy &amp; Trading Guilds</text><text x='503' y='82' font-family='Arial, sans-serif' font-size='10.5' fill='#334155' text-anchor='middle'>Agriculture + Foreign Spice Trade + Port Customs</text><rect x='364' y='92' width='278' height='28' rx='5' fill='#f0fdf4' stroke='#86efac'/><text x='503' y='110' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d' text-anchor='middle'>Anchuvannam • Manigramam • Valanjiar • Nanadesikal</text><rect x='350' y='140' width='306' height='96' rx='8' fill='#ffffff' stroke='#7c3aed' stroke-width='1.6'/><text x='503' y='160' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#5b21b6' text-anchor='middle'>Cultural &amp; Social Changes</text><text x='364' y='179' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Temples became the core of agrarian villages</text><text x='364' y='196' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Hereditary occupations led to the <tspan font-weight='bold'>caste system</tspan></text><text x='364' y='213' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Sculpture, painting, music &amp; dance flourished</text><text x='364' y='229' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#6d28d9'>• Ritual arts: Koothu &amp; Koodiyattam developed</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Textbook p. 119 Perumal Administration Concept Map",
+          "problem": "Complete the administrative hierarchy concept map of the Perumal Kingdom:\n- Perumal Kingdom $\\rightarrow$ Perumal\n- Nadus $\\rightarrow$ ?\n- Desams $\\rightarrow$ ?\n- Karas $\\rightarrow$ ?",
+          "solution_steps": [
+            "- **Perumal Kingdom** $\\rightarrow$ **Perumal**",
+            "- **Nadus** $\\rightarrow$ **Naduvazhis**",
+            "- **Desams** $\\rightarrow$ **Desavazhis** *(under the control of Desakkoottams)*",
+            "- **Karas** $\\rightarrow$ **Panchayats**"
+          ],
+          "final_answer": "Nadus: Naduvazhis; Desams: Desavazhis (under Desakkoottams); Karas: Panchayats"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing the capital of the **Sangam Cheras (Vanchi)** with the capital of the **Later Cheras / Perumals (Mahodayapuram / Makotai)**.",
+          "correction": "Sangam Cheras ruled from **Vanchi**; the **Perumals (Later Cheras)** ruled from **Mahodayapuram (Makotai)** near Kodungallur from the 9th to early 12th century CE."
+        }
+      ],
+      "quick_summary": [
+        "The **Perumals (Later Cheras)** ruled Kerala from **Mahodayapuram (Makotai)** (9th–early 12th century CE) through **Nadus (Naduvazhis), Desams (Desavazhis/Desakkoottams), and Karas (Panchayats)**.",
+        "Merchant guilds (**Anchuvannam, Manigramam, Valanjiar, Nanadesikal**) boosted spice trade, while temples fostered **Koothu, Koodiyattam**, and fine arts alongside the emergence of the **caste system**."
+      ]
+    },
+    {
+      "subtopic_no": "8.4",
+      "subtopic_title": "Naduvazhi Swaroopams, Marthanda Varma and Sakthan Thampuran",
+      "exam_scope": {
+        "term_exam": true,
+        "annual_exam": true,
+        "pyq_tested": false
+      },
+      "pyq_focus_note": "High-yield Kerala history section! Memorize: (1) **Makkathayam vs Marumakkathayam** and the **Janmi system**; (2) The **four major Naduvazhi Swaroopams** (*Kolathunadu–Kannur–Kolathiri, Nediyiruppu–Kozhikode–Samoothiri, Perumpadappu–Kodungallur/Kochi, Trippappur/Venad–South Kerala/Travancore*); (3) **Mamankam** (every 12 years at Thirunavaya on Bharathappuzha); and (4) The exact **reforms of Anizham Thirunal Marthanda Varma** (including **Thrippadidanam — Jan 3, 1750**) and **Sakthan Thampuran**!",
+      "overview": "When Perumal rule collapsed in the early 12th century CE, Kerala's political unity broke into independent regional chiefdoms called **Naduvazhi Swaroopams**. Over the following centuries, powerful rulers—notably **Anizham Thirunal Marthanda Varma** in Travancore and **Sakthan Thampuran** in Kochi—curbed landlord dominance and consolidated princely states that later united to form modern Kerala.",
+      "key_concepts": [
+        {
+          "title": "Rise of Naduvazhi Swaroopams, Marumakkathayam & Janmi System",
+          "content": "- **Collapse of Perumal Rule (Early 12th Century CE):** Political unity ended, and individual Nadus became independent self-governing regions controlled by Naduvazhis—known as **Naduvazhi Swaroopams**.\n- **Marumakkathayam vs Makkathayam (Inheritance Systems):**\n  - **Makkathayam:** Inheritance passed from **father to children**.\n  - **Marumakkathayam (Matrilineal System):** Right of inheritance passed to the **sons of the sister** in the family. **Joint families** based on Marumakkathayam controlled the Swaroopams.\n- **Janmi System (Landlordism):** Expanded alongside Naduvazhi rule and controlled the socio-economic and political spheres of medieval Kerala. The rise of Naduvazhi Swaroopams was the result of the expansion of the Janmi system."
+        },
+        {
+          "title": "Four Major Naduvazhi Swaroopams & Mamankam",
+          "content": "1. **Kolathunadu Swaroopam:** Ruled from **Kannur** as its centre; ruler was known as **'Kolathiri'**.\n2. **Nediyiruppu Swaroopam:** Ruled from **Kozhikode** as its centre; ruler was known as **'Samoothiri' (Zamorin)**. His fame rose greatly after becoming the **protector (*rakshapurusha*) of the Mamankam festival**.\n   - **Mamankam:** A grand festival celebrated **once every twelve years** on the banks of the **Bharathappuzha at Thirunavaya**. The Zamorin seized its protectorship (*rakshapurusha*) from the **Valluvakkonathiri** (ruler of Valluvanad).\n3. **Perumpadappu Swaroopam:** Centred in the **Kodungallur** region; later became known as the **Kochi Royal Family**.\n4. **Trippappur Swaroopam (Venad):** Situated in **Southern Kerala**; later evolved into the powerful princely state of **Travancore**."
+        },
+        {
+          "title": "Reforms of Anizham Thirunal Marthanda Varma & Sakthan Thampuran",
+          "content": "- **Anizham Thirunal Marthanda Varma (Transformed Venad into Travancore):**\n  1. Suppressed the powerful feudal landlords—the **Madambis** and **Ettuveettil Pillamar**.\n  2. **Measured and surveyed the land** in the kingdom.\n  3. Performed **Thrippadidanam** on **January 3, 1750**: surrendered his sword (symbol of authority) to **Sree Padmanabha** (family deity of Travancore) and became a **Padmanabhadasa** (servant of Lord Padmanabha) to counter threats from landlords.\n- **Sakthan Thampuran (Transformed Perumpadappu Swaroopam into Kochi Kingdom):**\n  1. Suppressed the **Naduvazhis**.\n  2. Established **trade centres**.\n  3. Initiated the famous **Thrissur Pooram**."
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Naduvazhi Swaroopams",
+          "definition": "Independent self-governing medieval Kerala chiefdoms controlled by Marumakkathayam joint families after the collapse of Perumal rule."
+        },
+        {
+          "term": "Marumakkathayam",
+          "definition": "Matrilineal inheritance system in ancient/medieval Kerala passing inheritance rights to the sister's sons (contrasted with Makkathayam, father to children)."
+        },
+        {
+          "term": "Mamankam",
+          "definition": "Festival held once every 12 years at Thirunavaya on the banks of Bharathappuzha; Zamorin seized its protectorship (rakshapurusha) from Valluvakkonathiri."
+        },
+        {
+          "term": "Thrippadidanam",
+          "definition": "Ceremony on January 3, 1750 in which Marthanda Varma surrendered his sword to Sree Padmanabha and became Padmanabhadasa."
+        }
+      ],
+      "visual_aids": [
+        {
+          "visual_id": "ss_6_8_4_swaroopams_reforms",
+          "title": "Four Major Naduvazhi Swaroopams & Reforms of Marthanda Varma and Sakthan Thampuran",
+          "type": "svg",
+          "caption": "Top: The four major Swaroopams running North to South across medieval Kerala. Bottom: Side-by-side reforms that turned Venad into Travancore and Perumpadappu into Kochi.",
+          "alt_text": "Two-section SVG displaying the four Swaroopams (Kolathunadu, Nediyiruppu, Perumpadappu, Trippappur/Venad) with their centres and rulers at top, and side-by-side reform cards for Marthanda Varma and Sakthan Thampuran at bottom.",
+          "data": "<svg viewBox='0 0 680 250' xmlns='http://www.w3.org/2000/svg'><rect width='680' height='250' rx='12' fill='#f8fafc'/><text x='340' y='24' font-family='Arial, sans-serif' font-size='15' font-weight='bold' fill='#0f172a' text-anchor='middle'>Medieval Kerala: Four Swaroopams &amp; Princely State Reforms</text><rect x='22' y='40' width='152' height='84' rx='7' fill='#eff6ff' stroke='#2563eb' stroke-width='1.6'/><text x='98' y='58' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>1. Kolathunadu</text><text x='98' y='76' font-family='Arial, sans-serif' font-size='10.5' fill='#1d4ed8' text-anchor='middle'>Centre: Kannur</text><text x='98' y='94' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#334155' text-anchor='middle'>Ruler: Kolathiri</text><rect x='184' y='40' width='152' height='84' rx='7' fill='#fef3c7' stroke='#d97706' stroke-width='1.6'/><text x='260' y='58' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#92400e' text-anchor='middle'>2. Nediyiruppu</text><text x='260' y='76' font-family='Arial, sans-serif' font-size='10.5' fill='#b45309' text-anchor='middle'>Centre: Kozhikode</text><text x='260' y='94' font-family='Arial, sans-serif' font-size='10' font-weight='bold' fill='#334155' text-anchor='middle'>Samoothiri (Zamorin)</text><text x='260' y='110' font-family='Arial, sans-serif' font-size='9.5' fill='#78350f' text-anchor='middle'>Mamankam protector</text><rect x='346' y='40' width='152' height='84' rx='7' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.6'/><text x='422' y='58' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#166534' text-anchor='middle'>3. Perumpadappu</text><text x='422' y='76' font-family='Arial, sans-serif' font-size='10.5' fill='#15803d' text-anchor='middle'>Kodungallur region</text><text x='422' y='94' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#334155' text-anchor='middle'>Kochi Royal Family</text><rect x='508' y='40' width='150' height='84' rx='7' fill='#fef2f2' stroke='#dc2626' stroke-width='1.6'/><text x='583' y='58' font-family='Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#991b1b' text-anchor='middle'>4. Trippappur</text><text x='583' y='76' font-family='Arial, sans-serif' font-size='10.5' fill='#b91c1c' text-anchor='middle'>Venad (South Kerala)</text><text x='583' y='94' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#334155' text-anchor='middle'>Travancore State</text><rect x='22' y='138' width='314' height='100' rx='8' fill='#ffffff' stroke='#dc2626' stroke-width='1.6'/><text x='179' y='158' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#991b1b' text-anchor='middle'>Anizham Thirunal Marthanda Varma (Travancore)</text><text x='36' y='178' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Suppressed Madambis &amp; Ettuveettil Pillamar</text><text x='36' y='196' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Measured and surveyed land across kingdom</text><text x='36' y='214' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#b91c1c'>• Performed Thrippadidanam (Jan 3, 1750)</text><text x='46' y='229' font-family='Arial, sans-serif' font-size='9.5' fill='#475569'>(Surrendered sword to Sree Padmanabha &#8594; Padmanabhadasa)</text><rect x='346' y='138' width='312' height='100' rx='8' fill='#ffffff' stroke='#16a34a' stroke-width='1.6'/><text x='502' y='158' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Sakthan Thampuran (Kochi Kingdom)</text><text x='360' y='182' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Transformed Perumpadappu into Kochi kingdom</text><text x='360' y='200' font-family='Arial, sans-serif' font-size='10.5' fill='#334155'>• Suppressed powerful Naduvazhis</text><text x='360' y='218' font-family='Arial, sans-serif' font-size='10.5' font-weight='bold' fill='#15803d'>• Established trade centres &amp; started Thrissur Pooram</text></svg>"
+        }
+      ],
+      "worked_examples": [
+        {
+          "source_tag": "Exam-Style 4-Mark Comparison (Textbook p. 122–123)",
+          "problem": "Compare the administrative reforms introduced by **Anizham Thirunal Marthanda Varma** in Travancore and **Sakthan Thampuran** in Kochi.",
+          "solution_steps": [
+            "**Anizham Thirunal Marthanda Varma** (transformed Venad / Trippappur Swaroopam into Travancore):\n1. Suppressed the powerful landlords—the **Madambis** and **Ettuveettil Pillamar**.\n2. **Measured and surveyed the land** in the kingdom.\n3. Performed **Thrippadidanam** on **January 3, 1750**, surrendering his sword to Sree Padmanabha and becoming *Padmanabhadasa*.",
+            "**Sakthan Thampuran** (transformed Perumpadappu Swaroopam into the Kochi kingdom):\n1. Suppressed the **Naduvazhis**.\n2. Established **trade centres**.\n3. Initiated the **Thrissur Pooram**."
+          ],
+          "final_answer": "Marthanda Varma curbed Madambis/Ettuveettil Pillamar, surveyed land, and performed Thrippadidanam (1750); Sakthan Thampuran curbed Naduvazhis, built trade centres, and started Thrissur Pooram."
+        },
+        {
+          "source_tag": "Exam-Style Short Note (Textbook p. 120 & 123)",
+          "problem": "Differentiate between **Makkathayam** and **Marumakkathayam**, and write a brief note on **Mamankam**.",
+          "solution_steps": [
+            "**Makkathayam vs Marumakkathayam:** In **Makkathayam**, inheritance passed from **father to children**; in **Marumakkathayam**, the right of inheritance passed to the **sons of the sister** (basis of Naduvazhi Swaroopam joint families).",
+            "**Mamankam:** A famous festival celebrated **once every twelve years** on the banks of the **Bharathappuzha at Thirunavaya**. The Zamorin (*Samoothiri* of Kozhikode) seized its protectorship (*rakshapurusha*) from the **Valluvakkonathiri** of Valluvanad."
+          ],
+          "final_answer": "Makkathayam = father to children; Marumakkathayam = to sister's sons; Mamankam = 12-year festival at Thirunavaya on Bharathappuzha whose protectorship Zamorin took from Valluvakkonathiri."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "Confusing **Valluvakkonathiri** (original protector of Mamankam) with **Kolathiri** (ruler of Kolathunadu, Kannur).",
+          "correction": "**Kolathiri** ruled **Kolathunadu (Kannur)**; **Valluvakkonathiri** ruled **Valluvanad** (from whom the **Samoothiri / Zamorin** of Nediyiruppu seized Mamankam protectorship)."
+        }
+      ],
+      "quick_summary": [
+        "After Perumal rule ended (early 12th century), four major **Marumakkathayam-based Naduvazhi Swaroopams** emerged alongside the **Janmi system**: **Kolathunadu (Kannur/Kolathiri), Nediyiruppu (Kozhikode/Samoothiri), Perumpadappu (Kochi), and Trippappur/Venad (Travancore)**.",
+        "**Marthanda Varma** built Travancore (curbing Ettuveettil Pillamar, land survey, **Thrippadidanam** on Jan 3, 1750) and **Sakthan Thampuran** built Kochi (curbing Naduvazhis, trade centres, **Thrissur Pooram**)."
+      ]
+    }
+  ]
+}
